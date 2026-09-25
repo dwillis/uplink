@@ -166,3 +166,7 @@ work/
 # Generated output for the external Beat Book pipeline; fully
 # regenerable from issues/*.json via src/clean.py.
 issues/cleaned_stories.json
+
+# Generated Instiki wiki sources; fully regenerable from the docs build
+# export via src/export_wiki.py.
+wiki/

@@ -12,6 +12,7 @@ src/        Processing scripts
 docs/       Static site generator
 data/       Shared reference data (topic taxonomy, technology vocabulary, schedule notes)
 reports/    Generated validation report (reports/report.md, checked in)
+tools/      One-off helpers (Instiki wiki importer)
 work/       Intermediate re-extraction artifacts (gitignored, safe to delete)
 ```
 
@@ -121,6 +122,27 @@ npm run build
 
 Output is written to `docs/build/`. The build prefers `topics`/`affiliation`/`technologies` from `issues/*.json` when present, falling back to keyword-based topic assignment for not-yet-enriched articles.
 
+## Wiki (Instiki)
+
+The corpus can seed a hand-editable [Instiki](https://golem.ph.utexas.edu/wiki/instiki/show/HomePage) wiki: one page per article (full text included), issue, topic, tool, journalist, and news organization. Every mention becomes a wiki link, so each entity page gets an automatic "who links here" list via Instiki's reference tracker, and page-type/year categories give browsing. The wiki is a working curation tool -- generated pages are stubs to grow prose around, not a generated artifact to keep in sync.
+
+```bash
+cd docs && npm run build              # produces docs/build/data/uplink-articles.json
+uv run python src/export_wiki.py      # writes wiki/ (page sources + manifest.json)
+```
+
+Then, from inside an [Instiki](https://github.com/parasew/instiki) checkout (Ruby 3.3.1+, 3.4.x recommended — Ruby 3.3.0 specifically cannot parse Rails 8.1; `bundle install`, default SQLite, bundled server on port 2500):
+
+```bash
+RAILS_ENV=production bundle exec rails runner /path/to/uplink/tools/instiki_import.rb /path/to/uplink/wiki
+```
+
+`RAILS_ENV=production` matters: the checkout ships only `db/production.db.sqlite3` and its bundled server boots production by default, so a bare `rails runner` would import into a development database the server never reads.
+
+The importer creates an "Uplink Archive" web (address `uplink`) if it doesn't exist, then imports every page as author "Uplink Import". Re-running is safe: identical pages are skipped, changed pages are revised, and pages you have hand-edited since importing (latest revision by anyone else) are skipped and reported -- your prose always wins over the corpus. Pages are never deleted. After each run the importer also drops Instiki's render caches: pages are imported in type order (issues before the articles they link to), and an issue page's save-time render would otherwise show those article links as wanted pages until the cache is dropped.
+
+Entity handling for the wiki lives in `data/wiki_entities.json`: bylines are split into people on "and"/"&" (plus manual `splits`), affiliations are never auto-split because newspaper names contain "and" (use `splits` for composites like `"IRE and NICAR": ["IRE", "NICAR"]`), and `aliases` maps lowercase variants to canonical names. Further cleanup is meant to happen in the wiki itself (merges via Instiki's redirects), not in the export.
+
 ## Data quality
 
 Run `uv run python src/report.py` for current numbers. As of this pipeline rework, most `text/*.txt` files came from an earlier alternate OCR pass and don't retain page markers, so per-page provenance is only available for issues re-extracted with the current `extract_pdf_pages.py`. Known suspect gaps in the publication schedule (not yet confirmed as genuinely unpublished) are listed in the report; confirmed non-publications go in `data/schedule_notes.json`.
@@ -128,5 +150,6 @@ Run `uv run python src/report.py` for current numbers. As of this pipeline rewor
 ## Utility scripts
 
 - `src/normalize_technologies.py` — Keeps the `technologies` field normalized against `data/technology_aliases.json`: `--dump` writes `reports/technology_variants.csv` for curation, `--apply` rewrites `issues/*.json`, `--check` exits nonzero on drift.
+- `src/export_wiki.py` — Exports the docs build as Instiki wiki source pages (`wiki/`, gitignored); see "Wiki (Instiki)" above.
 - `docs/src/mint-ids.mjs` — Mints the permanent `id` for any article that lacks one (idempotent; existing ids are never touched): `node docs/src/mint-ids.mjs`.
 - `src/clean.py` — Flattens `issues/*.json` into a single-file format (`issues/cleaned_stories.json`, gitignored) for an external "Beat Book" pipeline: `uv run python src/clean.py issues/`.
