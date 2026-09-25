@@ -125,8 +125,11 @@ Output is written to `docs/build/`. The build prefers `topics`/`affiliation`/`te
 
 Run `uv run python src/report.py` for current numbers. As of this pipeline rework, most `text/*.txt` files came from an earlier alternate OCR pass and don't retain page markers, so per-page provenance is only available for issues re-extracted with the current `extract_pdf_pages.py`. Known suspect gaps in the publication schedule (not yet confirmed as genuinely unpublished) are listed in the report; confirmed non-publications go in `data/schedule_notes.json`.
 
+The report's truncation flags are heuristics on the stored text alone, so they can't tell a genuinely short calendar item from an extraction cut. `uv run python src/truncation_audit.py` verifies each flagged article against its issue's OCR source (`text/*.txt`), measures roughly how much source text follows the cut, and writes `reports/truncation_audit.md` (checked in): a re-extraction worklist of confirmed truncations, separated from false alarms and ambiguous cases with evidence snippets for each.
+
 ## Utility scripts
 
 - `src/normalize_technologies.py` — Keeps the `technologies` field normalized against `data/technology_aliases.json`: `--dump` writes `reports/technology_variants.csv` for curation, `--apply` rewrites `issues/*.json`, `--check` exits nonzero on drift.
+- `src/truncation_audit.py` — Measures the report's possibly-truncated flags against each issue's OCR source (`text/*.txt`) and writes `reports/truncation_audit.md` (checked in): confirmed truncations as a re-extraction worklist with estimated missing text, plus false-alarm and ambiguous lists with evidence snippets. `--all` audits every article, `--issue 2006_11` prints JSON detail.
 - `docs/src/mint-ids.mjs` — Mints the permanent `id` for any article that lacks one (idempotent; existing ids are never touched): `node docs/src/mint-ids.mjs`.
 - `src/clean.py` — Flattens `issues/*.json` into a single-file format (`issues/cleaned_stories.json`, gitignored) for an external "Beat Book" pipeline: `uv run python src/clean.py issues/`.
