@@ -22,7 +22,415 @@
     "missing_technologies": 473,
     "mislabeled_title": 0
   },
-  "red": [],
+  "red": [
+    {
+      "stem": "1999_03",
+      "num_articles": 11,
+      "text_chars": 70700,
+      "captured_chars": 35309,
+      "ratio": 0.49942008486562944,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 6,
+          "headline": "Revisiting hours",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 10,
+          "headline": "Measured neglect",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "1999_04",
+      "num_articles": 6,
+      "text_chars": 70086,
+      "captured_chars": 28757,
+      "ratio": 0.41031019033758526,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 2,
+          "headline": "Flirting with disaster",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 5,
+          "headline": "\"Booming\" claim busted",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "1999_05",
+      "num_articles": 8,
+      "text_chars": 69457,
+      "captured_chars": 21140,
+      "ratio": 0.3043609715363462,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 1,
+          "headline": "Mexico and beyond",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 3,
+          "headline": "CAR's advantages",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 7,
+          "headline": "CAR on the map",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "1999_11",
+      "num_articles": 16,
+      "text_chars": 68915,
+      "captured_chars": 33195,
+      "ratio": 0.481680330842342,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 3,
+          "headline": "Columbine aftermath",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 12,
+          "headline": "The Bush files",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 15,
+          "headline": "Y2K on the Web",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2000_05",
+      "num_articles": 13,
+      "text_chars": 67596,
+      "captured_chars": 31085,
+      "ratio": 0.45986448902301913,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 1,
+          "headline": "Who's teaching our kids?",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 7,
+          "headline": "Get directions",
+          "reason": "very short"
+        },
+        {
+          "index": 8,
+          "headline": "Great Scouts!: CyberGuides for Subject Searching on the Web",
+          "reason": "very short"
+        },
+        {
+          "index": 12,
+          "headline": "Following the money",
+          "reason": "very short"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2000_09",
+      "num_articles": 13,
+      "text_chars": 67893,
+      "captured_chars": 29465,
+      "ratio": 0.43399172226886423,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 1,
+          "headline": "Rampage killers",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 3,
+          "headline": "Mapping Bootcamp:",
+          "reason": "very short"
+        },
+        {
+          "index": 5,
+          "headline": "Tipsheets:",
+          "reason": "very short"
+        },
+        {
+          "index": 6,
+          "headline": "\"Reporting Census 2000\" and related resources",
+          "reason": "very short"
+        },
+        {
+          "index": 8,
+          "headline": "For more information:",
+          "reason": "very short"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2000_10",
+      "num_articles": 11,
+      "text_chars": 68100,
+      "captured_chars": 28609,
+      "ratio": 0.4201027900146843,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 1,
+          "headline": "Money talks in Russia",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 3,
+          "headline": "Doctors and damages",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 5,
+          "headline": "VBasic resources",
+          "reason": "very short"
+        },
+        {
+          "index": 10,
+          "headline": "Disciplinary records",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2001_03",
+      "num_articles": 12,
+      "text_chars": 97250,
+      "captured_chars": 27724,
+      "ratio": 0.28507969151670953,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 0,
+          "headline": "CAR in the aftermath",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 1,
+          "headline": "Everday methods",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 6,
+          "headline": "Election machine",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 11,
+          "headline": "The New York Times and Scripps Howard post-election analysis",
+          "reason": "very short"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2002_05",
+      "num_articles": 11,
+      "text_chars": 99297,
+      "captured_chars": 18730,
+      "ratio": 0.18862604106871306,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 10,
+          "headline": "Intranet tools and preparing for disaster",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2003_05",
+      "num_articles": 12,
+      "text_chars": 104675,
+      "captured_chars": 25927,
+      "ratio": 0.24769047050394077,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 0,
+          "headline": "Homemade files track priests",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 1,
+          "headline": "Finding backyard military contractors",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 6,
+          "headline": "CAR fuels TV, other division winners",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 11,
+          "headline": "Toronto profiling stories spark a firestorm",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2004_01",
+      "num_articles": 13,
+      "text_chars": 90403,
+      "captured_chars": 21914,
+      "ratio": 0.24240346006216607,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 0,
+          "headline": "Finding files for mapping",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 1,
+          "headline": "Data shows woes for middle-class blacks",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 2,
+          "headline": "White-collar convicts get lighter sentences",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 12,
+          "headline": "readme.txt",
+          "reason": "very short"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2006_11",
+      "num_articles": 12,
+      "text_chars": 54779,
+      "captured_chars": 19808,
+      "ratio": 0.36159842275324483,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 6,
+          "headline": "These sources speak when subjects won't",
+          "reason": "very short"
+        },
+        {
+          "index": 11,
+          "headline": "Wiki Resources",
+          "reason": "very short"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2007_01",
+      "num_articles": 11,
+      "text_chars": 87370,
+      "captured_chars": 28956,
+      "ratio": 0.3314181069016825,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 0,
+          "headline": "PLUG INTO DATA TO INVESTIGATE UTILITIES",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 1,
+          "headline": "DATA REVEALS CITY WORKERS' BONUS PAY",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 2,
+          "headline": "INDIAN GRANTS, GAMING REVENUE BOTH ON THE RISE",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    },
+    {
+      "stem": "2007_03",
+      "num_articles": 11,
+      "text_chars": 109006,
+      "captured_chars": 25699,
+      "ratio": 0.23575766471570372,
+      "band": "red",
+      "override_reason": null,
+      "flags": [],
+      "truncated": [
+        {
+          "index": 2,
+          "headline": "CENSUS SHOWS BLACKS DRIVEN FROM THEIR HOMES",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 6,
+          "headline": "TRACKING COTTON SUBSIDIES AND LEARNING SQL SERVER ON THE FLY",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 8,
+          "headline": "FARMSUBSIDY.ORG OPENS ACCESS TO EU FARM PAYMENTS",
+          "reason": "no sentence-ending punctuation"
+        },
+        {
+          "index": 10,
+          "headline": "REPORTING ON MIGRANT FARM LABOR",
+          "reason": "no sentence-ending punctuation"
+        }
+      ],
+      "toc_missing": []
+    }
+  ],
   "yellow": [
     {
       "stem": "1996_06",
@@ -101,52 +509,6 @@
       "toc_missing": []
     },
     {
-      "stem": "1999_05",
-      "num_articles": 8,
-      "text_chars": 35624,
-      "captured_chars": 21140,
-      "ratio": 0.5934201661801033,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 1,
-          "headline": "Mexico and beyond",
-          "reason": "no sentence-ending punctuation"
-        },
-        {
-          "index": 3,
-          "headline": "CAR's advantages",
-          "reason": "no sentence-ending punctuation"
-        },
-        {
-          "index": 7,
-          "headline": "CAR on the map",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "2002_05",
-      "num_articles": 11,
-      "text_chars": 34787,
-      "captured_chars": 18730,
-      "ratio": 0.5384195245350275,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 10,
-          "headline": "Intranet tools and preparing for disaster",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
       "stem": "2002_09",
       "num_articles": 13,
       "text_chars": 75954,
@@ -207,37 +569,37 @@
       "toc_missing": []
     },
     {
-      "stem": "2006_11",
-      "num_articles": 12,
-      "text_chars": 34085,
-      "captured_chars": 19808,
-      "ratio": 0.5811353968021123,
+      "stem": "2006_09",
+      "num_articles": 11,
+      "text_chars": 51813,
+      "captured_chars": 28082,
+      "ratio": 0.5419875320865419,
       "band": "yellow",
       "override_reason": null,
       "flags": [],
       "truncated": [
         {
-          "index": 6,
-          "headline": "These sources speak when subjects won't",
-          "reason": "very short"
+          "index": 1,
+          "headline": "Databases show vets get uneven treatment",
+          "reason": "no sentence-ending punctuation"
         },
         {
-          "index": 11,
-          "headline": "Wiki Resources",
-          "reason": "very short"
+          "index": 10,
+          "headline": "More tips for reporting on trucking accidents:",
+          "reason": "no sentence-ending punctuation"
         }
       ],
       "toc_missing": []
     }
   ],
-  "green_count": 127,
+  "green_count": 115,
   "overridden": [
     {
       "stem": "1998_11",
       "num_articles": 7,
-      "text_chars": 33731,
+      "text_chars": 51764,
       "captured_chars": 14513,
-      "ratio": 0.4302570335892799,
+      "ratio": 0.28036859593539915,
       "band": "override",
       "override_reason": "5 of 13 inventory items are ads; TOC cross-check shows 0 missing headlines -- extraction is complete, ads just consume text-character share",
       "flags": [],

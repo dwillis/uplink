@@ -4,7 +4,7 @@
 
 - Issues: 145 (PDFs: 145, text: 145)
 - Articles: 1838
-- Coverage bands: 127 green, 11 yellow, 0 red, 7 overridden
+- Coverage bands: 115 green, 9 yellow, 14 red, 7 overridden
 - Articles flagged as possibly truncated: 231
 - TOC cross-check ran on 145 issue(s), 0 headline(s) enumerated but not extracted
 - Unexplained schedule gaps: 9
@@ -44,17 +44,29 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 | issue | articles | captured/text chars | ratio | flags |
 |---|---|---|---|---|
+| 2002_05 | 11 | 18730/99297 | 0.19 |  |
+| 2007_03 | 11 | 25699/109006 | 0.24 |  |
+| 2004_01 | 13 | 21914/90403 | 0.24 |  |
+| 2003_05 | 12 | 25927/104675 | 0.25 |  |
+| 2001_03 | 12 | 27724/97250 | 0.29 |  |
+| 1999_05 | 8 | 21140/69457 | 0.30 |  |
+| 2007_01 | 11 | 28956/87370 | 0.33 |  |
+| 2006_11 | 12 | 19808/54779 | 0.36 |  |
+| 1999_04 | 6 | 28757/70086 | 0.41 |  |
+| 2000_10 | 11 | 28609/68100 | 0.42 |  |
+| 2000_09 | 13 | 29465/67893 | 0.43 |  |
+| 2000_05 | 13 | 31085/67596 | 0.46 |  |
+| 1999_11 | 16 | 33195/68915 | 0.48 |  |
+| 1999_03 | 11 | 35309/70700 | 0.50 |  |
 
 ## Yellow issues (coverage 50%–65%)
 
 | issue | articles | captured/text chars | ratio |
 |---|---|---|---|
-| 2002_05 | 11 | 18730/34787 | 0.54 |
+| 2006_09 | 11 | 28082/51813 | 0.54 |
 | 2005_01 | 20 | 51657/93507 | 0.55 |
 | 1996_08 | 12 | 30014/52698 | 0.57 |
-| 2006_11 | 12 | 19808/34085 | 0.58 |
 | 2002_09 | 13 | 44483/75954 | 0.59 |
-| 1999_05 | 8 | 21140/35624 | 0.59 |
 | 1996_06 | 14 | 31000/51503 | 0.60 |
 | 2006_03 | 10 | 35293/58533 | 0.60 |
 | 1997_01 | 14 | 39565/65520 | 0.60 |
@@ -511,7 +523,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 ## Coverage overrides in effect
 
-- 1998_11: ratio 0.43 — 5 of 13 inventory items are ads; TOC cross-check shows 0 missing headlines -- extraction is complete, ads just consume text-character share
+- 1998_11: ratio 0.28 — 5 of 13 inventory items are ads; TOC cross-check shows 0 missing headlines -- extraction is complete, ads just consume text-character share
 - 2002_03: ratio 0.28 — 5 of 19 inventory items are ads; TOC cross-check shows 0 missing headlines
 - 2002_07: ratio 0.27 — 1 of 5 inventory items is a masthead with no article text; only 3 real articles in this issue, all captured
 - 2004_09: ratio 0.41 — 6 of 27 inventory items are ads; TOC cross-check shows 0 missing headlines
