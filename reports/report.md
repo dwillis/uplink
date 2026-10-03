@@ -3,9 +3,9 @@
 ## Summary
 
 - Issues: 145 (PDFs: 145, text: 145)
-- Articles: 1838
-- Coverage bands: 115 green, 9 yellow, 14 red, 7 overridden
-- Articles flagged as possibly truncated: 231
+- Articles: 1915
+- Coverage bands: 130 green, 8 yellow, 0 red, 7 overridden
+- Articles flagged as possibly truncated: 202
 - TOC cross-check ran on 145 issue(s), 0 headline(s) enumerated but not extracted
 - Unexplained schedule gaps: 9
 
@@ -18,12 +18,12 @@
 
 ## Metadata fill rates
 
-- Total articles: 1838
-- Missing author_name: 666 (36.2%)
-- Missing summary: 0 (0.0%)
-- Missing keywords: 0 (0.0%)
-- Missing topics: 0 (0.0%)
-- Missing technologies: 473 (25.7%)
+- Total articles: 1915
+- Missing author_name: 696 (36.3%)
+- Missing summary: 127 (6.6%)
+- Missing keywords: 127 (6.6%)
+- Missing topics: 127 (6.6%)
+- Missing technologies: 582 (30.4%)
 - author_title values that look like an affiliation (should move to `affiliation`): 0
 
 ## Unexplained schedule gaps
@@ -44,26 +44,11 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 | issue | articles | captured/text chars | ratio | flags |
 |---|---|---|---|---|
-| 2002_05 | 11 | 18730/99297 | 0.19 |  |
-| 2007_03 | 11 | 25699/109006 | 0.24 |  |
-| 2004_01 | 13 | 21914/90403 | 0.24 |  |
-| 2003_05 | 12 | 25927/104675 | 0.25 |  |
-| 2001_03 | 12 | 27724/97250 | 0.29 |  |
-| 1999_05 | 8 | 21140/69457 | 0.30 |  |
-| 2007_01 | 11 | 28956/87370 | 0.33 |  |
-| 2006_11 | 12 | 19808/54779 | 0.36 |  |
-| 1999_04 | 6 | 28757/70086 | 0.41 |  |
-| 2000_10 | 11 | 28609/68100 | 0.42 |  |
-| 2000_09 | 13 | 29465/67893 | 0.43 |  |
-| 2000_05 | 13 | 31085/67596 | 0.46 |  |
-| 1999_11 | 16 | 33195/68915 | 0.48 |  |
-| 1999_03 | 11 | 35309/70700 | 0.50 |  |
 
 ## Yellow issues (coverage 50%–65%)
 
 | issue | articles | captured/text chars | ratio |
 |---|---|---|---|
-| 2006_09 | 11 | 28082/51813 | 0.54 |
 | 2005_01 | 20 | 51657/93507 | 0.55 |
 | 1996_08 | 12 | 30014/52698 | 0.57 |
 | 2002_09 | 13 | 44483/75954 | 0.59 |
@@ -75,7 +60,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 ## Possibly truncated articles
 
-<details><summary>105 issue(s) with flagged articles</summary>
+<details><summary>98 issue(s) with flagged articles</summary>
 
 
 **1990_11**
@@ -345,33 +330,22 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [10] Upcoming Boot Camps — very short
 - [14] Society of Environmental Journalists notice — no sentence-ending punctuation
 
-**1998_11**
-- [6] Out-of-date data — no sentence-ending punctuation
-
 **1999_01**
 - [0] Charting campaign cash — no sentence-ending punctuation
 - [4] Build-your-own tables — no sentence-ending punctuation
 
-**1999_03**
-- [6] Revisiting hours — no sentence-ending punctuation
-- [10] Measured neglect — no sentence-ending punctuation
-
 **1999_04**
-- [2] Flirting with disaster — no sentence-ending punctuation
-- [5] "Booming" claim busted — no sentence-ending punctuation
+- [9] TECH TIP — no sentence-ending punctuation
 
 **1999_05**
-- [1] Mexico and beyond — no sentence-ending punctuation
-- [3] CAR's advantages — no sentence-ending punctuation
-- [7] CAR on the map — no sentence-ending punctuation
+- [4] FOR MORE FLOOD RESOURCES SEE IRE RESOURCE CENTER TIPSHEET #186 — no sentence-ending punctuation
+- [7] SEE THE REQUIREMENTS MANDATED BY TITLE IX — no sentence-ending punctuation
 
 **1999_06**
 - [4] Digging up submarines — no sentence-ending punctuation
 
 **1999_11**
-- [3] Columbine aftermath — no sentence-ending punctuation
-- [12] The Bush files — no sentence-ending punctuation
-- [15] Y2K on the Web — no sentence-ending punctuation
+- [18] Coming soon — very short
 
 **1999_12**
 - [7] Coming soon — very short
@@ -386,12 +360,6 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **2000_04**
 - [12] Text to date — no sentence-ending punctuation
 
-**2000_05**
-- [1] Who's teaching our kids? — no sentence-ending punctuation
-- [7] Get directions — very short
-- [8] Great Scouts!: CyberGuides for Subject Searching on the Web — very short
-- [12] Following the money — very short
-
 **2000_06**
 - [5] Covering tax assessments: — very short
 
@@ -399,17 +367,9 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [2] Kentucky Fried CAR — no sentence-ending punctuation
 
 **2000_09**
-- [1] Rampage killers — no sentence-ending punctuation
-- [3] Mapping Bootcamp: — very short
-- [5] Tipsheets: — very short
-- [6] "Reporting Census 2000" and related resources — very short
-- [8] For more information: — very short
-
-**2000_10**
-- [1] Money talks in Russia — no sentence-ending punctuation
-- [3] Doctors and damages — no sentence-ending punctuation
-- [5] VBasic resources — very short
-- [10] Disciplinary records — no sentence-ending punctuation
+- [3] Mapping Bootcamp — very short
+- [5] Tipsheets — very short
+- [7] For more information — very short
 
 **2000_11**
 - [4] Web links — very short
@@ -424,12 +384,6 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **2001_01**
 - [13] Census listserv — no sentence-ending punctuation
 
-**2001_03**
-- [0] CAR in the aftermath — no sentence-ending punctuation
-- [1] Everday methods — no sentence-ending punctuation
-- [6] Election machine — no sentence-ending punctuation
-- [11] The New York Times and Scripps Howard post-election analysis — very short
-
 **2001_05**
 - [1] CENSUS 2000 Heavy lifting ahead — no sentence-ending punctuation
 - [2] Fatal highway — no sentence-ending punctuation
@@ -440,7 +394,10 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [26] The stories mentioned in this edition of Uplink — very short
 
 **2002_05**
-- [10] Intranet tools and preparing for disaster — no sentence-ending punctuation
+- [7] Ordering data — very short
+- [9] Stories — very short
+- [10] Databases — very short
+- [22] Web addresses — very short
 
 **2002_11**
 - [2] SPOTLIGHT: — very short
@@ -449,10 +406,9 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [10] Free stats programs compare hospitals — no sentence-ending punctuation
 
 **2003_05**
-- [0] Homemade files track priests — no sentence-ending punctuation
-- [1] Finding backyard military contractors — no sentence-ending punctuation
 - [6] CAR fuels TV, other division winners — no sentence-ending punctuation
-- [11] Toronto profiling stories spark a firestorm — no sentence-ending punctuation
+- [15] readme.txt (Access forms) — very short
+- [16] readme.txt (priests stories) — no sentence-ending punctuation
 
 **2003_07**
 - [6] CAR gives contest winners boost — no sentence-ending punctuation
@@ -461,12 +417,6 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **2003_11**
 - [2] Newsroom data depots no longer a luxury — no sentence-ending punctuation
 - [16] readme.txt (CAR tool tip) — very short
-
-**2004_01**
-- [0] Finding files for mapping — no sentence-ending punctuation
-- [1] Data shows woes for middle-class blacks — no sentence-ending punctuation
-- [2] White-collar convicts get lighter sentences — no sentence-ending punctuation
-- [12] readme.txt — very short
 
 **2004_03**
 - [1] Survey helps explain heart attack survival — no sentence-ending punctuation
@@ -500,30 +450,22 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **2006_07**
 - [0] A bumpy ride — no sentence-ending punctuation
 
-**2006_09**
-- [1] Databases show vets get uneven treatment — no sentence-ending punctuation
-- [10] More tips for reporting on trucking accidents: — no sentence-ending punctuation
-
 **2006_11**
-- [6] These sources speak when subjects won't — very short
-- [11] Wiki Resources — very short
+- [7] These sources speak when subjects won't — no sentence-ending punctuation
+- [14] IRE and NICAR Services — no sentence-ending punctuation
 
 **2007_01**
-- [0] PLUG INTO DATA TO INVESTIGATE UTILITIES — no sentence-ending punctuation
-- [1] DATA REVEALS CITY WORKERS' BONUS PAY — no sentence-ending punctuation
-- [2] INDIAN GRANTS, GAMING REVENUE BOTH ON THE RISE — no sentence-ending punctuation
+- [5] Truck data updated — no sentence-ending punctuation
 
 **2007_03**
-- [2] CENSUS SHOWS BLACKS DRIVEN FROM THEIR HOMES — no sentence-ending punctuation
-- [6] TRACKING COTTON SUBSIDIES AND LEARNING SQL SERVER ON THE FLY — no sentence-ending punctuation
-- [8] FARMSUBSIDY.ORG OPENS ACCESS TO EU FARM PAYMENTS — no sentence-ending punctuation
-- [10] REPORTING ON MIGRANT FARM LABOR — no sentence-ending punctuation
+- [0] LAST PRINT EDITION! NEW UPLINK INTERACTIVE AND IN FULL COLOR! — very short
+- [10] RESOURCES FOR REPORTING ON AGRICULTURE FROM IRE AND NICAR — no sentence-ending punctuation
 
 </details>
 
 ## Coverage overrides in effect
 
-- 1998_11: ratio 0.28 — 5 of 13 inventory items are ads; TOC cross-check shows 0 missing headlines -- extraction is complete, ads just consume text-character share
+- 1998_11: ratio 0.89 — 5 of 13 inventory items are ads; TOC cross-check shows 0 missing headlines -- extraction is complete, ads just consume text-character share
 - 2002_03: ratio 0.28 — 5 of 19 inventory items are ads; TOC cross-check shows 0 missing headlines
 - 2002_07: ratio 0.27 — 1 of 5 inventory items is a masthead with no article text; only 3 real articles in this issue, all captured
 - 2004_09: ratio 0.41 — 6 of 27 inventory items are ads; TOC cross-check shows 0 missing headlines

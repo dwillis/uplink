@@ -4,58 +4,40 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 
 ## Summary
 
-- Audited: 231 report-flagged articles across 105 issue(s)
-- Confirmed truncated: 105
-- Source chars missing across truncated articles: 675,648
-- Confirmed complete (false alarms): 80
-- Ambiguous -- eyeball the snippet: 42
-- Tail not found in source: 4
+- Audited: 202 report-flagged articles across 98 issue(s)
+- Confirmed truncated: 75
+- Source chars missing across truncated articles: 114,308
+- Confirmed complete (false alarms): 77
+- Ambiguous -- eyeball the snippet: 47
+- Tail not found in source: 3
 - No source text for issue: 0
 
 | reason | truncated | complete | ambiguous | no-match | no source |
 |---|---|---|---|---|---|
 | continuation marker at end | 1 | 0 | 0 | 0 | 0 |
-| no sentence-ending punctuation | 83 | 19 | 9 | 3 | 0 |
-| very short | 21 | 61 | 33 | 1 | 0 |
+| no sentence-ending punctuation | 54 | 19 | 12 | 2 | 0 |
+| very short | 20 | 58 | 35 | 1 | 0 |
 
 ## Confirmed truncated — re-extraction worklist
 
 | issue | article | reason | text chars | missing | what follows the cut |
 |---|---|---|---|---|---|
-| 2007_03 | [10] REPORTING ON MIGRANT FARM LABOR | no sentence-ending punctuation | 3612 | 74,040 | are forced into confined living conditions or prostitution to pay off  |
-| 2003_05 | [11] Toronto profiling stories spark a firestorm | no sentence-ending punctuation | 856 | 66,707 | on such a large scale. (Read the series online at www.torontostar.ca/N |
-| 2002_05 | [10] Intranet tools and preparing for disaster | no sentence-ending punctuation | 5118 | 62,940 | display database content and/or to make da- tabase content fully edita |
-| 2001_03 | [6] Election machine | no sentence-ending punctuation (low: opening words not where expected) | 6990 | 62,905 | come in, you can paste them or type them on a single spreadsheet page  |
-| 1999_03 | [6] Revisiting hours | no sentence-ending punctuation (low: opening words not where expected) | 4397 | 35,375 | income neigh- borhoods and had high numbers of low-in- come residents  |
-| 1999_03 | [10] Measured neglect | no sentence-ending punctuation | 962 | 35,375 | income neigh- borhoods and had high numbers of low-in- come residents  |
-| 2000_10 | [10] Disciplinary records | no sentence-ending punctuation | 2000 | 34,924 | charged, and the outcome of the case were all provided in the records. |
-| 1999_05 | [7] CAR on the map | no sentence-ending punctuation | 3491 | 34,048 | page with every elec- tion since and in full color since 1998. Checkin |
-| 1999_11 | [15] Y2K on the Web | no sentence-ending punctuation | 446 | 34,032 | 2K information by sector, al- though much of the material is out of da |
-| 1999_04 | [5] "Booming" claim busted | no sentence-ending punctuation (low: opening words not found) | 3246 | 33,999 | 's current county esti- mates (wwwww.census.gov/population/wwwlesti- m |
-| 2000_05 | [12] Following the money | very short | 20 | 33,044 | Uplink war story involving multi-variable regression analyses and how  |
 | 2004_03 | [18] Curl-ing apart Web documents | no sentence-ending punctuation (low: opening words not where expected) | 1799 | 21,118 | "A" is http://cal- access.ss.ca.gov/Lobbying/Lob- byists/list.aspx?let |
-| 2006_11 | [11] Wiki Resources | very short | 397 | 21,092 | ects I'm working on, I've never seen anything better than a wiki. It's |
-| 1998_11 | [6] Out-of-date data | no sentence-ending punctuation | 1643 | 17,871 | hugely ex- pensive (thousands of dollars for a stand- alone license).  |
-| 2006_09 | [10] More tips for reporting on trucking accidents: | no sentence-ending punctuation | 1410 | 11,223 | can search for and download the tipsheet from the IRE Resource Center  |
 | 1998_10 | [14] Society of Environmental Journalists notice | no sentence-ending punctuation | 633 | 7,378 | JOIN INVESTIGATIVE REPORTERS AND EDITORS! IRE membership |
 | 1994_10 | [6] Some databases produced by the federal government | no sentence-ending punctuation | 1453 | 7,132 | released in central California every year, add- ing to the Valley's al |
+| 1999_11 | [18] Coming soon | very short | 183 | 6,979 | Conviction rate Contined from page thirteen: |
+| 2003_05 | [6] CAR fuels TV, other division winners | no sentence-ending punctuation (low: opening words not where expected) | 5426 | 6,017 | Special Categories Student Work - Finalists |
 | 1995_03 | [6] Data available from the NICAR library | no sentence-ending punctuation | 648 | 4,915 | " he said. The FBI excludes any data it deems unreli- able from its re |
-| 2006_11 | [6] These sources speak when subjects won't | very short | 168 | 4,795 | "Who is John Doe - and where to get the paper on him" at www.reporter. |
+| 2003_05 | [16] readme.txt (priests stories) | no sentence-ending punctuation (low: opening words not where expected) | 2019 | 4,872 | readme.tx IRE and NICAR Services |
 | 2000_03 | [11] Tipsheets in the IRE Resource Center | very short | 301 | 4,274 | the enforcement chief if the basic numbers were correct: 1,261 enforce |
-| 1999_05 | [1] Mexico and beyond | no sentence-ending punctuation | 801 | 3,947 | pattern to the damage? Did peoplewho needed flood insurance have it? W |
 | 2001_01 | [13] Census listserv | no sentence-ending punctuation | 400 | 3,926 | One race answer The very best bridge method is to allo- cate them base |
 | 2004_07 | [15] Winners | no sentence-ending punctuation | 2160 | 3,881 | Medium newspapers (100,000-250,000) Medal |
 | 1999_12 | [7] Coming soon | very short | 186 | 3,823 | By Maryjo Sylwester IRE and NICAR When the EgyptAir flight 990 crashed |
-| 2000_10 | [1] Money talks in Russia | no sentence-ending punctuation | 712 | 3,808 | James M. Naughton, president of non- profit The Poynter Institute, wou |
-| 2000_09 | [1] Rampage killers | no sentence-ending punctuation | 825 | 3,786 | can be done, but it's a lot more difficult. The census, in fact, is a  |
 | 2000_06 | [5] Covering tax assessments: | very short | 361 | 3,780 | creases to 2 percent per year until the home is sold again, even if th |
 | 2001_05 | [1] CENSUS 2000 Heavy lifting ahead | no sentence-ending punctuation | 850 | 3,522 | complaints about deaths attributed to Firestone tires on Ford Explorer |
 | 1996_10 | [14] Math for journalists resources | very short | 387 | 3,507 | By Scott Thurm San Jose Mercury News |
-| 2001_03 | [1] Everday methods | no sentence-ending punctuation | 723 | 3,485 | Answering those questions would take us thousands of hours over the ne |
 | 1991_11 | [1] The Top 10 Sin List | no sentence-ending punctuation | 417 | 3,266 | We empha- size reader par- ticipation in our news stories, so the read |
 | 2003_11 | [16] readme.txt (CAR tool tip) | very short | 120 | 3,049 | you're going to use your SAS file, then simply go to File > Save As an |
-| 2007_03 | [8] FARMSUBSIDY.ORG OPENS ACCESS TO EU FARM PAYMENTS | no sentence-ending punctuation (low: opening words not where expected) | 1390 | 2,182 | Farmsub- sidy.org efforts, European leaders have promised to publish t |
-| 2001_03 | [0] CAR in the aftermath | no sentence-ending punctuation (low: opening words not where expected) | 2036 | 1,948 | Inside Uplink Reporters used many computer-assisted reporting techniqu |
 | 1991_07 | [3] UPLINK Correction | very short | 295 | 1,605 | a digital map of the city's 28 political wards, we were able to tally  |
 | 2002_01 | [26] The stories mentioned in this edition of Uplink | very short | 241 | 1,537 | table to find the FAA's response, includ- ing civil penalties, warning |
 | 1994_07 | [2] Coming Events | very short | 145 | 1,369 | Information highway or information landfill? Editor Brant Houston jour |
@@ -63,9 +45,11 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 | 1994_09 | [2] Coming Events | very short | 132 | 1,331 | Investigative journalists opt for CAR day By Rosemary Armao |
 | 1994_08 | [2] Coming Events | very short | 132 | 1,291 | Uplink August 1994 Volume 6, Number 6 A newsletter for the National In |
 | 1994_03 | [2] Coming Events | very short | 237 | 1,261 | Coming Events Post-Dispatch opens inspection larder |
+| 2007_03 | [10] RESOURCES FOR REPORTING ON AGRICULTURE FROM IRE AND NICAR | no sentence-ending punctuation | 2910 | 1,253 | Data RNAL |
 | 1993_01 | [1] Working around a software bug | no sentence-ending punctuation | 2623 | 1,213 | We welcome your success stories, your problems, your ideas and insight |
 | 1997_04 | [4] Correction | very short (low: opening words not where expected) | 373 | 1,191 | From the few interesting precincts we found, we decided to focus on th |
 | 1997_07 | [10] Get your training | no sentence-ending punctuation | 2439 | 1,022 | Bootcamps for $14.5 million. |
+| 1999_04 | [9] TECH TIP | no sentence-ending punctuation | 3981 | 921 | SEE RICHARD MULLINS' Tom McGinty can be reached by e-mail at tmcginty@ |
 | 1991_02 | [4] Census Bureau Media Seminar Schedule | no sentence-ending punctuation | 1749 | 847 | sion Bug Cont. |
 | 1991_05 | [1] UPLINK Subscription News | no sentence-ending punctuation | 663 | 837 | lion tons of waste a year is riddled with SO many holes that it can't  |
 | 1997_02 | [9] NashCAR '97 | no sentence-ending punctuation | 9248 | 677 | Main workshops 10 a.m. to Noon |
@@ -77,6 +61,7 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 | 1997_01 | [1] Backgrounding sites | no sentence-ending punctuation (low: opening words not where expected) | 8549 | 292 | and mailing lists. They're searchable by topic and by name; you can ev |
 | 1992_05 | [0] Dear Readers | no sentence-ending punctuation | 1012 | 267 | MICAR is interested in any infor- mation, ideas or stories related to  |
 | 1994_03 | [0] Uplink update | no sentence-ending punctuation | 857 | 251 | n S i e Dining on eatery data, pages 2-3 Using health inspection repor |
+| 2007_03 | [0] LAST PRINT EDITION! NEW UPLINK INTERACTIVE AND IN FULL COLOR | very short | 78 | 201 | published bimonthly by The National Institute for Computer-Assisted Re |
 | 1998_09 | [9] ALSO SEE LAFLEUR'S ARTICLE ON MAPPING | no sentence-ending punctuation | 579 | 184 | By Jennifer LaFleur San Jose Mercury News This column is an except fro |
 | 1993_06 | [4] IRE and N & O host CAR workshop October 21 - 24 | no sentence-ending punctuation | 1796 | 138 | THE MISSOURI INSTITUTE FOR COMPUTER-ASSISTED REPORTING |
 | 1996_11 | [0] Uplink update | no sentence-ending punctuation | 806 | 138 | - see stories on page 11. Inside |
@@ -89,8 +74,7 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 | 1997_06 | [11] Get your training | no sentence-ending punctuation | 3328 | 87 | Bootcamps Growing collection of federal databases |
 | 1993_08 | [2] Programming? As easy as SQL | no sentence-ending punctuation (low: opening words not where expected) | 4135 | 85 | AUGUST/SEPTEMBER 1993 THE MISSOURI INSTITUTE FOR |
 | 1997_01 | [13] Jobs | no sentence-ending punctuation | 1471 | 84 | TIZS9 'OW 60E ON "S'N 11759 OW JO looy's UNOSS!W JO 11th yan 001 'Oul  |
-| 2000_09 | [8] For more information: | very short | 275 | 73 | that he found for a story on royal decorations. By Jennifer LaFleur |
-| 2007_01 | [1] DATA REVEALS CITY WORKERS' BONUS PAY | no sentence-ending punctuation | 1196 | 68 | PLUG INTO DATA TO INVESTIGATE UTILITIES By Tom McGinty, Newsday |
+| 2002_05 | [10] Databases | very short | 217 | 84 | visit our www.nicar.org SPOTLIGHT: NICAR IN PHILADELPHIA |
 | 1997_10 | [9] Get your training | no sentence-ending punctuation | 3036 | 64 | Conferences Growing collection of federal databases |
 | 1997_11 | [11] Get your training | no sentence-ending punctuation | 3165 | 64 | Conferences Growing collection of federal databases |
 | 1994_03 | [7] Akron completes yearlong CAR series | no sentence-ending punctuation | 560 | 40 | - Matt Reavy A shaggy dog story? |
@@ -104,50 +88,41 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 | 1996_11 | [17] IRE committees always are on the lookout for good volunteers | very short | 372 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 1998_03 | [4] The Conversion | no sentence-ending punctuation | 949 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 1998_06 | [3] Two WEB SITES TO CHECK OUT FOR YEAR 2000 COMPUTER ISSUES INC | no sentence-ending punctuation | 401 | — | ends mid-sentence at a page/file boundary; continuation not in this wi |
-| 1999_04 | [2] Flirting with disaster | no sentence-ending punctuation | 3960 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 1999_05 | [3] CAR's advantages | no sentence-ending punctuation | 2451 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 1999_11 | [3] Columbine aftermath | no sentence-ending punctuation | 3500 | — | ends mid-sentence at a page/file boundary; continuation not in this wi |
-| 2000_05 | [1] Who's teaching our kids? | no sentence-ending punctuation | 776 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2000_10 | [3] Doctors and damages | no sentence-ending punctuation | 3955 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2001_05 | [17] Lots of kids | no sentence-ending punctuation | 1607 | — | ends mid-sentence at a page/file boundary; continuation not in this wi |
-| 2003_05 | [0] Homemade files track priests | no sentence-ending punctuation | 851 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2003_05 | [1] Finding backyard military contractors | no sentence-ending punctuation | 876 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2003_05 | [6] CAR fuels TV, other division winners | no sentence-ending punctuation | 5187 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2003_07 | [6] CAR gives contest winners boost | no sentence-ending punctuation | 5013 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2003_07 | [14] Data for covering workers, compensation | no sentence-ending punctuation (low: opening words not where expected) | 15946 | — | ends mid-sentence at a page/file boundary; continuation not in this wi |
 | 2003_11 | [2] Newsroom data depots no longer a luxury | no sentence-ending punctuation | 829 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2004_01 | [0] Finding files for mapping | no sentence-ending punctuation | 793 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2004_01 | [1] Data shows woes for middle-class blacks | no sentence-ending punctuation | 533 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2004_01 | [2] White-collar convicts get lighter sentences | no sentence-ending punctuation | 772 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2004_03 | [1] Survey helps explain heart attack survival | no sentence-ending punctuation | 572 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2005_01 | [14] Setting up, stocking your data warehouse | no sentence-ending punctuation | 8035 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2005_03 | [1] Analysis shows feds' claims about charity | no sentence-ending punctuation | 769 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 | 2006_03 | [1] Data lifts lid on DeLay money | no sentence-ending punctuation | 593 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2006_09 | [1] Databases show vets get uneven treatment | no sentence-ending punctuation | 440 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2007_01 | [2] INDIAN GRANTS, GAMING REVENUE BOTH ON THE RISE | no sentence-ending punctuation | 1339 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2007_03 | [2] CENSUS SHOWS BLACKS DRIVEN FROM THEIR HOMES | no sentence-ending punctuation | 1180 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
-| 2007_03 | [6] TRACKING COTTON SUBSIDIES AND LEARNING SQL SERVER ON THE FLY | no sentence-ending punctuation | 3536 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
+| 2006_11 | [7] These sources speak when subjects won't | no sentence-ending punctuation | 3569 | — | cut ends at a 'continued on page …' jump pointer; jumped text elsewher |
 
 Re-extract, worst issues first:
 
 ```
-uv run python src/extract_articles.py 2007_03 1999_03 2001_03 2003_05 2002_05 2000_10 1999_05 1999_11 1999_04 2000_05 2006_11 2004_03 1998_11 2006_09 1998_10 1994_10 1995_03 2000_03 2001_01 2004_07 2000_09 1999_12 2000_06 1996_10 2001_05 1991_11 2003_11 1991_02 1991_07 1994_03 2002_01 1994_07 1994_09 1994_08 1993_01 1997_04 1998_02 1997_07 1991_05 1997_02 1997_08 2000_11 1997_01 1998_09 1991_04 1992_05 1993_06 1996_11 2005_11 1996_04 1997_05 1997_09 1997_06 1993_08 2007_01 1997_10 1997_11 2006_07 1990_11 1993_04 1994_05 1995_07 1998_03 1998_06 2003_07 2004_01 2005_01 2005_03 2006_03
+uv run python src/extract_articles.py 2004_03 2003_05 1998_10 1994_10 1999_11 1995_03 2000_03 2001_01 2004_07 1999_12 2000_06 1996_10 2001_05 1991_11 2003_11 1991_02 1991_07 1994_03 2002_01 2007_03 1994_07 1994_09 1994_08 1993_01 1997_04 1998_02 1997_07 1999_04 1991_05 1997_02 1997_08 2000_11 1997_01 1998_09 1991_04 1992_05 1993_06 1996_11 2005_11 1996_04 1997_05 1997_09 1997_06 1993_08 2002_05 1997_10 1997_11 2006_07 1990_11 1993_04 1994_05 1995_07 1998_03 1998_06 2003_07 2005_01 2005_03 2006_03 2006_11
 ```
 
-## Ambiguous — eyeball before counting (42)
+## Ambiguous — eyeball before counting (47)
 
 | issue | article | reason | text chars | window | what follows the cut |
 |---|---|---|---|---|---|
-| 2004_01 | [12] readme.txt | very short | 313 | 57,140 | IRE Calabase |
 | 2000_12 | [10] Tapes of panels from the National CAR Conference | no sentence-ending punctuation | 460 | 12,792 | Read more about Berens' project in the May/June 2001 issue of the IRE  |
 | 1997_07 | [4] Keeping CAR local | no sentence-ending punctuation | 3954 | 9,519 | Want to enhance your local coverage by using data to add weight to you |
+| 1999_05 | [7] SEE THE REQUIREMENTS MANDATED BY TITLE IX | no sentence-ending punctuation | 741 | 9,373 | THE WEB SITE ALSO OFFERS FULL TEXT VERSION OF PI's BIMONTHLY NEWSLETTE |
 | 2003_01 | [10] Free stats programs compare hospitals | no sentence-ending punctuation (low: article starts after the cut) | 4780 | 9,010 | Analyzing millions of hospital dis- charge records might seem daunting |
+| 2003_05 | [15] readme.txt (Access forms) | very short | 311 | 7,716 | IRE Dambasa Priests continued from page 1 |
 | 1996_09 | [15] 100 Computer-Assisted Stories notice | very short | 178 | 6,675 | Juggling numbers After asking the Detroit fire department's computer a |
 | 1994_09 | [4] Train with best in CAR | no sentence-ending punctuation | 3572 | 6,295 | Poverty experts from the University of Wisconsin helped us use our cri |
 | 1998_09 | [2] FOR A LIST OF LOCAL ARCVIEW USERS GROUPS | no sentence-ending punctuation | 469 | 3,845 | The technique is not perfect. You'll never get a perfect match of ever |
+| 1999_05 | [4] FOR MORE FLOOD RESOURCES SEE IRE RESOURCE CENTER TIPSHEET #1 | no sentence-ending punctuation | 434 | 2,668 | copies of their damage assessments, which in- cluded addresses, an ins |
+| 2002_05 | [22] Web addresses | very short | 220 | 2,334 | IRE Database Library 573.884.7711 The Investigative Reporter's Handboo |
 | 1995_03 | [10] Cool Internet Site | very short | 128 | 2,324 | Notebook computers are steadily gaining in speed, capacity and adaptab |
 | 1999_06 | [4] Digging up submarines | no sentence-ending punctuation | 5460 | 1,984 | Pills tigative journalismvarious lawsuits. Much of the material came f |
 | 2004_09 | [18] readme.txt | no sentence-ending punctuation | 3102 | 1,786 | # **Guiding** Ullmann liked two-person investigative teams because he  |
+| 2002_05 | [7] Ordering data | very short | 225 | 1,690 | Web address You can search the CPSC's National Electronic Injury Surve |
+| 2006_11 | [14] IRE and NICAR Services | no sentence-ending punctuation | 3427 | 1,312 | Listservs: Matthew Dickinson, matt@ire.org, 573-884-7321 Mailing Addre |
 | 1996_04 | [11] IRE mailing list archives notice | very short | 320 | 1,002 | By Brant Houston "The Online Student: Making the Grade on the Internet |
 | 1996_10 | [10] IRE committees seeking volunteers | very short | 372 | 730 | Tech tip mand window. ) set procedure to timedat.prg ? sys (11, { 06/1 |
 | 1996_07 | [10] Kyodo news agency homepage notice | very short | 199 | 513 | By Marjan Agerbeek Trouw, The Netherlands Marjan Agerbeek of Trouw, a  |
@@ -160,6 +135,7 @@ uv run python src/extract_articles.py 2007_03 1999_03 2001_03 2003_05 2002_05 20
 | 1995_11 | [20] Join NICAR on the Internet | very short | 367 | 201 | Investigative Reporters and Editors, Inc. 100 Neff Hall |
 | 1995_10 | [17] Join NICAR on the Internet | very short | 364 | 198 | Investigative Reporters and Editors, Inc. 100 Neff Hall |
 | 1995_09 | [13] Join NICAR on the Internet | very short | 367 | 196 | Investigative Reporters and Editors, Inc. 100 Neff Hall University of  |
+| 2000_09 | [7] For more information | very short | 165 | 183 | The map to the right, created by Dick van Eijk, shows the absolute num |
 | 1996_12 | [5] Check out the AMA Web site | very short | 173 | 170 | The Plain Dealer series is available through the IRE Resource Center.  |
 | 1995_04 | [10] Join NICAR on the Internet | very short | 397 | 127 | Investigative Reporters and Editors, Inc. 100 Neff Hall |
 | 1996_08 | [11] New IRE-L and NICAR-L addresses | very short | 372 | 105 | 11259 OW 60€ "ON LINDED AND 'S'N THE CHOOL-NON 11259 OW |
@@ -172,18 +148,17 @@ uv run python src/extract_articles.py 2007_03 1999_03 2001_03 2003_05 2002_05 20
 | 1996_07 | [23] New IRE-L and NICAR-L addresses | very short | 366 | 83 | OW 60€ ON LIWNED AND 'S'N 11559 OW |
 | 1996_11 | [23] IRE-L and NICAR-L addresses | very short | 339 | 79 | "OW 60€ ON LIWER 'S'n CHO 11759 OW JO looys unossiw JO H you 001 pue |
 | 1995_10 | [7] Missed Cleveland? | very short | 179 | 54 | Being inventive Go on-line to find designs |
-| 2000_10 | [5] VBasic resources | very short | 189 | 45 | TECH TIP By David Heath Seattle Times |
 | 1996_09 | [12] National Fire Information Reporting System availability noti | very short | 364 | 42 | By David Migoya Detroit Free Press |
 | 1997_01 | [5] IRE membership online join notice | very short | 370 | 42 | By Brant Houston Managing Director |
 | 1996_09 | [4] CAR Workshop for Minority Journalists notice | very short | 393 | 41 | By Bill Dedman The Associated Press |
-| 2000_09 | [5] Tipsheets: | very short | 397 | 38 | By Ron Nixon The Roanoke Times |
+| 2000_09 | [5] Tipsheets | very short | 396 | 38 | By Ron Nixon The Roanoke Times |
 | 1996_07 | [6] Quebec Launch Pad for Journalists | very short | 338 | 33 | By Mike Gordon TV Ontario |
-| 2001_03 | [11] The New York Times and Scripps Howard post-election analysis | very short | 220 | 32 | By Ron Nixon IRE and NICAR |
 | 1996_02 | [8] A one-day conference on 'Satellite Imagery and the News Medi | very short | 369 | 25 | University of Miami |
+| 2002_05 | [9] Stories | very short | 241 | 15 | Databases |
 
-## Confirmed complete — false alarms (80)
+## Confirmed complete — false alarms (77)
 
-<details><summary>80 flagged article(s) that measured fine</summary>
+<details><summary>77 flagged article(s) that measured fine</summary>
 
 - **1990_12**: [1] If you want to use MDR.
 - **1991_05**: [5] Reporting Position in Ohio, [6] UPLINK SUBSCRIPTION FORM
@@ -217,12 +192,10 @@ uv run python src/extract_articles.py 2007_03 1999_03 2001_03 2003_05 2002_05 20
 - **1998_07**: [8] UPCOMING BOOT CAMPS, [15] NICAR's DATABASE LIBRARY HAS RECENTLY UP
 - **1998_10**: [10] Upcoming Boot Camps
 - **1999_01**: [4] Build-your-own tables
-- **1999_11**: [12] The Bush files
 - **2000_03**: [10] Other stories in the IRE Resource Center
 - **2000_04**: [12] Text to date
-- **2000_05**: [7] Get directions, [8] Great Scouts!: CyberGuides for Subject S
 - **2000_07**: [2] Kentucky Fried CAR
-- **2000_09**: [3] Mapping Bootcamp:, [6] "Reporting Census 2000" and related reso
+- **2000_09**: [3] Mapping Bootcamp
 - **2000_11**: [4] Web links, [14] Web links
 - **2000_12**: [15] Web links
 - **2001_05**: [2] Fatal highway
@@ -230,15 +203,15 @@ uv run python src/extract_articles.py 2007_03 1999_03 2001_03 2003_05 2002_05 20
 - **2002_11**: [2] SPOTLIGHT:
 - **2006_01**: [8] Brazilian gathering
 - **2006_05**: [4] Deadly roads
+- **2007_01**: [5] Truck data updated
 
 </details>
 
-## Tail not found in source (4)
+## Tail not found in source (3)
 
 OCR drift or an extraction that rewrote the ending; grep the tail manually:
 
 - **1995_05** [9] Cool math tip (no sentence-ending punctuation) — tail: …hopi.bls.gov:70/00hopiftp.dev/special.requests/cpi
 - **1995_12** [6] Check out IRS web site (very short) — tail: …t http://www.ustreas.gov/treasury/bureaus/irs.html
 - **1998_03** [11] UPCOMING BOOT CAMPS (no sentence-ending punctuation) — tail: …site at www.ire.org/resources/conferences/training
-- **2007_01** [0] PLUG INTO DATA TO INVESTIGATE UTILITIES (no sentence-ending punctuation) — tail: …uld only run during emergencies. these were called
 
