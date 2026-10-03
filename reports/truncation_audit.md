@@ -4,11 +4,11 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 
 ## Summary
 
-- Audited: 202 report-flagged articles across 98 issue(s)
+- Audited: 206 report-flagged articles across 99 issue(s)
 - Confirmed truncated: 75
 - Source chars missing across truncated articles: 114,308
-- Confirmed complete (false alarms): 77
-- Ambiguous -- eyeball the snippet: 47
+- Confirmed complete (false alarms): 78
+- Ambiguous -- eyeball the snippet: 50
 - Tail not found in source: 3
 - No source text for issue: 0
 
@@ -16,7 +16,7 @@ Measured check of report.py's possibly-truncated flags against each issue's OCR 
 |---|---|---|---|---|---|
 | continuation marker at end | 1 | 0 | 0 | 0 | 0 |
 | no sentence-ending punctuation | 54 | 19 | 12 | 2 | 0 |
-| very short | 20 | 58 | 35 | 1 | 0 |
+| very short | 20 | 59 | 38 | 1 | 0 |
 
 ## Confirmed truncated — re-extraction worklist
 
@@ -104,7 +104,7 @@ Re-extract, worst issues first:
 uv run python src/extract_articles.py 2004_03 2003_05 1998_10 1994_10 1999_11 1995_03 2000_03 2001_01 2004_07 1999_12 2000_06 1996_10 2001_05 1991_11 2003_11 1991_02 1991_07 1994_03 2002_01 2007_03 1994_07 1994_09 1994_08 1993_01 1997_04 1998_02 1997_07 1999_04 1991_05 1997_02 1997_08 2000_11 1997_01 1998_09 1991_04 1992_05 1993_06 1996_11 2005_11 1996_04 1997_05 1997_09 1997_06 1993_08 2002_05 1997_10 1997_11 2006_07 1990_11 1993_04 1994_05 1995_07 1998_03 1998_06 2003_07 2005_01 2005_03 2006_03 2006_11
 ```
 
-## Ambiguous — eyeball before counting (47)
+## Ambiguous — eyeball before counting (50)
 
 | issue | article | reason | text chars | window | what follows the cut |
 |---|---|---|---|---|---|
@@ -147,7 +147,10 @@ uv run python src/extract_articles.py 2004_03 2003_05 1998_10 1994_10 1999_11 19
 | 1996_12 | [20] IRE-L and NICAR-L addresses | very short | 339 | 84 | 'OW 60E ON LINDER Alid S'n LHOUR-NON 112599 OW JO looyps unoss!W H you |
 | 1996_07 | [23] New IRE-L and NICAR-L addresses | very short | 366 | 83 | OW 60€ ON LIWNED AND 'S'N 11559 OW |
 | 1996_11 | [23] IRE-L and NICAR-L addresses | very short | 339 | 79 | "OW 60€ ON LIWER 'S'n CHO 11759 OW JO looys unossiw JO H you 001 pue |
+| 2000_10 | [13] Web links | very short | 358 | 60 | By Dave Davis and Elizabeth Marchak The Plain Dealer |
 | 1995_10 | [7] Missed Cleveland? | very short | 179 | 54 | Being inventive Go on-line to find designs |
+| 2000_10 | [12] Web links | very short | 281 | 46 | By Meggen Lindsay Miami University, Ohio |
+| 2000_10 | [9] VBasic resources | very short | 207 | 45 | TECH TIP By David Heath Seattle Times |
 | 1996_09 | [12] National Fire Information Reporting System availability noti | very short | 364 | 42 | By David Migoya Detroit Free Press |
 | 1997_01 | [5] IRE membership online join notice | very short | 370 | 42 | By Brant Houston Managing Director |
 | 1996_09 | [4] CAR Workshop for Minority Journalists notice | very short | 393 | 41 | By Bill Dedman The Associated Press |
@@ -156,9 +159,9 @@ uv run python src/extract_articles.py 2004_03 2003_05 1998_10 1994_10 1999_11 19
 | 1996_02 | [8] A one-day conference on 'Satellite Imagery and the News Medi | very short | 369 | 25 | University of Miami |
 | 2002_05 | [9] Stories | very short | 241 | 15 | Databases |
 
-## Confirmed complete — false alarms (77)
+## Confirmed complete — false alarms (78)
 
-<details><summary>77 flagged article(s) that measured fine</summary>
+<details><summary>78 flagged article(s) that measured fine</summary>
 
 - **1990_12**: [1] If you want to use MDR.
 - **1991_05**: [5] Reporting Position in Ohio, [6] UPLINK SUBSCRIPTION FORM
@@ -196,6 +199,7 @@ uv run python src/extract_articles.py 2004_03 2003_05 1998_10 1994_10 1999_11 19
 - **2000_04**: [12] Text to date
 - **2000_07**: [2] Kentucky Fried CAR
 - **2000_09**: [3] Mapping Bootcamp
+- **2000_10**: [16] NICAR beat books
 - **2000_11**: [4] Web links, [14] Web links
 - **2000_12**: [15] Web links
 - **2001_05**: [2] Fatal highway

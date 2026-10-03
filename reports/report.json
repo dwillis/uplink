@@ -1,7 +1,7 @@
 {
-  "total_articles": 1915,
-  "total_truncated": 202,
-  "total_toc_missing": 0,
+  "total_articles": 1922,
+  "total_truncated": 206,
+  "total_toc_missing": 2,
   "gaps": [
     "1991_08",
     "1993_10",
@@ -14,12 +14,12 @@
     "2005_07"
   ],
   "fill": {
-    "total": 1915,
-    "missing_author": 696,
-    "missing_keywords": 127,
-    "missing_summary": 127,
-    "missing_topics": 127,
-    "missing_technologies": 582,
+    "total": 1922,
+    "missing_author": 702,
+    "missing_keywords": 135,
+    "missing_summary": 135,
+    "missing_topics": 135,
+    "missing_technologies": 590,
     "mislabeled_title": 0
   },
   "red": [],

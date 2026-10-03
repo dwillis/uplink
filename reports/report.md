@@ -3,10 +3,10 @@
 ## Summary
 
 - Issues: 145 (PDFs: 145, text: 145)
-- Articles: 1915
+- Articles: 1922
 - Coverage bands: 130 green, 8 yellow, 0 red, 7 overridden
-- Articles flagged as possibly truncated: 202
-- TOC cross-check ran on 145 issue(s), 0 headline(s) enumerated but not extracted
+- Articles flagged as possibly truncated: 206
+- TOC cross-check ran on 145 issue(s), 2 headline(s) enumerated but not extracted
 - Unexplained schedule gaps: 9
 
 ## File coverage
@@ -18,12 +18,12 @@
 
 ## Metadata fill rates
 
-- Total articles: 1915
-- Missing author_name: 696 (36.3%)
-- Missing summary: 127 (6.6%)
-- Missing keywords: 127 (6.6%)
-- Missing topics: 127 (6.6%)
-- Missing technologies: 582 (30.4%)
+- Total articles: 1922
+- Missing author_name: 702 (36.5%)
+- Missing summary: 135 (7.0%)
+- Missing keywords: 135 (7.0%)
+- Missing topics: 135 (7.0%)
+- Missing technologies: 590 (30.7%)
 - author_title values that look like an affiliation (should move to `affiliation`): 0
 
 ## Unexplained schedule gaps
@@ -60,7 +60,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 ## Possibly truncated articles
 
-<details><summary>98 issue(s) with flagged articles</summary>
+<details><summary>99 issue(s) with flagged articles</summary>
 
 
 **1990_11**
@@ -370,6 +370,12 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [3] Mapping Bootcamp — very short
 - [5] Tipsheets — very short
 - [7] For more information — very short
+
+**2000_10**
+- [9] VBasic resources — very short
+- [12] Web links — very short
+- [13] Web links — very short
+- [16] NICAR beat books — very short
 
 **2000_11**
 - [4] Web links — very short
