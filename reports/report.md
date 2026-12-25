@@ -3,12 +3,12 @@
 ## Summary
 
 - Issues: 145 (PDFs: 145, text: 145)
-- Articles: 1921
+- Articles: 1922
 - Coverage bands: 145 green, 0 yellow, 0 red, 0 overridden
 - Articles flagged as possibly truncated: 210
 - Articles that fail the comparison with their source: 109
 - Pairs of entries storing the same text: 0
-- Names signed in the source but credited on no article: 41
+- Names signed in the source but credited on no article: 40
 - TOC cross-check ran on 145 issue(s), 8 headline(s) enumerated but not extracted
 - Unexplained schedule gaps: 9
 
@@ -21,12 +21,12 @@
 
 ## Metadata fill rates
 
-- Total articles: 1921
+- Total articles: 1922
 - Missing author_name: 701 (36.5%)
 - Missing summary: 0 (0.0%)
 - Missing keywords: 0 (0.0%)
 - Missing topics: 0 (0.0%)
-- Missing technologies: 393 (20.5%)
+- Missing technologies: 393 (20.4%)
 - author_title values that look like an affiliation (should move to `affiliation`): 0
 
 ## Unexplained schedule gaps
@@ -614,7 +614,7 @@ Either a missing article, a co-author or contact who isn't the byline, or an OCR
 - 1999_12: Data Service
 - 2000_03: Helena Bengstsson
 - 2000_05: Jennifer LaReur
-- 2000_07: Gerry Langosa, Mark Houser
+- 2000_07: Gerry Langosa
 - 2001_01: Elliot Smith
 - 2001_11: Mark K. Matthews
 - 2002_03: Jo Sylwester, Providence Journal

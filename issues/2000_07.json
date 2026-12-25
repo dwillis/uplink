@@ -427,6 +427,33 @@
       }
     },
     {
+      "id": "2000-julyaugust-subtotal-to-median",
+      "headline": "Subtotal to median",
+      "kicker": "EXCEL TIP",
+      "author_name": "Mark Houser",
+      "author_title": "",
+      "affiliation": "Pittsburgh Tribune-Review",
+      "full_text": "The Subtotals function in Excel 97 is handy for a number of things, but if you want to use it to calculate medians, you're out of luck. That is, unless you outsmart Bill Gates' programming minions...\n\nLet's say you have an Excel spreadsheet of 10,000 state employees, and you want to know the median employee income in each department. You sort by department to get all your employees bunched together according to where they work, then highlight the whole table and choose Data, Subtotals.\n\nThe dialogue box prompts you to tell it where to calculate the subtotals - in this case, at each change in department. It also asks you what function you want the subtotal to be - a sum for each department, an average, a count ... But \"median\" isn't one of the choices.\n\nDamn the torpedoes! Choose \"sum\". Check mark the column you want Excel to do the subtotaling on - that'd be income - then click OK, and let Excel chug away and figure the sums where you want medians.\n\nNow here's the trick. Highlight the column that contains the subtotals.\n\nSelect Edit, then Replace. In the Find What box, type: \"SUBTOTAL(9,\" (without the quotes). In the Replace With box type: \"MEDIAN(\".\n\nThe original formula that figured the subtotals was something like \"=SUBTOTAL(9,B2:B7)\" - assuming your income figures were in the B column, with this particular department ranging from the second to the seventh row.\n\nThe replace all function changes the formulas, for all subtotals at the same time, to their appropriate Median formulas. So, the above example would be changed to \"=MEDIAN(B2:B7)\". Keep in mind this will completely replace the subtotals.\n\nVoila! You have cleverly foiled Bill Gates' attempt to control you.\n\nMark Houser can be reached by e-mail at mhouser@tribweb.com",
+      "summary": "Mark Houser of the Pittsburgh Tribune-Review explains how to calculate group medians in Excel 97, which the Subtotals function does not offer, by subtotaling with sums and then using find and replace to turn the SUBTOTAL formulas into MEDIAN formulas.",
+      "keywords": [
+        "Excel",
+        "median",
+        "subtotals"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Technology"
+      ],
+      "technologies": [
+        "Excel"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-opus-5-6",
+        "extracted_at": "2026-12-25",
+        "verified": true
+      }
+    },
+    {
       "id": "2000-julyaugust-newsroom-training",
       "headline": "Newsroom training",
       "kicker": "TIPSHEET OF THE MONTH",
