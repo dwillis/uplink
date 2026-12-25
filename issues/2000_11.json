@@ -183,28 +183,26 @@
       "id": "2000-november-discarded-and-decayed-2",
       "headline": "Discarded and decayed",
       "kicker": "",
-      "author_name": "Ron Shawgo",
-      "author_title": "Reporter",
+      "author_name": "",
+      "author_title": "",
       "affiliation": "The Journal Gazette",
-      "full_text": "Landlords affect thousands of lives and have a major impact on the urban landscape. With that in mind, The Journal Gazette set out in April 1999 to identify the top players in Fort Wayne's rental housing industry. Although The Journal Gazette has several computer-assisted stories under its belt, this was our most ambitious CAR project. Eight months after drudging through lengthy data negotiations, importing hassles and mind-numbing data cleaning, reporter Lisa Shidler and I had a three-day package, \"Discarded and decayed.\"\n\nOur stories revealed that by failing to take over tax-delinquent properties, the county was one of the biggest violators of housing ordinances. We also talked to some typical slumlords and the city's largest landlords, who view housing violations as a cost of doing business.\n\nThe data hurdle\n\nOf course, getting data was our first hurdle. We figured that if we had a database of Fort Wayne housing violations we could link those addresses with property tax records to find the owners.\n\nWe knew our main task would be identifying property managers, the landlords who rent houses owned by other people. Because their names would not be listed as titleholders, we worked on the assumption that an address that receives numerous tax bills could be a property manager's business address. The assumption largely held true.\n\nWe contacted the county treasurer, the county building department, the city-county health department and the city office that inspects buildings for code violations. The six databases we ultimately acquired from those agencies contained county property tax records, health code violations, rodent inspections, building code violations, building demolitions and a list of properties the county could claim for back taxes.\n\nWhile some agencies gave us free data, the county wanted nearly $3,000 for the property records. After we informed officials that their 2-cents-per-record fee violated state law, the price was greatly reduced.\n\nOfficials I dealt with ran the gamut. One health official was the office's main computer authority and e-mailed files to me for free. Another county official knew little about copying data, so I helped guide him through his archaic software to save the data on disk in ASCII format.\n\nData slicing\n\nWe primarily used Microsoft Access and Excel to sort the data. (Although the project would have benefited from mapping software, it was done in our pre-mapping days.)\n\nThere was a lot of data slicing to do. For example, the rodent inspection office, a division of the health department, had its data on 10 files, one for each year since 1990. Taking into account that new fields were added to the files from one year to the next, I spliced them together.\n\nWe then added the rodent database to a much larger one listing health code violations, such as improperly disposed trash, discarded tires and appliances, and child neglect. That database also came in several files with slight differences and had to be spliced.\n\nOur two largest databases came from the county treasurer. One contained information on the property being taxed, and the other contained tax payment details, including addresses where tax bills are sent. Although the files contained a massive amount of information, we needed them only for current and former owners and the billing addresses.\n\nThe tax files caused our only data importing headaches. As our information systems people worked out the kinks, we began cleaning the data we had in hand.\n\nBecause we wanted to link all of our tables by their address fields, making addresses uniform was important. Input errors, omissions, misspellings and a general lack of uniformity in those addresses made the task time consuming and nearly overwhelming.\n\nAddress problems\n\nSome addresses had no directional prefix (N, S, E or W); others had no street type (road, drive, circle). Data cleaning took several months and required combining address fields and eliminating leading spaces, a couple of new Access tricks I learned with the help of NICAR-L subscribers. We also got a list of county and city streets with their numerical address ranges. Knowing the ranges - addresses where a street starts and where it ends - was essential in handling streets with common names and placing a violation in the proper locale. Although our focus was Fort Wayne, health code violations covered the entire county, and the city or town was not always listed. A violation on Main Street could be in Fort Wayne or any of eight other towns with a Main Street in the county. Having address ranges, which often vary from town to town, helped us narrow our options.\n\nBecause our violations databases seldom listed homeowners, we linked addresses in them to the treasurer's database, which contained current and past owners and dates the property transferred to their names.\n\nThe ranges also helped us correctly place violations on Fort Wayne streets with similar names. For example, if a violation was written as 1234 Reed, we had to verify if it was Reed Road or Reed Street, both of which are in the city. If an address could not be verified, the violation was discarded.\n\nWe also used the Census Tract Street Locator (http://tier2.census.gov/ctsWctsl.htm) to verify some addresses. The locator allows you to select a county and search for street address ranges by entering a partial street name. It is good for all but the newest streets.\n\nBecause our violations databases seldom listed homeowners, we linked addresses in them to the treasurer's database, which contained current and past owners and dates the property transferred to their names. Those transfer dates were important, because they identified who owned a house when a violation was committed. Using violation and transfer dates as sorting criteria, we ran Access queries to link owners with offenses. But that was only partially helpful with our database of building code inspections, which covered things such as peeling paint, rotting eaves and crumbling foundations. The date on that database referred only to when the house was first inspected for violations. Subsequent inspection dates were not listed.\n\nThe database also gave no details on the number of violations a house received over the years under various owners, making it impossible to rank problem landlords. Although it gave us a starting point in our search, we had to delve into paper records for details.\n\nCounty titleholders\n\nIt was clear from the time we started compiling the data that the county would be part of the story. Although not landlords, the county commissioners, who have the authority to take title to properties for back taxes, were listed as the titleholder of many properties with violations.\n\nConcerned about maintenance and liability issues, the county in the mid-1980s decided to leave tax-delinquent property in the owner's name with the option of claiming it at any time. After discovering the county connection, we asked for and received a database of about 1,000 properties \"certified\" to the county.\n\nMany of the houses are vacant. Some properties eventually are turned over to nonprofit agencies. But many are left to decay.\n\nAs a result of our series, the county has initiated ways to eliminate some of the complications for giving unwanted properties to nonprofit agencies. The county also formed a committee to address the housing problem and decided to have an additional tax sale in an attempt to get the properties back on the tax rolls.\n\nRon Shawgo can be reached by e-mail at rshawgo@jg.net.",
-      "summary": "The Journal Gazette conducted an ambitious computer-assisted reporting project in 1999 to identify major players in Fort Wayne's rental housing industry, revealing that the county and numerous landlords were major violators of housing ordinances. The investigation required extensive data acquisition and cleaning from multiple agencies, combining property tax records with housing violations databases to identify problematic property owners and managers.",
+      "full_text": "The Journal Gazette's series on \"Discarded and decayed\" can be found at: www.journalgazette.net/projects/landlords/seriesl_l.htm Also in the IRE Resource Center, story #15931.\n\nThe St. Paul Pioneer Press Story, 'A Blight on the Cities\" is available in the IRE Resource Center story # 15948.\n\nAlso available online at www.pioneerplanet.wml archive/problemproperties/",
+      "summary": "The Journal Gazette's \"Discarded and Decayed\" series investigates blighted properties and negligent landlords, available online and in the IRE Resource Center. The St. Paul Pioneer Press's \"A Blight on the Cities\" explores similar problems with problem properties in urban areas.",
       "keywords": [
         "landlords",
-        "data",
-        "violations"
+        "properties",
+        "blight"
       ],
       "topics": [
         "Investigative Methods",
-        "Data & Databases",
-        "Government & Politics"
+        "Business & Economy"
       ],
       "technologies": [
-        "Access",
-        "Excel"
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -295,22 +293,22 @@
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "IRE and NICAR",
-      "full_text": "Tipsheet 183. This tipsheet contains tips and includes a chart to help reporters interested in housing issues (New York, 2000).\n\nTipsheet #1182. Discusses how the St. Paul Pioneer Press investigated housing inspectors (New York, 2000).\n\nTipsheet 204. Explores various housing-related scams including land flipping and slumlords (New York, 2000).\n\nTipsheet #1029. This tipsheet includes a timeline of an investigation into housing problems in Baltimore (Kansas City, 1999).\n\nTipsheet #1311. Includes tips on how to collect information from the rental housing industry (Lexington, 2000).\n\nTipsheets are available from IRE's Web site, www.ire.org/resourcecenter",
-      "summary": "A collection of journalism tipsheets providing guidance on investigating housing issues, including inspector misconduct, rental scams, and industry data collection.",
+      "affiliation": "IRE",
+      "full_text": "Tipsheet #1335. This tipsheet provides general information for reporters working on their first criminal justice CAR story (Lexington, 2000).\n\nTipsheet #978. Explains the cost of prisons and discusses whether elderly convicts should be kept in prison (Kansas City, 1999).\n\nTipsheet #1061. A list of prison sources with phone numbers and contact information (Los Angeles, 1999).\n\nCall IRE's Resource Center at (573) 882-3364 to order.",
+      "summary": "This content provides information about three IRE tipsheets focused on criminal justice reporting: one on CAR methodology for criminal justice stories, one examining prison costs and elderly convict incarceration, and one listing prison sources and contact information. Interested reporters can order these resources from IRE's Resource Center.",
       "keywords": [
-        "housing",
-        "investigation",
-        "journalism"
+        "tipsheet",
+        "criminal",
+        "prison"
       ],
       "topics": [
-        "Investigative Methods",
-        "Business & Economy"
+        "Crime & Justice",
+        "Investigative Methods"
       ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },

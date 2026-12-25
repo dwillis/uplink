@@ -1,6 +1,6 @@
 {
-  "total_articles": 1936,
-  "total_truncated": 206,
+  "total_articles": 1921,
+  "total_truncated": 210,
   "total_toc_missing": 9,
   "unfaithful": {
     "1991_02": [
@@ -137,12 +137,12 @@
     ],
     "1996_01": [
       {
-        "index": 6,
+        "index": 5,
         "headline": "Public-interest contributions and the candidates",
         "reason": "stops at a 'continued on page' line"
       },
       {
-        "index": 8,
+        "index": 7,
         "headline": "From page four: Linking contributions",
         "reason": "only 45% of phrases found in source"
       }
@@ -197,13 +197,6 @@
         "reason": "stops at a 'continued on page' line"
       }
     ],
-    "1996_12": [
-      {
-        "index": 1,
-        "headline": "Rocking the rules",
-        "reason": "skips source text equal to 51% of its length"
-      }
-    ],
     "1997_03": [
       {
         "index": 4,
@@ -222,7 +215,7 @@
       {
         "index": 1,
         "headline": "Joining Hands",
-        "reason": "skips source text equal to 71% of its length"
+        "reason": "skips source text equal to 31% of its length"
       }
     ],
     "1997_12": [
@@ -250,37 +243,39 @@
       {
         "index": 0,
         "headline": "CAR-covered planet",
-        "reason": "skips source text equal to 38% of its length"
+        "reason": "skips source text equal to 35% of its length"
       },
       {
         "index": 7,
         "headline": "Jobs and Online CAR Projects notices",
         "reason": "stops at a 'continued on page' line"
-      },
+      }
+    ],
+    "1998_11": [
       {
-        "index": 8,
-        "headline": "Environmental data",
-        "reason": "skips source text equal to 37% of its length"
+        "index": 0,
+        "headline": "UNITED STATS OF AMERICA",
+        "reason": "skips source text equal to 30% of its length"
       }
     ],
     "1999_01": [
       {
-        "index": 9,
+        "index": 7,
         "headline": "UPCOMING BOOT CAMPS",
         "reason": "only 57% of phrases found in source"
       },
       {
-        "index": 14,
+        "index": 12,
         "headline": "Using aviation safety documents (#677)",
         "reason": "skips source text equal to 49% of its length"
       },
       {
-        "index": 16,
+        "index": 14,
         "headline": "Hidden hazards (#618)",
         "reason": "stops at a 'continued on page' line"
       },
       {
-        "index": 21,
+        "index": 19,
         "headline": "Bits, Bytes and Barks",
         "reason": "only 44% of phrases found in source"
       }
@@ -292,12 +287,7 @@
         "reason": "skips source text equal to 40% of its length"
       },
       {
-        "index": 2,
-        "headline": "Money or mercy?",
-        "reason": "skips source text equal to 63% of its length"
-      },
-      {
-        "index": 13,
+        "index": 12,
         "headline": "Bits Bytes and Barks",
         "reason": "only 58% of phrases found in source"
       }
@@ -419,11 +409,6 @@
         "reason": "skips source text equal to 33% of its length"
       },
       {
-        "index": 9,
-        "headline": "Putting together the data puzzle",
-        "reason": "skips source text equal to 55% of its length"
-      },
-      {
         "index": 19,
         "headline": "Ranking with Excel",
         "reason": "stops at a 'continued on page' line"
@@ -543,12 +528,12 @@
     ],
     "2004_07": [
       {
-        "index": 8,
+        "index": 9,
         "headline": "Newspaper winners bank on CAR",
         "reason": "stops at a 'continued on page' line"
       },
       {
-        "index": 14,
+        "index": 15,
         "headline": "PDF to text using XPDF",
         "reason": "skips source text equal to 98% of its length"
       }
@@ -720,6 +705,7 @@
       "Jeff Green"
     ],
     "1996_05": [
+      "Ernie Slone",
       "Fred Schulte",
       "Russell Carollo"
     ],
@@ -733,9 +719,6 @@
     ],
     "1996_10": [
       "Aurelio Rojas"
-    ],
-    "1996_12": [
-      "Jody Sowell"
     ],
     "1998_02": [
       "Kara Morisson"
@@ -753,7 +736,6 @@
       "Sound Images"
     ],
     "1998_10": [
-      "Russell Clemings",
       "Sound Images"
     ],
     "1999_03": [
@@ -816,12 +798,12 @@
     "2005_07"
   ],
   "fill": {
-    "total": 1936,
-    "missing_author": 704,
+    "total": 1921,
+    "missing_author": 701,
     "missing_keywords": 0,
     "missing_summary": 0,
     "missing_topics": 0,
-    "missing_technologies": 447,
+    "missing_technologies": 444,
     "mislabeled_title": 0
   },
   "red": [],

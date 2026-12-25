@@ -33,6 +33,7 @@ import difflib
 import json
 import re
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
@@ -279,7 +280,10 @@ def existing_good_articles(stem):
         if len(full_text) >= MIN_GOOD_LENGTH and not looks_truncated(full_text) and not problems(score):
             norm = re.sub(r"[^a-z0-9 ]", "", a.get("headline", "").lower()).strip()
             good[norm] = a
-    return good
+    # Sidebars often share a heading ("readme.txt", "Links"), so a repeated
+    # headline can't say which one the text belongs to.
+    repeated = Counter(re.sub(r"[^a-z0-9 ]", "", a.get("headline", "").lower()).strip() for a in old_articles)
+    return {norm: a for norm, a in good.items() if repeated[norm] == 1}
 
 
 def run_extract(stem, model, force=False):
@@ -298,6 +302,7 @@ def run_extract(stem, model, force=False):
         if item.get("kind") in ("article", "column", "listing")
     ]
     good_by_headline = {} if force else existing_good_articles(stem)
+    repeated = Counter(item["headline"] for item in items)
     good_headlines = list(good_by_headline.keys())
 
     for idx, item in enumerate(items):
@@ -306,7 +311,8 @@ def run_extract(stem, model, force=False):
             continue
 
         norm = re.sub(r"[^a-z0-9 ]", "", item["headline"].lower()).strip()
-        match = difflib.get_close_matches(norm, good_headlines, n=1, cutoff=0.85)
+        match = (difflib.get_close_matches(norm, good_headlines, n=1, cutoff=0.85)
+                 if repeated[item["headline"]] == 1 else [])
         if match:
             old = good_by_headline[match[0]]
             out_path.write_text(json.dumps({
@@ -480,7 +486,9 @@ def repair(stems, model_name, workers, batch=False, dry_run=False):
             score = source.score(article.get("full_text", ""), others)
             reasons = problems(score) + (["truncation audit"] if i in cut else [])
             if reasons:
-                item = next((it for it in items if it["headline"] == article["headline"]), {})
+                same = [it for it in items if it["headline"] == article["headline"]]
+                nth = sum(a["headline"] == article["headline"] for a in articles[:i])
+                item = same[nth] if nth < len(same) else {}
                 jobs.append((stem, i, article, score, reasons, item, source, others))
     print(f"{len(jobs)} article(s) to repair in {len({j[0] for j in jobs})} issue(s)", flush=True)
     if dry_run:
@@ -575,8 +583,12 @@ def assemble(stem, model_name=DEFAULT_MODEL):
         if item.get("kind") in ("article", "column", "listing")
     ]
 
-    old_by_norm_headline = {re.sub(r"[^a-z0-9 ]", "", a.get("headline", "").lower()).strip(): a for a in old_articles}
-    old_norm_headlines = list(old_by_norm_headline.keys())
+    # Each old article is handed out once, in order, so that items sharing a
+    # heading don't all inherit the same id and metadata.
+    old_by_norm_headline = {}
+    for a in old_articles:
+        norm = re.sub(r"[^a-z0-9 ]", "", a.get("headline", "").lower()).strip()
+        old_by_norm_headline.setdefault(norm, []).append(a)
 
     new_articles = []
     for idx, item in enumerate(items):
@@ -586,8 +598,9 @@ def assemble(stem, model_name=DEFAULT_MODEL):
         extracted = json.loads(art_path.read_text())
 
         norm = re.sub(r"[^a-z0-9 ]", "", item["headline"].lower()).strip()
-        match = difflib.get_close_matches(norm, old_norm_headlines, n=1, cutoff=0.85)
-        old_article = old_by_norm_headline[match[0]] if match else {}
+        available = [h for h, left in old_by_norm_headline.items() if left]
+        match = difflib.get_close_matches(norm, available, n=1, cutoff=0.85)
+        old_article = old_by_norm_headline[match[0]].pop(0) if match else {}
 
         if is_continuation_fragment(item) and new_articles:
             # Tail of an earlier article that jumped to a later page --

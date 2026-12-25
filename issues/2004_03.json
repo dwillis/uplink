@@ -409,30 +409,24 @@
       "headline": "readme.txt",
       "kicker": "",
       "author_name": "",
-      "author_title": "",
-      "affiliation": "NICAR",
-      "full_text": "CAR Tools focuses on software that's useful to journalists doing computer-assisted reporting. Recent issues of Uplink have taken a look at:\n\nClusterSeer analytic mapping tool. (January/February 2004)\nSAS System Viewer (November/December 2003)\nParseRat text parser (September/October 2003)\nos X operating system (May/June 2003)\nRematch extension for ArcView 3.x (March/April 2003)\n\nIf you have a favorite CAR tool that Uplink readers should know about, drop us a line at uplink@nicar.org.",
-      "summary": "CAR Tools highlights software useful for computer-assisted reporting, featuring recent reviews of mapping, analytics, and text parsing tools for journalists.",
+      "author_title": "reporter",
+      "affiliation": "Arizona Daily Star",
+      "full_text": "Here are some tips for using computer-aided dispatch data for analyzing EMS response from Enric Volante of the (Tucson) Arizona Daily Star.\n\nDon't rely on average or median response times. They tend to mislead. Compare the percentage of ambulance runs that meet a set time goal, such as 90 percent of emergencies within eight minutes. Use a shorter time for first responders. Check the guidelines of national firefighting groups for different types of EMS calls.\nPick your target. An increasing number of fire departments send fire trucks with paramedics or emergency medical technicians to stabilize a patient until an ambulance arrives to take the patient to a hospital. Are you going to map runs by ambulances or by first responders? Your choice may depend on the level of aid first responders are equipped to give and how many fire trucks in your city have them.\nRequest only the data you need. CAD databases can be big and complex. Talk with the person who knows the data and review the record layout so you understand each field before you submit a request.\nBorrow a dispatcher's manual. It explains the process for prioritizing each emergency based upon the medical symptoms reported to the dispatcher.",
+      "summary": "Enric Volante of the Arizona Daily Star provides guidance on using computer-aided dispatch data to analyze EMS response times, emphasizing the use of percentage-based goals rather than averages and the importance of choosing between ambulance and first responder metrics.",
       "keywords": [
-        "software",
-        "journalism",
-        "tools"
+        "dispatch",
+        "ambulance",
+        "response"
       ],
       "topics": [
-        "Journalism & Newsroom",
-        "Technology",
+        "Public Safety",
+        "Data & Databases",
         "Investigative Methods"
       ],
-      "technologies": [
-        "ClusterSeer",
-        "SAS",
-        "ParseRat",
-        "OS X",
-        "ArcView"
-      ],
+      "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },

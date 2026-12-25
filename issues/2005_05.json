@@ -226,26 +226,25 @@
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
-      "full_text": "Additional resources for journalists looking for hurricane and tropical storm information are available on the Web.\n\nThe University of Central Florida offers an interactive mapping application at http://hurricane.methaz.org that allows users to plot the results of different hurricane forecast models on one map. This allows journalists to get an idea about the uncertainty of the storm track.\n\nThe tropical weather tracking page from the U.S. Navy (www.nlmoc.navy.mil/cgi-bin/main.pl?tropical) contains downloadable shapefiles of forecast tracks that can be used in a GIS program and basic wind models.",
-      "summary": "This article highlights online resources for journalists covering hurricanes and tropical storms, including UCF's interactive hurricane forecast mapping tool and the U.S. Navy's tropical weather tracking page with downloadable forecast data.",
+      "affiliation": "IRE",
+      "full_text": "The IRE Resource Center offers tipsheets and stories for journalists who are interested in using computer-assisted reporting to examine bridge safety.\n\nMark Greenblatt of KHOU-Houston provides guidance on using the National Bridge Inventory database. (Tipsheet No. 2399)\n\nA Boston Globe investigation using the bridge data found that one of every seven bridges in Massachusetts was structurally deficient and in need of an overhaul. (Story No. 17011)\n\nContact the Resource Center at 573-882-3364 or rescntr@ire.org to order these.",
+      "summary": "The IRE Resource Center provides tipsheets and stories for journalists using computer-assisted reporting to investigate bridge safety, including guidance on the National Bridge Inventory database and a Boston Globe investigation finding that one in seven Massachusetts bridges is structurally deficient.",
       "keywords": [
-        "hurricane",
-        "journalists",
-        "forecasting"
+        "bridges",
+        "database",
+        "investigation"
       ],
       "topics": [
+        "Investigative Methods",
         "Public Safety",
-        "Technology",
-        "Journalism & Newsroom"
+        "Data & Databases"
       ],
       "technologies": [
-        "GIS",
-        "shapefile"
+        "National Bridge Inventory database"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -284,23 +283,21 @@
       "author_name": "",
       "author_title": "",
       "affiliation": "",
-      "full_text": "Additional resources for journalists looking for hurricane and tropical storm information are available on the Web.\n\nThe University of Central Florida offers an interactive mapping application at http://hurricane.methaz.org that allows users to plot the results of different hurricane forecast models on one map. This allows journalists to get an idea about the uncertainty of the storm track.\n\nThe tropical weather tracking page from the U.S. Navy (www.nlmoc.navy.mil/cgi-bin/main.pl?tropical) contains downloadable shapefiles of forecast tracks that can be used in a GIS program and basic wind models.",
-      "summary": "Online resources for journalists covering hurricanes and tropical storms include UCF's interactive mapping application for comparing forecast models and the U.S. Navy's tropical weather tracking page with downloadable shapefiles and wind data.",
+      "full_text": "The IRE Resource Center offers reprints of stories for journalists who are interested in learning more about covering emergency response using computer-assisted reporting. Some examples:\n\nRobert Davis of USA Today analyzed data collected from a survey he designed for a series about EMS response and heart attack survival. (Story No. 21418)\n\nBrad Branan of the Tucson Citizen used databases to find shortcomings with the city's fire department response. (Story No. 21752)\n\nContact the Resource Center at 573-882-3364 or rescntr@ire.org to order any of these reprints.",
+      "summary": "The IRE Resource Center offers reprints of investigative stories about emergency response coverage, including examples of computer-assisted reporting on EMS response times and fire department performance, available through direct contact.",
       "keywords": [
-        "hurricane",
-        "tracking",
-        "forecast"
+        "investigation",
+        "emergency",
+        "reporting"
       ],
       "topics": [
         "Investigative Methods",
-        "Technology"
+        "Public Safety"
       ],
-      "technologies": [
-        "GIS"
-      ],
+      "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },

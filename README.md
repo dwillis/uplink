@@ -1,6 +1,6 @@
 # Uplink
 
-An archive of **Uplink**, the newsletter of the National Institute for Computer-Assisted Reporting (NICAR), published from October 1990 through March 2007: 145 issues and roughly 1,930 articles, each with headline, full text, byline, affiliation, summary, keywords, topics, and technologies mentioned. Run `uv run python src/report.py` for current, exact numbers and any outstanding data-quality issues (`reports/report.md` is checked in and updated on each run).
+An archive of **Uplink**, the newsletter of the National Institute for Computer-Assisted Reporting (NICAR), published from October 1990 through March 2007: 145 issues and roughly 1,920 articles, each with headline, full text, byline, affiliation, summary, keywords, topics, and technologies mentioned. Run `uv run python src/report.py` for current, exact numbers and any outstanding data-quality issues (`reports/report.md` is checked in and updated on each run).
 
 ## Repository structure
 

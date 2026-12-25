@@ -18,7 +18,7 @@ import difflib
 import json
 import re
 
-from fidelity import IssueSource, missing_bylines, problems
+from fidelity import IssueSource, missing_bylines, problems, repeated_text
 from pipeline_common import (
     DATA_DIR,
     ISSUES_DIR,
@@ -190,6 +190,7 @@ def analyze_issue(stem, overrides):
         "data": data,
         "unfaithful": unfaithful,
         "uncredited": uncredited,
+        "repeated": repeated_text(articles),
         "num_articles": len(articles),
         "text_chars": text_chars,
         "captured_chars": captured_chars,
@@ -356,6 +357,7 @@ def render_markdown(report):
     lines.append(f"- Articles flagged as possibly truncated: {report['total_truncated']}")
     lines.append(f"- Articles that fail the comparison with their source: "
                  f"{sum(len(r['unfaithful']) for r in report['results'])}")
+    lines.append(f"- Pairs of entries storing the same text: {sum(len(r['repeated']) for r in report['results'])}")
     lines.append(f"- Names signed in the source but credited on no article: "
                  f"{sum(len(r['uncredited']) for r in report['results'])}")
     if report["toc_checked"]:
@@ -434,6 +436,12 @@ def render_markdown(report):
     for r in report["results"]:
         for u in r["unfaithful"]:
             lines.append(f"- {r['stem']} [{u['index']}] {u['headline'][:70]} — {u['reason']}")
+    lines.append("")
+
+    lines.append("## Entries storing the same text\n")
+    for r in report["results"]:
+        for i, j in r["repeated"]:
+            lines.append(f"- {r['stem']} [{i}] and [{j}] {r['data']['articles'][j]['headline'][:70]}")
     lines.append("")
 
     lines.append("## Signed in the source, credited on no article\n")

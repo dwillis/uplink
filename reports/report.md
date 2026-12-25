@@ -3,11 +3,12 @@
 ## Summary
 
 - Issues: 145 (PDFs: 145, text: 145)
-- Articles: 1936
+- Articles: 1921
 - Coverage bands: 145 green, 0 yellow, 0 red, 0 overridden
-- Articles flagged as possibly truncated: 206
-- Articles that fail the comparison with their source: 112
-- Names signed in the source but credited on no article: 42
+- Articles flagged as possibly truncated: 210
+- Articles that fail the comparison with their source: 109
+- Pairs of entries storing the same text: 0
+- Names signed in the source but credited on no article: 41
 - TOC cross-check ran on 145 issue(s), 9 headline(s) enumerated but not extracted
 - Unexplained schedule gaps: 9
 
@@ -20,12 +21,12 @@
 
 ## Metadata fill rates
 
-- Total articles: 1936
-- Missing author_name: 704 (36.4%)
+- Total articles: 1921
+- Missing author_name: 701 (36.5%)
 - Missing summary: 0 (0.0%)
 - Missing keywords: 0 (0.0%)
 - Missing topics: 0 (0.0%)
-- Missing technologies: 447 (23.1%)
+- Missing technologies: 444 (23.1%)
 - author_title values that look like an affiliation (should move to `affiliation`): 0
 
 ## Unexplained schedule gaps
@@ -54,11 +55,11 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 ## Possibly truncated articles
 
-<details><summary>102 issue(s) with flagged articles</summary>
+<details><summary>101 issue(s) with flagged articles</summary>
 
 
 **1990_11**
-- [2] If You Want To Use The Toxic Release Inventory — very short
+- [1] If You Want To Use The Toxic Release Inventory — very short
 
 **1990_12**
 - [1] If you want to use MDR. — very short
@@ -68,7 +69,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [4] Census Bureau Media Seminar Schedule — no sentence-ending punctuation
 
 **1991_04**
-- [5] LETTER TO THE EDITOR — no sentence-ending punctuation
+- [4] LETTER TO THE EDITOR — no sentence-ending punctuation
 
 **1991_05**
 - [1] UPLINK Subscription News — no sentence-ending punctuation
@@ -211,9 +212,9 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **1996_05**
 - [4] Pulitzer finalist for explanatory journalism 'Divided We Sprawl' — no sentence-ending punctuation
 - [9] Miss something? — very short
-- [16] Check out the IRE contest home page — very short
-- [18] NICARIANS moving on — very short
-- [19] Taxed to the limit? — no sentence-ending punctuation
+- [15] Check out the IRE contest home page — very short
+- [17] NICARIANS moving on — very short
+- [18] Taxed to the limit? — no sentence-ending punctuation
 
 **1996_07**
 - [4] Jyllands-Posten website notice — very short
@@ -240,7 +241,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [3] Cancer-causing chemicals — no sentence-ending punctuation
 - [4] Reproductive toxins — no sentence-ending punctuation
 - [10] IRE committees seeking volunteers — very short
-- [21] IRE-L and NICAR-L addresses — very short
+- [20] IRE-L and NICAR-L addresses — very short
 
 **1996_11**
 - [0] Uplink update — no sentence-ending punctuation
@@ -253,10 +254,10 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [24] Intermediate CAR seminar — very short
 
 **1996_12**
-- [5] Check out the AMA Web site — very short
-- [8] National Association of Fleet Managers notice — very short
-- [19] Science journalists — no sentence-ending punctuation
-- [20] IRE-L and NICAR-L addresses — very short
+- [4] Check out the AMA Web site — very short
+- [7] National Association of Fleet Managers notice — very short
+- [18] Science journalists — no sentence-ending punctuation
+- [19] IRE-L and NICAR-L addresses — very short
 
 **1997_01**
 - [1] Backgrounding sites — no sentence-ending punctuation
@@ -301,7 +302,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [7] Risky Behavior — no sentence-ending punctuation
 
 **1998_03**
-- [11] UPCOMING BOOT CAMPS — no sentence-ending punctuation
+- [9] UPCOMING BOOT CAMPS — no sentence-ending punctuation
 
 **1998_04**
 - [12] CFIC Mailing List — very short
@@ -325,12 +326,8 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **1998_12**
 - [9] STATS FROM THE ROAD — no sentence-ending punctuation
 
-**1999_01**
-- [0] Charting campaign cash — no sentence-ending punctuation
-- [4] Build-your-own tables — no sentence-ending punctuation
-
 **1999_03**
-- [11] Online and onward — no sentence-ending punctuation
+- [10] Online and onward — no sentence-ending punctuation
 
 **1999_04**
 - [1] THE PRICE OF CONCENTRATED COMPETITION — no sentence-ending punctuation
@@ -378,11 +375,14 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 **2000_11**
 - [4] Web links — very short
+- [6] Discarded and decayed — very short
 - [14] Web links — very short
 - [18] Beat Books — very short
 
 **2000_12**
+- [4] Tipsheets — very short
 - [6] Web links — very short
+- [7] Tipsheets — very short
 - [10] Tapes of panels from the National CAR Conference — no sentence-ending punctuation
 - [15] Web links — very short
 
@@ -394,8 +394,11 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [17] Lots of kids — no sentence-ending punctuation
 
 **2002_01**
+- [8] Links — very short
 - [18] Flipping a table — very short
 - [26] The stories mentioned in this edition of Uplink — very short
+- [32] Links — very short
+- [35] Links — very short
 
 **2002_05**
 - [7] Ordering data — very short
@@ -427,7 +430,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [1] Survey helps explain heart attack survival — no sentence-ending punctuation
 
 **2004_07**
-- [15] Winners — no sentence-ending punctuation
+- [8] readme.txt — very short
 
 **2004_09**
 - [9] Editor's note — very short
@@ -493,8 +496,8 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1995_11 [9] Beyond OSHA — only 68% of phrases found in source
 - 1995_12 [0] Hitching a free ride — stops at a 'continued on page' line
 - 1995_12 [2] Legal griefs — only 69% of phrases found in source
-- 1996_01 [6] Public-interest contributions and the candidates — stops at a 'continued on page' line
-- 1996_01 [8] From page four: Linking contributions — only 45% of phrases found in source
+- 1996_01 [5] Public-interest contributions and the candidates — stops at a 'continued on page' line
+- 1996_01 [7] From page four: Linking contributions — only 45% of phrases found in source
 - 1996_02 [13] The ABCs of CAR — only 56% of phrases found in source
 - 1996_04 [9] Two years at Pentium speed — skips source text equal to 34% of its length
 - 1996_08 [0] Getting down to business — skips source text equal to 37% of its length
@@ -503,23 +506,21 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1996_11 [2] Electronic FOIA Amendments get mixed review — skips source text equal to 44% of its length
 - 1996_11 [17] IRE committees always are on the lookout for good volunteers — stops at a 'continued on page' line
 - 1996_11 [18] Get your training — stops at a 'continued on page' line
-- 1996_12 [1] Rocking the rules — skips source text equal to 51% of its length
 - 1997_03 [4] Score! — only 66% of phrases found in source
 - 1997_05 [0] Disaster on Deadline — skips source text equal to 36% of its length
-- 1997_07 [1] Joining Hands — skips source text equal to 71% of its length
+- 1997_07 [1] Joining Hands — skips source text equal to 31% of its length
 - 1997_12 [1] Error Free Goof-proofing CAR — skips source text equal to 30% of its length
 - 1998_04 [5] FoxPro to Access and back again — skips source text equal to 34% of its length
 - 1998_06 [9] Boolean Logic Primer — only 66% of phrases found in source
-- 1998_10 [0] CAR-covered planet — skips source text equal to 38% of its length
+- 1998_10 [0] CAR-covered planet — skips source text equal to 35% of its length
 - 1998_10 [7] Jobs and Online CAR Projects notices — stops at a 'continued on page' line
-- 1998_10 [8] Environmental data — skips source text equal to 37% of its length
-- 1999_01 [9] UPCOMING BOOT CAMPS — only 57% of phrases found in source
-- 1999_01 [14] Using aviation safety documents (#677) — skips source text equal to 49% of its length
-- 1999_01 [16] Hidden hazards (#618) — stops at a 'continued on page' line
-- 1999_01 [21] Bits, Bytes and Barks — only 44% of phrases found in source
+- 1998_11 [0] UNITED STATS OF AMERICA — skips source text equal to 30% of its length
+- 1999_01 [7] UPCOMING BOOT CAMPS — only 57% of phrases found in source
+- 1999_01 [12] Using aviation safety documents (#677) — skips source text equal to 49% of its length
+- 1999_01 [14] Hidden hazards (#618) — stops at a 'continued on page' line
+- 1999_01 [19] Bits, Bytes and Barks — only 44% of phrases found in source
 - 1999_03 [0] Elderly evictions — skips source text equal to 40% of its length
-- 1999_03 [2] Money or mercy? — skips source text equal to 63% of its length
-- 1999_03 [13] Bits Bytes and Barks — only 58% of phrases found in source
+- 1999_03 [12] Bits Bytes and Barks — only 58% of phrases found in source
 - 1999_05 [0] Charting a flood — skips source text equal to 48% of its length
 - 1999_07 [1] DADS PAY LITTLE: Welfare fails — skips source text equal to 43% of its length
 - 1999_07 [2] CAMPAIGN FINANCE: Kiddie donors — skips source text equal to 37% of its length
@@ -539,7 +540,6 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 2002_01 [3] Poor airport security — skips source text equal to 50% of its length; stops at a 'continued on page' line
 - 2002_01 [4] CNN's 'Flight Risk' — skips source text equal to 57% of its length
 - 2002_01 [5] In-depth online — skips source text equal to 33% of its length
-- 2002_01 [9] Putting together the data puzzle — skips source text equal to 55% of its length
 - 2002_01 [19] Ranking with Excel — stops at a 'continued on page' line
 - 2002_03 [1] Building it from scratch: WTC victim database — stops at a 'continued on page' line
 - 2002_03 [2] Mining workplace data — skips source text equal to 49% of its length
@@ -559,8 +559,8 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 2004_03 [5] Tangled webs — stops at a 'continued on page' line
 - 2004_03 [18] Curl-ing apart Web documents — skips source text equal to 58% of its length
 - 2004_05 [5] Sex offenders — skips source text equal to 45% of its length
-- 2004_07 [8] Newspaper winners bank on CAR — stops at a 'continued on page' line
-- 2004_07 [14] PDF to text using XPDF — skips source text equal to 98% of its length
+- 2004_07 [9] Newspaper winners bank on CAR — stops at a 'continued on page' line
+- 2004_07 [15] PDF to text using XPDF — skips source text equal to 98% of its length
 - 2004_09 [4] Pollution beat book — skips source text equal to 234% of its length
 - 2004_11 [4] Scrape away — skips source text equal to 34% of its length
 - 2005_01 [4] Disaster aid — skips source text equal to 52% of its length
@@ -586,6 +586,9 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 2007_01 [14] TUNING UP YOUR ACCESS TABLES — skips source text equal to 37% of its length
 - 2007_03 [7] IRE spring training — only 58% of phrases found in source
 
+## Entries storing the same text
+
+
 ## Signed in the source, credited on no article
 
 Either a missing article, a co-author or contact who isn't the byline, or an OCR misspelling.
@@ -595,16 +598,15 @@ Either a missing article, a co-author or contact who isn't the byline, or an OCR
 - 1995_06: Fred Schulte, Seth Hambiin
 - 1995_12: Poynter Institute
 - 1996_04: Jeff Green
-- 1996_05: Fred Schulte, Russell Carollo
+- 1996_05: Ernie Slone, Fred Schulte, Russell Carollo
 - 1996_09: Alan Cox, Bill Loving, David Armstrong, Mike Himowitz, Mike Wendland, Tom Boyer
 - 1996_10: Aurelio Rojas
-- 1996_12: Jody Sowell
 - 1998_02: Kara Morisson
 - 1998_06: Sound Images
 - 1998_07: Sound Images
 - 1998_08: Sound Images
 - 1998_09: Sound Images
-- 1998_10: Russell Clemings, Sound Images
+- 1998_10: Sound Images
 - 1999_03: Ford Fessenden
 - 1999_04: Mike Hudson
 - 1999_06: Vince Gonzales

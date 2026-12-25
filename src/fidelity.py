@@ -122,6 +122,15 @@ def problems(score):
     return out
 
 
+def repeated_text(articles, threshold=0.8):
+    """Index pairs whose texts are essentially the same, each containing most
+    of the other. A column stored next to its own items doesn't count."""
+    sets = [set(phrases(tokens(a.get("full_text", "")))) for a in articles]
+    return [(i, j) for i in range(len(sets)) for j in range(i + 1, len(sets))
+            if sets[i] and sets[j]
+            and len(sets[i] & sets[j]) >= threshold * max(len(sets[i]), len(sets[j]))]
+
+
 def missing_bylines(source_text, credited):
     """Names signed in the source that no entry in `credited` (strings) carries."""
     known = "".join(tokens(" ".join(credited)))

@@ -216,22 +216,23 @@
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "CNN",
-      "full_text": "The CNN.com original project \"Flight Risk\" was reported by Mike Fish. Denise Prodigo-Herrmann conducted the database analysis. Kevin Drew was the editor. Emily Chen was the designer and worked with Ann Hoevel to develop graphics, charts and images. Meriah Doty also developed images. Robert Felker was the illustrator. Charles Rawls was the web editor. www.cnn.com/SPECIALS/2001/trade.center/flight.risk/",
-      "summary": "CNN's investigative project \"Flight Risk\" examines aviation-related issues through reporting by Mike Fish, supported by database analysis, editorial oversight, and multimedia design elements from a specialized team.",
+      "affiliation": "",
+      "full_text": "OMB Watch list of information removed from government Web sites: www.ombwatch.org/info/2001/access.html\n\nReporters Committee for Freedom of the Press: www.rcfp.org\n\nInvestigative Reporters and Editors FOI site: www.ire.org/foi/",
+      "summary": "The user has provided three resource links related to government information access, press freedom, and freedom of information for journalists and researchers.",
       "keywords": [
-        "aviation",
-        "investigation",
-        "CNN"
+        "access",
+        "resources",
+        "journalism"
       ],
       "topics": [
-        "Investigative Methods",
-        "Public Safety"
+        "Journalism & Newsroom"
       ],
-      "technologies": [],
+      "technologies": [
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -258,7 +259,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
-        "verified": false
+        "verified": true
       }
     },
     {
@@ -268,12 +269,12 @@
       "author_name": "",
       "author_title": "",
       "affiliation": "IRE",
-      "full_text": "More information on airline security is available from the following tipsheets in the IRE Resource Center:\n\nTipsheet #1210. Includes a list of agency Web sites, such as the National Transportation Safety Board and the Federal Aviation Administration. It also explains what each site can offer reporters investigating aviation safety.\n\nTipsheet #729. Covers how to use aviation safety documents when an aircraft crashes in your hometown, including information on what documents are obtainable and how to get them. documents. Audio tape is available through Gaylor MultiMedia, Inc., 888-310-3100, for $6, ask for tape #63.\n\nTipsheet #613. Explains how to use CAR to cover the aviation community. It includes a sample story from The Seattle Times, sources for covering aviation and sample documents from the Federal Aviation Administration. Audio tape available through Gaylor MultiMedia, Inc. 615-361-3611, for $6, ask for tape #14.\n\nTo order, call the Resource Center at 573-882-3364 or go to www.ire.org/resourcecenter/",
-      "summary": "The IRE Resource Center offers multiple tipsheets providing guidance for journalists investigating airline security and aviation safety, including information on relevant agencies, crash documentation, and computer-assisted reporting techniques.",
+      "full_text": "More information on covering aviation disasters is available from the following tipsheets in the IRE Resource Center:\n\nTipsheet #1210. Includes a list of agency Web sites such as the National Transportation Safety Board and the FAA. It also explains what each site can offer reporters investigating aviation safety.\n\nTipsheet #613. This package contains a tipsheet for using computer-assisted reporting when covering the aviation community, a sample story from The Seattle Times, sources for covering aviation and sample documents from the FAA.\n\nTipsheet #1211. This tipsheet gives a list of data useful for covering aviation safety and explains how each can be helpful for journalists. The tipsheet also includes a check list of what to do when a plane crashes to help the reporter find the information he or she is looking for more easily.\n\nTipsheet #1286. This 11-point tip sheet offers helpful advice on how and when to use data in the event of an airline crash, how to prepare the newsroom, which agencies are helpful sources of information.\n\nTo order, call the Resource Center at 573-882-3364 or go to www.ire.org/resourcecenter",
+      "summary": "The IRE Resource Center offers multiple tipsheets providing guidance for journalists covering aviation disasters, including information on government agencies like the NTSB and FAA, computer-assisted reporting techniques, aviation safety data, and protocols for responding to plane crashes.",
       "keywords": [
         "aviation",
-        "security",
-        "reporting"
+        "journalism",
+        "disasters"
       ],
       "topics": [
         "Public Safety",
@@ -285,7 +286,7 @@
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -296,22 +297,21 @@
       "author_name": "",
       "author_title": "",
       "affiliation": "IRE Resource Center",
-      "full_text": "Other stories on housing problems available from the IRE Resource Center:\n\nStory#17226 New Times Los Angeles reported that \"slum properties can be shuffled among a small cadre of co-conspirators, keeping law enforcement and housing activists at bay,\" revealing \"how a slumlord managed to defy the best efforts of housing enforcement officials and his own tenants to bring a substandard building up to code, even when he was slapped with a $455,000 judgment.\"\n\nStory#15948 The St. Paul Pioneer Press published a three-part report on \"chronic problem properties\" and the effect they have on the Twin Cities. \"At the heart of the issue,\" the newspaper reported, \"is a badly broken system, rife with legal loopholes, spotty enforcement and too few penalties for lawbreakers.\" The newspaper found that \"more than 6,400 properties in St. Paul and another 22,000 in Minneapolis have failed to comply with housing codes for two years or longer,\" inspectors are unwilling to crack down on the offenders and \"a small group of landlords account for a disproportionate number of complaints.\"\n\nTo order, call the Resource Center at 573-882-3364 or go to www.ire.org/resourcecenter/",
-      "summary": "The IRE Resource Center offers investigative journalism stories exposing housing code violations and slumlord practices, including reports on how landlords evade enforcement and how systemic legal loopholes enable chronic problem properties across major cities.",
+      "full_text": "Other aviation safety stories available from the IRE Resource Center:\n\nStory #12191. In 1995, U.S. News & World Report published an article saying that \"When passengers board an airplane, they expect the highest level of safety. In the United States, it is the Federal Aviation Administration's job to make sure they get it In a total of five crashes last year, the National Transportation Safety Board (NTSB) indicated that the FAA had fallen short, either failing to enforce its own rules or siding with airlines to oppose what many pilots and passengers considered sensible reform. Commercial air travel in the United States today is safer than in most places. But a three-month U.S. News examination of the FAA's enforcement record reveals significant lapses.\n\nStory #16047. In 1999, the Arizona Republic reported: \"The Federal Aviation Administration in Washington waived a $2.5 million fine against America West Airlines in July despite objections from the agency's Phoenix inspectors. America West, slapped with a $5 million fine last year over safety and maintenance violations, had not fully complied with an agreement to fix the problems, according to FAA inspectors in Phoenix who oversee the airline.\"\n\nTo order, call the Resource Center at 573-882-3364 or go to www.ire.org/resourcecenter.",
+      "summary": "The text presents two aviation safety stories from the IRE Resource Center: a 1995 U.S. News & World Report investigation finding that the FAA had enforcement lapses and failed to prevent crashes, and a 1999 Arizona Republic story about the FAA waiving a $2.5 million fine against America West Airlines despite safety violations and inspector objections.",
       "keywords": [
-        "housing",
-        "enforcement",
-        "landlords"
+        "aviation",
+        "FAA",
+        "safety"
       ],
       "topics": [
-        "Investigative Methods",
-        "Business & Economy",
-        "Government & Politics"
+        "Public Safety",
+        "Investigative Methods"
       ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -404,23 +404,22 @@
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "IRE and NICAR",
-      "full_text": "Other stories on housing problems available from the IRE Resource Center:\n\nStory#17226 New Times Los Angeles reported that \"slum properties can be shuffled among a small cadre of co-conspirators, keeping law enforcement and housing activists at bay,\" revealing \"how a slumlord managed to defy the best efforts of housing enforcement officials and his own tenants to bring a substandard building up to code, even when he was slapped with a $455,000 judgment.\"\n\nStory#15948 The St. Paul Pioneer Press published a three-part report on \"chronic problem properties\" and the effect they have on the Twin Cities. \"At the heart of the issue,\" the newspaper reported, \"is a badly broken system, rife with legal loopholes, spotty enforcement and too few penalties for lawbreakers.\" The newspaper found that \"more than 6,400 properties in St. Paul and another 22,000 in Minneapolis have failed to comply with housing codes for two years or longer,\" inspectors are unwilling to crack down on the offenders and \"a small group of landlords account for a disproportionate number of complaints.\"\n\nTo order, call the Resource Center at 573-882-3364 or go to www.ire.org/resourcecenter/",
-      "summary": "The IRE Resource Center highlights investigative journalism stories exposing systemic failures in housing enforcement, including how slumlords exploit legal loopholes and evade penalties while thousands of properties remain substandard.",
+      "affiliation": "IRE",
+      "full_text": "Other stories on investigating security available from the IRE Resource Center:\n\nStory #15930. \"Military's lax security putting weapons on the streets,\" The (Sacramento, Calif.) Bee. This story documents the General Accounting Office's probes of security at military bases, which lead to theft and sales of the military's weapons, including missiles and explosives, on the street.\n\nStory #17462. \"Open Door Policy,\" NBC News Dateline. This investigation uncovers \"dangerous lapses in security at various motel chains across the country.\"\n\nStory #15346. \"High school security,\" WSOC-TV (Charlotte). This story looks at the reliability of security measures, including hand-held metal detectors, being used by the county school system at high school football games.\n\nTo order, call the Resource Center at 573-882-3364 or go to www.ire.org/resourcecenter.",
+      "summary": "The IRE Resource Center offers three investigative journalism stories examining security vulnerabilities: military base weapons theft, motel chain security lapses, and high school stadium metal detector reliability.",
       "keywords": [
-        "slumlords",
-        "enforcement",
-        "housing"
+        "security",
+        "investigation",
+        "vulnerabilities"
       ],
       "topics": [
-        "Business & Economy",
-        "Investigative Methods",
-        "Government & Politics"
+        "Public Safety",
+        "Investigative Methods"
       ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -657,22 +656,25 @@
       "author_name": "",
       "author_title": "",
       "affiliation": "IRE and NICAR",
-      "full_text": "The IRE and NICAR data library offers these databases that can pinpoint information:\n\nFAA Enforcements A database of FAA enforcement actions against airlines, pilots, mechanics, and designees.\n\nFAA Service Difficulty Reports: A database of maintenance incidents collected by the FAA for the purpose of tracking repair problems with commercial, private, and military aircraft, and aircraft componentry.\n\nFAA Accidents and Incidents: A database of mainly U.S. flights where there was an accident or an incident, including crashes, collisions, deaths, injuries, major mechanical problems or costly damages.\n\nFAA Aircraft Registry: A listing of all aircraft and aircraft owners registered in the United States.\n\nFAA Airmen Directory: The FAA Airmen Directory is a listing of pilots and other airmen, including the type of certificate(s) they hold and their ratings.\n\nNASA Air Safety Reporting System: A database of anonymous reports of airplane safety submitted by pilots, flight attendants, air traffic controllers and passengers.\n\nFor more information about the database library's collection, including purchase prices, go to www.ire.org/datalibrary/databases/. To order data, contact NICAR at 573-884-7711 or download an order form at www.ire.org/datalibrary/orderform/orderform.pdf",
-      "summary": "The IRE and NICAR data library provides comprehensive FAA and NASA databases for investigative journalists to research aviation safety, enforcement actions, maintenance issues, accidents, aircraft ownership, pilot credentials, and anonymous safety reports.",
+      "full_text": "The IRE Campaign Finance Information Center now offers a search page to locate federal contracts. Using the lookup, enter the name of a company, and the database will return any matching contract actions between fiscal year 1992 and 2000. The database includes details such as amount awarded to that business, the work involved and what type of solicitation process was involved. By looking at the \"place of performance\" field, you can see what jobs are taking place with federal money in your community. You will also eventually be able to connect the company to campaign contributions it made to federal candidates and in some states for which data was available. Because of space limitations, only a portion of the entire database is online. The entire dataset is available for purchase through the NICAR database library. http://www.campaignfinance.org/fpds/index.html",
+      "summary": "The IRE Campaign Finance Information Center launches a new search tool allowing users to locate federal contracts awarded between 1992 and 2000, with details on contract amounts, work descriptions, and performance locations, while enabling connections between companies and their campaign contributions.",
       "keywords": [
-        "aviation",
-        "databases",
-        "FAA"
+        "contracts",
+        "database",
+        "transparency"
       ],
       "topics": [
         "Data & Databases",
-        "Public Safety",
-        "Investigative Methods"
+        "Business & Economy",
+        "Government & Politics"
       ],
-      "technologies": [],
+      "technologies": [
+        "EDGAR",
+        "Nexis"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -874,23 +876,25 @@
       "headline": "Links",
       "kicker": "readme.txt",
       "author_name": "",
-      "author_title": "Reporter",
-      "affiliation": "CNN",
-      "full_text": "The CNN.com original project \"Flight Risk\" was reported by Mike Fish. Denise Prodigo-Herrmann conducted the database analysis. Kevin Drew was the editor. Emily Chen was the designer and worked with Ann Hoevel to develop graphics, charts and images. Meriah Doty also developed images. Robert Felker was the illustrator. Charles Rawls was the web editor. www.cnn.com/SPECIALS/2001/trade.center/flight.risk/",
-      "summary": "CNN's investigative project 'Flight Risk' reports on aviation security issues, featuring database analysis and multimedia elements developed by a specialized team of journalists, editors, and designers.",
+      "author_title": "",
+      "affiliation": "",
+      "full_text": "FAA Flights Standards Service: av-info.faa.gov/ FAA Civil Aviation Registry: registry.faa.gov/\n\nAviation Research Group/US Inc.: www.aviationresearch.com",
+      "summary": "The article provides information about three aviation-related resources: the FAA Flight Standards Service website for flight standards information, the FAA Civil Aviation Registry for aircraft registration data, and the Aviation Research Group/US Inc. website for aviation research.",
       "keywords": [
+        "FAA",
         "aviation",
-        "investigation",
-        "security"
+        "registry"
       ],
       "topics": [
-        "Investigative Methods",
         "Public Safety"
       ],
-      "technologies": [],
+      "technologies": [
+        "Internet",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -968,26 +972,24 @@
       "headline": "Links",
       "kicker": "readme.txt",
       "author_name": "",
-      "author_title": "Reporter",
-      "affiliation": "CNN",
-      "full_text": "The CNN.com original project \"Flight Risk\" was reported by Mike Fish. Denise Prodigo-Herrmann conducted the database analysis. Kevin Drew was the editor. Emily Chen was the designer and worked with Ann Hoevel to develop graphics, charts and images. Meriah Doty also developed images. Robert Felker was the illustrator. Charles Rawls was the web editor. www.cnn.com/SPECIALS/2001/trade.center/flight.risk/",
-      "summary": "CNN's investigative project 'Flight Risk' examined aviation security issues, combining reporting by Mike Fish with database analysis and multimedia elements created by a team of editors, designers, and illustrators.",
+      "author_title": "",
+      "affiliation": "",
+      "full_text": "To download ColdFusion Express Server go to: www.macromedia.com/software/coldfusion/trial/cf_server_express.html\n\nTo browse the documentation, including a great ColdFusion tutorial included in the software go to: futurecar.umd.edu/CFDOCS/\n\nFor more on ColdFusion, go to: www.macromedia.com/software/coldfusion/",
+      "summary": "This article provides resources for downloading ColdFusion Express Server from Macromedia and accessing documentation and tutorials for learning ColdFusion development.",
       "keywords": [
-        "aviation",
-        "investigation",
-        "security"
+        "ColdFusion",
+        "download",
+        "documentation"
       ],
       "topics": [
-        "Investigative Methods",
-        "Public Safety",
         "Technology"
       ],
       "technologies": [
-        "World Wide Web"
+        "ColdFusion"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     }
