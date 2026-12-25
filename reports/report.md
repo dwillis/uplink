@@ -9,7 +9,7 @@
 - Articles that fail the comparison with their source: 109
 - Pairs of entries storing the same text: 0
 - Names signed in the source but credited on no article: 41
-- TOC cross-check ran on 145 issue(s), 9 headline(s) enumerated but not extracted
+- TOC cross-check ran on 145 issue(s), 8 headline(s) enumerated but not extracted
 - Unexplained schedule gaps: 9
 
 ## File coverage
@@ -170,7 +170,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [5] Organ transplants tracked on-line — very short
 
 **1995_07**
-- [2] Best votes money can buy — no sentence-ending punctuation
+- [2] Paying the bills — no sentence-ending punctuation
 - [6] They're in the money — no sentence-ending punctuation
 
 **1995_09**
@@ -210,7 +210,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [16] Grants available for investigative journalism — no sentence-ending punctuation
 
 **1996_05**
-- [4] Pulitzer finalist for explanatory journalism 'Divided We Sprawl' — no sentence-ending punctuation
+- [4] 'Divided We Sprawl' — no sentence-ending punctuation
 - [9] Miss something? — very short
 - [15] Check out the IRE contest home page — very short
 - [17] NICARIANS moving on — very short
@@ -284,7 +284,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [10] Get your training — no sentence-ending punctuation
 
 **1997_08**
-- [10] Seminars, bootcamps, conferences — no sentence-ending punctuation
+- [10] Get your training — no sentence-ending punctuation
 
 **1997_09**
 - [11] Get your training — no sentence-ending punctuation
@@ -324,14 +324,14 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [14] Society of Environmental Journalists notice — no sentence-ending punctuation
 
 **1998_12**
-- [9] STATS FROM THE ROAD — no sentence-ending punctuation
+- [9] Calculating inflation — no sentence-ending punctuation
 
 **1999_03**
 - [10] Online and onward — no sentence-ending punctuation
 
 **1999_04**
-- [1] THE PRICE OF CONCENTRATED COMPETITION — no sentence-ending punctuation
-- [9] TECH TIP — no sentence-ending punctuation
+- [1] Investor burden — no sentence-ending punctuation
+- [9] Quantifying nulls — no sentence-ending punctuation
 
 **1999_05**
 - [4] FOR MORE FLOOD RESOURCES SEE IRE RESOURCE CENTER TIPSHEET #186 — no sentence-ending punctuation
@@ -485,18 +485,18 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1992_07 [6] Tech Tips — only 26% of phrases found in source
 - 1993_01 [0] Read this before scanning text — skips source text equal to 42% of its length
 - 1993_08 [2] Programming? As easy as SQL — skips source text equal to 90% of its length
-- 1994_11 [1] Life after CAR Trek — skips source text equal to 38% of its length
+- 1994_11 [1] Where do we go from here? — skips source text equal to 38% of its length
 - 1994_12 [4] AP scores with big FEC project — skips source text equal to 44% of its length
 - 1995_01 [1] Restaurants on CAR menu — skips source text equal to 30% of its length
-- 1995_02 [2] Property tax records disclose wealth of stories — stops at a 'continued on page' line
+- 1995_02 [2] Looking for haystacks in data — stops at a 'continued on page' line
 - 1995_04 [2] What's affecting test scores? — stops at a 'continued on page' line
-- 1995_07 [2] Best votes money can buy — stops at a 'continued on page' line
+- 1995_07 [2] Paying the bills — stops at a 'continued on page' line
 - 1995_10 [11] U.S. Patent and Trademark Office announcement — skips source text equal to 70% of its length
 - 1995_10 [17] Join NICAR on the Internet — only 59% of phrases found in source
 - 1995_11 [9] Beyond OSHA — only 68% of phrases found in source
 - 1995_12 [0] Hitching a free ride — stops at a 'continued on page' line
 - 1995_12 [2] Legal griefs — only 69% of phrases found in source
-- 1996_01 [5] Public-interest contributions and the candidates — stops at a 'continued on page' line
+- 1996_01 [5] Linking money before the vote — stops at a 'continued on page' line
 - 1996_01 [7] From page four: Linking contributions — only 45% of phrases found in source
 - 1996_02 [13] The ABCs of CAR — only 56% of phrases found in source
 - 1996_04 [9] Two years at Pentium speed — skips source text equal to 34% of its length
@@ -506,15 +506,15 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1996_11 [2] Electronic FOIA Amendments get mixed review — skips source text equal to 44% of its length
 - 1996_11 [17] IRE committees always are on the lookout for good volunteers — stops at a 'continued on page' line
 - 1996_11 [18] Get your training — stops at a 'continued on page' line
-- 1997_03 [4] Score! — only 66% of phrases found in source
+- 1997_03 [4] CAR assists sports writers — only 66% of phrases found in source
 - 1997_05 [0] Disaster on Deadline — skips source text equal to 36% of its length
-- 1997_07 [1] Joining Hands — skips source text equal to 31% of its length
-- 1997_12 [1] Error Free Goof-proofing CAR — skips source text equal to 30% of its length
+- 1997_07 [1] Papers help start CAR — skips source text equal to 31% of its length
+- 1997_12 [1] Goof-proofing CAR — skips source text equal to 30% of its length
 - 1998_04 [5] FoxPro to Access and back again — skips source text equal to 34% of its length
 - 1998_06 [9] Boolean Logic Primer — only 66% of phrases found in source
 - 1998_10 [0] CAR-covered planet — skips source text equal to 35% of its length
 - 1998_10 [7] Jobs and Online CAR Projects notices — stops at a 'continued on page' line
-- 1998_11 [0] UNITED STATS OF AMERICA — skips source text equal to 30% of its length
+- 1998_11 [0] Census preparation — skips source text equal to 30% of its length
 - 1999_01 [7] UPCOMING BOOT CAMPS — only 57% of phrases found in source
 - 1999_01 [12] Using aviation safety documents (#677) — skips source text equal to 49% of its length
 - 1999_01 [14] Hidden hazards (#618) — stops at a 'continued on page' line
@@ -522,9 +522,9 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1999_03 [0] Elderly evictions — skips source text equal to 40% of its length
 - 1999_03 [12] Bits Bytes and Barks — only 58% of phrases found in source
 - 1999_05 [0] Charting a flood — skips source text equal to 48% of its length
-- 1999_07 [1] DADS PAY LITTLE: Welfare fails — skips source text equal to 43% of its length
-- 1999_07 [2] CAMPAIGN FINANCE: Kiddie donors — skips source text equal to 37% of its length
-- 1999_11 [0] KIDS AND VIOLENCE: Behind school walls — skips source text equal to 38% of its length
+- 1999_07 [1] Welfare fails — skips source text equal to 43% of its length
+- 1999_07 [2] Kiddie donors — skips source text equal to 37% of its length
+- 1999_11 [0] Behind school walls — skips source text equal to 38% of its length
 - 1999_11 [3] A few of the stories on school violence at the IRE Resource Center — stops at a 'continued on page' line
 - 1999_11 [7] Tipsheets available from the IRE Resource Center — stops at a 'continued on page' line
 - 1999_12 [0] In pursuit of data — skips source text equal to 42% of its length

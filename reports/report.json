@@ -1,7 +1,7 @@
 {
   "total_articles": 1921,
   "total_truncated": 210,
-  "total_toc_missing": 9,
+  "total_toc_missing": 8,
   "unfaithful": {
     "1991_02": [
       {
@@ -65,7 +65,7 @@
     "1994_11": [
       {
         "index": 1,
-        "headline": "Life after CAR Trek",
+        "headline": "Where do we go from here?",
         "reason": "skips source text equal to 38% of its length"
       }
     ],
@@ -86,7 +86,7 @@
     "1995_02": [
       {
         "index": 2,
-        "headline": "Property tax records disclose wealth of stories",
+        "headline": "Looking for haystacks in data",
         "reason": "stops at a 'continued on page' line"
       }
     ],
@@ -100,7 +100,7 @@
     "1995_07": [
       {
         "index": 2,
-        "headline": "Best votes money can buy",
+        "headline": "Paying the bills",
         "reason": "stops at a 'continued on page' line"
       }
     ],
@@ -138,7 +138,7 @@
     "1996_01": [
       {
         "index": 5,
-        "headline": "Public-interest contributions and the candidates",
+        "headline": "Linking money before the vote",
         "reason": "stops at a 'continued on page' line"
       },
       {
@@ -200,7 +200,7 @@
     "1997_03": [
       {
         "index": 4,
-        "headline": "Score!",
+        "headline": "CAR assists sports writers",
         "reason": "only 66% of phrases found in source"
       }
     ],
@@ -214,14 +214,14 @@
     "1997_07": [
       {
         "index": 1,
-        "headline": "Joining Hands",
+        "headline": "Papers help start CAR",
         "reason": "skips source text equal to 31% of its length"
       }
     ],
     "1997_12": [
       {
         "index": 1,
-        "headline": "Error Free Goof-proofing CAR",
+        "headline": "Goof-proofing CAR",
         "reason": "skips source text equal to 30% of its length"
       }
     ],
@@ -254,7 +254,7 @@
     "1998_11": [
       {
         "index": 0,
-        "headline": "UNITED STATS OF AMERICA",
+        "headline": "Census preparation",
         "reason": "skips source text equal to 30% of its length"
       }
     ],
@@ -302,19 +302,19 @@
     "1999_07": [
       {
         "index": 1,
-        "headline": "DADS PAY LITTLE: Welfare fails",
+        "headline": "Welfare fails",
         "reason": "skips source text equal to 43% of its length"
       },
       {
         "index": 2,
-        "headline": "CAMPAIGN FINANCE: Kiddie donors",
+        "headline": "Kiddie donors",
         "reason": "skips source text equal to 37% of its length"
       }
     ],
     "1999_11": [
       {
         "index": 0,
-        "headline": "KIDS AND VIOLENCE: Behind school walls",
+        "headline": "Behind school walls",
         "reason": "skips source text equal to 38% of its length"
       },
       {
