@@ -56,7 +56,8 @@
         "Quattro Pro",
         "Paradox",
         "SPSS",
-        "CD-ROM"
+        "CD-ROM",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -88,7 +89,8 @@
         "Maptitude",
         "Excel",
         "SPSS",
-        "mainframe"
+        "mainframe",
+        "ArcInfo"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -143,7 +145,10 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "FoxPro",
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -171,7 +176,8 @@
       ],
       "technologies": [
         "Excel",
-        "spreadsheet"
+        "spreadsheet",
+        "Metro Market Trends"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

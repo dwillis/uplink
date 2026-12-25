@@ -146,7 +146,9 @@
       "technologies": [
         "Access",
         "Excel",
-        "Listserv"
+        "Listserv",
+        "GIS",
+        "Freehand"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -175,7 +177,8 @@
       ],
       "technologies": [
         "Excel",
-        "spreadsheet"
+        "spreadsheet",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -321,7 +324,10 @@
         "Oracle",
         "Informix",
         "Internet",
-        "America Online"
+        "America Online",
+        "ColdFusion",
+        "UniQuery",
+        "Windows"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -379,7 +385,11 @@
       "technologies": [
         "Ferrett",
         "Java",
-        "Excel"
+        "Excel",
+        "Current Population Survey",
+        "National Health and Nutrition Examination Survey",
+        "National Health Interview Survey",
+        "National Ambulatory Medical Care Survey"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

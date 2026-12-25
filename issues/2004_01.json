@@ -23,7 +23,10 @@
       ],
       "technologies": [
         "GIS",
-        "World Wide Web"
+        "World Wide Web",
+        "ArcView",
+        "shapefile",
+        "CD-ROM"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -50,7 +53,10 @@
         "Data & Databases"
       ],
       "technologies": [
-        "spreadsheet"
+        "spreadsheet",
+        "Access",
+        "ArcView",
+        "FTP"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -76,7 +82,11 @@
         "Crime & Justice",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "TRAC",
+        "Excel",
+        "PACER"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -244,7 +254,10 @@
       "technologies": [
         "FARS",
         "Access",
-        "ArcView"
+        "ArcView",
+        "GIS",
+        "shapefile",
+        "PostScript"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -276,7 +289,10 @@
         "SAS",
         "Stata",
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "dBase",
+        "Access",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -334,11 +350,15 @@
         "Excel",
         "Access",
         "ASP",
-        "Windows 2000",
+        "Windows",
         "Visual Studio",
         "SQL Server",
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "Microsoft Visual Studio",
+        "AnyWho",
+        "HTML",
+        "Personal Web Server"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -367,7 +387,10 @@
       ],
       "technologies": [
         "GIS",
-        "ClusterSeer"
+        "ClusterSeer",
+        "BoundarySeer",
+        "ArcView",
+        "SPSS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -399,7 +422,19 @@
         "SQL",
         "dBase",
         "SQL Server",
-        "Data Transformation Services"
+        "Data Transformation Services",
+        "C",
+        "C++",
+        "Java",
+        "C#",
+        "CPAN",
+        "PEAR",
+        "ADODB",
+        "Access",
+        "PostgreSQL",
+        "Oracle",
+        "ASP",
+        "Visual Basic"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

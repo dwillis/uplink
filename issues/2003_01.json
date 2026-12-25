@@ -56,7 +56,8 @@
       "technologies": [
         "CD-ROM",
         "MAUDE",
-        "World Wide Web"
+        "World Wide Web",
+        "SQL Server"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -84,7 +85,9 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "MAUDE"
+        "MAUDE",
+        "FDA Adverse Event Reporting System",
+        "AERS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -196,7 +199,9 @@
         "Data & Databases",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -276,7 +281,9 @@
         "Technology"
       ],
       "technologies": [
-        "Lotus 1-2-3"
+        "Lotus 1-2-3",
+        "DOS",
+        "Windows"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -304,7 +311,8 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "spreadsheet"
+        "spreadsheet",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -337,7 +345,8 @@
         "FoxPro",
         "SQL Server",
         "Excel",
-        "CD-ROM"
+        "CD-ROM",
+        "ASCII"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -365,7 +374,9 @@
         "Health & Environment"
       ],
       "technologies": [
-        "FoxPro"
+        "FoxPro",
+        "Access",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -397,7 +408,8 @@
         "Excel",
         "Access",
         "FoxPro",
-        "SQL"
+        "SQL",
+        "Word"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -432,7 +444,14 @@
         "Java Runtime Environment",
         "Windows",
         "Linux",
-        "Adabas"
+        "Adabas",
+        "OpenOffice",
+        "Word",
+        "Access",
+        "MySQL",
+        "PostgreSQL",
+        "ODBC",
+        "DBF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

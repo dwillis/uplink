@@ -23,7 +23,8 @@
         "Demographics & Census"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -82,7 +83,8 @@
       ],
       "technologies": [
         "CD-ROM",
-        "Internet"
+        "Internet",
+        "HTML"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -144,7 +146,14 @@
         "Internet",
         "CompuServe",
         "Dialog",
-        "modem/BBS"
+        "modem/BBS",
+        "World Wide Web",
+        "dBase",
+        "Excel",
+        "FoxPro",
+        "Access",
+        "MapInfo",
+        "Listserv"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

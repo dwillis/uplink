@@ -26,7 +26,7 @@
 - Missing summary: 0 (0.0%)
 - Missing keywords: 0 (0.0%)
 - Missing topics: 0 (0.0%)
-- Missing technologies: 444 (23.1%)
+- Missing technologies: 393 (20.5%)
 - author_title values that look like an affiliation (should move to `affiliation`): 0
 
 ## Unexplained schedule gaps

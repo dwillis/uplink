@@ -49,7 +49,10 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "CD-ROM"
+        "CD-ROM",
+        "Internet",
+        "fax",
+        "floppy disk"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -162,7 +165,9 @@
       "technologies": [
         "9-track tape",
         "FoxPro",
-        "PC"
+        "PC",
+        "Toxic Release Inventory",
+        "Paradox"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -215,7 +220,8 @@
         "Business & Economy"
       ],
       "technologies": [
-        "mainframe"
+        "mainframe",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

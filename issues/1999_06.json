@@ -22,7 +22,10 @@
         "Investigative Methods",
         "Government & Politics"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access",
+        "floppy disk"
+      ],
       "provenance": {
         "extracted_by": "pre-v2",
         "extracted_at": "",
@@ -86,7 +89,8 @@
         "Combat Area Casualty File",
         "Situation Report Army File",
         "Email",
-        "Listserv"
+        "Listserv",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -116,7 +120,8 @@
       "technologies": [
         "Access",
         "Excel",
-        "zip drives"
+        "zip drives",
+        "Uniform Crime Reports"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -149,7 +154,12 @@
         "Profile",
         "PC",
         "modem/BBS",
-        "Internet"
+        "Internet",
+        "DOS",
+        "Norton encryption",
+        "PGP",
+        "World Wide Web",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -179,7 +189,8 @@
       "technologies": [
         "SPSS",
         "SAS",
-        "CD-ROM"
+        "CD-ROM",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -208,7 +219,8 @@
       ],
       "technologies": [
         "Access",
-        "FoxPro"
+        "FoxPro",
+        "FIPS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

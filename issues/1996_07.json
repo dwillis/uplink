@@ -81,7 +81,8 @@
       "technologies": [
         "Internet",
         "World Wide Web",
-        "gopher"
+        "gopher",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -223,7 +224,7 @@
       "technologies": [
         "World Wide Web",
         "dBase",
-        "AskSam",
+        "askSam",
         "CSV"
       ],
       "provenance": {
@@ -428,7 +429,9 @@
         "Excel",
         "FoxPro",
         "Paradox",
-        "Word"
+        "Word",
+        "CSV",
+        "DBF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -510,7 +513,9 @@
       "technologies": [
         "Internet",
         "World Wide Web",
-        "gopher"
+        "gopher",
+        "MapQuest",
+        "Usenet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

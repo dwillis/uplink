@@ -24,7 +24,8 @@
       ],
       "technologies": [
         "Access",
-        "comma-delimited"
+        "CSV",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -109,7 +110,17 @@
       "technologies": [
         "Intranet",
         "Access",
-        "Client-server"
+        "Client-server",
+        "SQL Server",
+        "ODBC",
+        "FrontPage",
+        "ASP",
+        "VBScript",
+        "ColdFusion",
+        "MySQL",
+        "Pentium",
+        "Windows",
+        "Unix"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -140,7 +151,9 @@
         "Intranet",
         "Internet",
         "World Wide Web",
-        "CD-ROM"
+        "CD-ROM",
+        "Nexis",
+        "Dialogselect"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -174,7 +187,8 @@
         "World Wide Web",
         "Google",
         "Deja",
-        "MapQuest"
+        "MapQuest",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -199,7 +213,10 @@
       "topics": [
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Microsoft Office"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -387,7 +404,10 @@
       "technologies": [
         "Corel Paradox",
         "Access",
-        "FoxPro"
+        "FoxPro",
+        "magnetic tape",
+        "FTP",
+        "CD-ROM"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

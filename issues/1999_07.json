@@ -168,7 +168,8 @@
       "technologies": [
         "Excel",
         "CD-ROM",
-        "Internet"
+        "Internet",
+        "ISIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -224,7 +225,9 @@
       ],
       "technologies": [
         "Access",
-        "Excel"
+        "Excel",
+        "floppy disk",
+        "Word"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -251,7 +254,9 @@
         "Government & Politics",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "floppy disk"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -349,7 +354,8 @@
         "Aerial",
         "Excel",
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "ASCII"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -409,7 +415,9 @@
       "technologies": [
         "Internet",
         "World Wide Web",
-        "FTP"
+        "FTP",
+        "HMDA",
+        "Uniform Crime Reports"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

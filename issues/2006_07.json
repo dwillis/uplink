@@ -59,7 +59,9 @@
         "Access",
         "Nexis",
         "Dun & Bradstreet",
-        "Guidestar Premium"
+        "Guidestar Premium",
+        "Hoover's",
+        "Form 990"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -88,7 +90,8 @@
       ],
       "technologies": [
         "Access",
-        "spreadsheet"
+        "spreadsheet",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -178,7 +181,9 @@
         "ArcMap",
         "GIS",
         "Access",
-        "GPS"
+        "GPS",
+        "Google Maps",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -268,7 +273,17 @@
         "IBM AIX",
         "HP-UX",
         "XPDF",
-        "PDFTOTEXT"
+        "PDFTOTEXT",
+        "Foxit",
+        "PDF2XL",
+        "Able2Extract Pro",
+        "OCR",
+        "Windows",
+        "Macintosh",
+        "Palm",
+        "floppy disk",
+        "Word",
+        "HTML"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -296,7 +311,8 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "SPSS"
+        "SPSS",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

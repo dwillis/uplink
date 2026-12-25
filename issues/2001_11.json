@@ -26,7 +26,8 @@
         "FTP",
         "dBase",
         "Access",
-        "SQL"
+        "SQL",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -55,7 +56,11 @@
       ],
       "technologies": [
         "Excel",
-        "spreadsheet"
+        "spreadsheet",
+        "FoxPro",
+        "modem/BBS",
+        "Monarch",
+        "FARS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -142,7 +147,8 @@
         "Access",
         "Excel",
         "Paradox",
-        "DBF"
+        "DBF",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -171,7 +177,9 @@
       ],
       "technologies": [
         "Excel",
-        "Nexis"
+        "Nexis",
+        "CD-ROM",
+        "9-track tape"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -285,7 +293,9 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Access"
+        "Access",
+        "PC",
+        "floppy disk"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -314,7 +324,9 @@
       ],
       "technologies": [
         "Excel",
-        "Access"
+        "Access",
+        "Macintosh",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -350,7 +362,20 @@
         "Apache",
         "PHP",
         "CD-ROM",
-        "Internet"
+        "Internet",
+        "PostgreSQL",
+        "Mapserver",
+        "Python",
+        "StarOffice",
+        "Gnumeric",
+        "ODBC",
+        "Windows",
+        "Macintosh",
+        "OS/2",
+        "GIS",
+        "ArcIMS",
+        "ASP",
+        "Intel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -379,7 +404,9 @@
       ],
       "technologies": [
         "Access",
-        "DBF"
+        "DBF",
+        "Excel",
+        "PDF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -24,7 +24,12 @@
       ],
       "technologies": [
         "Census",
-        "Toxic Release Inventory"
+        "Toxic Release Inventory",
+        "CD-ROM",
+        "mainframe",
+        "PC",
+        "Email",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -55,7 +60,10 @@
         "Excel",
         "Access",
         "CD-ROM",
-        "ASCII"
+        "ASCII",
+        "ArcGIS",
+        "SPSS",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -338,7 +346,8 @@
         "GIS",
         "GPS",
         "ArcView",
-        "PC"
+        "PC",
+        "modem/BBS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -368,7 +377,8 @@
       "technologies": [
         "ArcView",
         "shapefile",
-        "GIS"
+        "GIS",
+        "ArcGIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -399,7 +409,7 @@
         "GIS",
         "Access",
         "Excel",
-        "ESRI ArcView",
+        "ArcView",
         "MapInfo Pro",
         "Internet",
         "World Wide Web"

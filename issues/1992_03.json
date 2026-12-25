@@ -24,7 +24,9 @@
       ],
       "technologies": [
         "XDB",
-        "Qualstar 1260"
+        "Qualstar 1260",
+        "magnetic tape",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -113,7 +115,9 @@
         "9-track tape",
         "mainframe",
         "XDB",
-        "Paradox"
+        "Paradox",
+        "Quick Start",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

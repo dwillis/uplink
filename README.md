@@ -72,7 +72,7 @@ All scripts use the [llm](https://llm.datasette.io/) Python library. Anthropic m
 
 3. **Backfill missing summaries** (`src/summarize_unmatched.py`): Finds articles that lack a summary or keywords and generates them.
 
-4. **Enrich metadata** (`src/extract_metadata.py`): Splits `affiliation` from `author_title`, and assigns `topics` (from the shared taxonomy in `data/taxonomy.json`) and `technologies` (era-specific software/hardware/formats).
+4. **Enrich metadata** (`src/extract_metadata.py`): Splits `affiliation` from `author_title`, and assigns `topics` (from the shared taxonomy in `data/taxonomy.json`) and `technologies` (era-specific software/hardware/formats). `--add-technologies` re-reads long articles in full through the batch API and only adds tags whose name appears in the text; run `normalize_technologies.py --apply` afterwards.
 
 5. **Validate** (`src/report.py`): Cross-checks `pdfs/` / `text/` / `issues/` coverage, estimates how much of each issue's text made it into the JSON, flags likely truncation, checks the publication schedule for gaps, and reports metadata fill rates. Re-run after any pipeline step; `reports/report.md` is checked in so `git diff` shows progress.
 

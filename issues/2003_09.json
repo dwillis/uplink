@@ -25,7 +25,8 @@
       "technologies": [
         "ArcView",
         "CD-ROM",
-        "dBase"
+        "dBase",
+        "FoxPro"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -55,7 +56,9 @@
       "technologies": [
         "Excel",
         "Access",
-        "World Wide Web"
+        "World Wide Web",
+        "ArcView",
+        "Oracle"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -87,7 +90,8 @@
         "DBF",
         "AutoTrack",
         "Web search",
-        "NewsLibrary"
+        "NewsLibrary",
+        "Google"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -319,7 +323,10 @@
         "GIS",
         "GPS",
         "TRI Explorer",
-        "World Wide Web"
+        "World Wide Web",
+        "Access",
+        "VEDIT",
+        "ParseRat"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -350,7 +357,9 @@
         "Access",
         "Excel",
         "ArcView",
-        "Perl"
+        "Perl",
+        "Toxic Release Inventory",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -449,7 +458,13 @@
         "dBase",
         "COBOL",
         "Excel",
-        "Access"
+        "Access",
+        "spreadsheet",
+        "DBF",
+        "HTML",
+        "Soundex",
+        "Word",
+        "Windows Notepad"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -485,7 +500,15 @@
         "IIS",
         "SQL Server",
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "Apache",
+        "MySQL",
+        "PHP",
+        "Perl",
+        "Python",
+        "Ruby",
+        "RPM",
+        "Webmin"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

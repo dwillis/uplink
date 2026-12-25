@@ -33,7 +33,14 @@
         "CD-ROM",
         "Excel",
         "Atex",
-        "Internet"
+        "Internet",
+        "zip drive",
+        "FTP",
+        "CD-ROM writer",
+        "World Wide Web",
+        "Overland",
+        "TCP/IP",
+        "SQL Server"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -70,7 +77,10 @@
         "Iomega Jazz drive",
         "zip drive",
         "T-1",
-        "9-track tape"
+        "9-track tape",
+        "SVGA-to-NTSC converter",
+        "Travan",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -242,7 +252,11 @@
       ],
       "technologies": [
         "Quattro Pro",
-        "spreadsheet"
+        "spreadsheet",
+        "Lotus 1-2-3",
+        "Email",
+        "Macintosh",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -352,7 +366,8 @@
         "9-track tape",
         "floppy disk",
         "DBF",
-        "FoxPro"
+        "FoxPro",
+        "Atlas GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

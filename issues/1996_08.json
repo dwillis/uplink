@@ -25,7 +25,13 @@
       "technologies": [
         "spreadsheet",
         "Excel",
-        "GIS"
+        "GIS",
+        "HMDA",
+        "SBA database",
+        "World Wide Web",
+        "Internet",
+        "AltaVista",
+        "STAT-USA"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -55,7 +61,8 @@
       "technologies": [
         "9-track tape",
         "SPSS",
-        "spreadsheet"
+        "spreadsheet",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -117,7 +124,11 @@
         "FOCUS",
         "ProComm Plus for Windows",
         "Transax Systems",
-        "Claris Works for windows"
+        "Claris Works for windows",
+        "ProComm Plus",
+        "Claris Works",
+        "Excel",
+        "FoxPro"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

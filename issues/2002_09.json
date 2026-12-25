@@ -53,7 +53,8 @@
       ],
       "technologies": [
         "Common Core of Data",
-        "Integrated Postsecondary Education Data System"
+        "Integrated Postsecondary Education Data System",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -85,7 +86,8 @@
         "SQL Server",
         "ASP",
         "Intranet",
-        "mainframe"
+        "mainframe",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -256,7 +258,8 @@
         "Excel",
         "Internet",
         "Nexis",
-        "GuideStar"
+        "GuideStar",
+        "SQL Server"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -311,7 +314,9 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",

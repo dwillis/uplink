@@ -167,7 +167,8 @@
         "Demographics & Census"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -343,7 +344,12 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "ASCII"
+        "ASCII",
+        "Adobe Acrobat",
+        "FoxPro",
+        "SQL Server",
+        "SPSS",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -375,7 +381,8 @@
         "TIGER",
         "GIS",
         "ASCII",
-        "spreadsheet"
+        "spreadsheet",
+        "SQL"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

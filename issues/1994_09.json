@@ -56,7 +56,10 @@
         "FoxPro",
         "SPSS",
         "CD-ROM",
-        "9-track tape"
+        "9-track tape",
+        "PC",
+        "PUMS",
+        "mainframe"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -202,7 +205,9 @@
         "XDB",
         "FoxPro",
         "Access",
-        "VAX cartridges"
+        "VAX cartridges",
+        "VAX",
+        "floppy disk"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -385,7 +390,11 @@
         "SAS",
         "SPSS",
         "CalComp DesignMate",
-        "ArcInfo"
+        "ArcInfo",
+        "PC",
+        "PUMS",
+        "CalComp",
+        "GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

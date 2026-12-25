@@ -49,7 +49,9 @@
       ],
       "technologies": [
         "Access",
-        "GIS"
+        "GIS",
+        "ArcGIS",
+        "MapStudio"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -244,7 +246,10 @@
       "technologies": [
         "Toxic Release Inventory",
         "Excel",
-        "comma-separated text files"
+        "comma-separated text files",
+        "TRI Explorer",
+        "ECHO",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -22,7 +22,10 @@
         "Government & Politics",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "SAS",
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -46,7 +49,10 @@
       "topics": [
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -160,7 +166,8 @@
       ],
       "technologies": [
         "Excel",
-        "PDF"
+        "PDF",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -190,7 +197,10 @@
       "technologies": [
         "Excel",
         "Access",
-        "ArcView"
+        "ArcView",
+        "PowerPoint",
+        "floppy disk",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -246,7 +256,9 @@
         "Data & Databases"
       ],
       "technologies": [
-        "ICD-9CM"
+        "ICD-9CM",
+        "Access",
+        "Jury Verdict"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -302,7 +314,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "spreadsheet"
+        "spreadsheet",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -384,7 +397,8 @@
         "Internet",
         "World Wide Web",
         "CD-ROM",
-        "Ferret"
+        "Ferret",
+        "PUMS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

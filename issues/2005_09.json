@@ -332,7 +332,10 @@
         "ArcView",
         "dBase",
         "Access",
-        "SQL"
+        "SQL",
+        "shapefile",
+        "Excel",
+        "PDF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -447,7 +450,8 @@
       "technologies": [
         "Excel",
         "Bloomberg terminal",
-        "Yahoo Finance"
+        "Yahoo Finance",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -506,7 +510,13 @@
       "technologies": [
         "XML",
         "Excel",
-        "Access"
+        "Access",
+        "ASCII",
+        "MySQL",
+        "XMLSpy",
+        "Navicat",
+        "SAS",
+        "Perl"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

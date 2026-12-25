@@ -26,7 +26,14 @@
         "Internet",
         "World Wide Web",
         "CD-ROM",
-        "Encarta"
+        "Encarta",
+        "Email",
+        "Access",
+        "askSam",
+        "SurfSaver",
+        "Word",
+        "Zip disk",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -54,7 +61,8 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "Census"
+        "Census",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -82,7 +90,8 @@
         "Journalism & Newsroom"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "FoxPro"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -138,7 +147,9 @@
       "technologies": [
         "Claritas",
         "Ferret",
-        "Census Current Population Survey"
+        "Census Current Population Survey",
+        "RealFacts",
+        "Thomson Financial Wealth Identification"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -167,7 +178,8 @@
       ],
       "technologies": [
         "SPSS",
-        "World Wide Web"
+        "World Wide Web",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -281,7 +293,8 @@
         "Technology"
       ],
       "technologies": [
-        "World Wide Web"
+        "World Wide Web",
+        "JavaScript"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -342,7 +355,8 @@
       ],
       "technologies": [
         "Excel",
-        "Access"
+        "Access",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -400,7 +414,8 @@
       "technologies": [
         "Perl",
         "ASCII",
-        "Word"
+        "Word",
+        "Visual Basic"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

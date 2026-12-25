@@ -54,7 +54,10 @@
       ],
       "technologies": [
         "Internet",
-        "spreadsheet"
+        "spreadsheet",
+        "Access",
+        "PC",
+        "mainframe"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -279,7 +282,9 @@
       "technologies": [
         "dBase",
         "Lotus Approach",
-        "MapInfo"
+        "MapInfo",
+        "Windows",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -335,7 +340,11 @@
       ],
       "technologies": [
         "Lotus Notes",
-        "Domino"
+        "Domino",
+        "Lotus 1-2-3",
+        "Visual Basic",
+        "LotusScript",
+        "Java"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -363,7 +372,8 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "Access"
+        "Access",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -23,7 +23,13 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "SAS"
+        "SAS",
+        "AutoTrack",
+        "CD-ROM",
+        "ArcView",
+        "Access",
+        "Intranet",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -59,7 +65,19 @@
         "IIS",
         "Personal Web Server",
         "Pentium",
-        "Internet"
+        "Internet",
+        "Intranet",
+        "HTML",
+        "ColdFusion",
+        "SQL",
+        "Visual Basic",
+        "ASP",
+        "SQL Server",
+        "Oracle",
+        "ODBC",
+        "Access",
+        "FoxPro",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -146,7 +164,8 @@
         "ODBC",
         "ASP",
         "Intranet",
-        "Power Point"
+        "Power Point",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -291,7 +310,9 @@
         "DIALOG",
         "Internet",
         "World Wide Web",
-        "Infoseek"
+        "Infoseek",
+        "HotBot",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -318,7 +339,11 @@
         "Government & Politics",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access",
+        "CD-ROM"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",

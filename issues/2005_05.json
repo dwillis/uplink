@@ -55,7 +55,8 @@
         "GPS",
         "Excel",
         "MapShop",
-        "Garmin eTrex Legend"
+        "Garmin eTrex Legend",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -83,7 +84,10 @@
         "Government & Politics"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "FoxPro",
+        "SQL Server",
+        "Perl"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -212,7 +216,8 @@
       ],
       "technologies": [
         "Access",
-        "National Bridge Inventory"
+        "National Bridge Inventory",
+        "National Bridge Inventory database"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -268,7 +273,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "AccuTrak"
+        "AccuTrak",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -324,7 +330,8 @@
         "ArcView",
         "Excel",
         "TIGER",
-        "GIS"
+        "GIS",
+        "geocoding"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -354,7 +361,10 @@
         "Excel",
         "ArcView",
         "Access",
-        "ArcMap"
+        "ArcMap",
+        "GIS",
+        "TIGER",
+        "XTools Pro"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -440,7 +450,14 @@
       ],
       "technologies": [
         "mainframe",
-        "World Wide Web"
+        "World Wide Web",
+        "ECHO",
+        "IDEA",
+        "FoxPro",
+        "Access",
+        "FTP",
+        "DSL",
+        "Toxic Release Inventory"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

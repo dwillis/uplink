@@ -21,7 +21,13 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access",
+        "ASP",
+        "SQL Server",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -49,7 +55,10 @@
       ],
       "technologies": [
         "Access",
-        "Federal Procurement Data System"
+        "Federal Procurement Data System",
+        "ArcView",
+        "NAICS",
+        "GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -188,7 +197,11 @@
       ],
       "technologies": [
         "Excel",
-        "Access"
+        "Access",
+        "Paradox",
+        "FoxPro",
+        "Internet",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -248,7 +261,8 @@
         "3D Analyst",
         "ArcScene",
         "GIS",
-        "shapefile"
+        "shapefile",
+        "ArcMap"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -276,7 +290,9 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "Access"
+        "Access",
+        "SQL",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -303,7 +319,11 @@
         "Crime & Justice",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access",
+        "S-Plus",
+        "R"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -370,7 +390,27 @@
         "Calc",
         "Access",
         "FoxPro",
-        "ODBC"
+        "ODBC",
+        "SQL",
+        "CocoaMySQL",
+        "PHPMyAdmin",
+        "Apache",
+        "GRASS",
+        "ArcView",
+        "MapInfo",
+        "Maptitude",
+        "FTP",
+        "Transmit",
+        "RBrowserLite",
+        "BBEditLite",
+        "Internet Explorer",
+        "Safari",
+        "Netscape",
+        "Mozilla",
+        "Opera",
+        "Word",
+        "Carbon",
+        "Cocoa"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -402,7 +442,15 @@
         "Excel",
         "Access",
         "FoxPro",
-        "SQL"
+        "SQL",
+        "ODBC",
+        "OpenOffice",
+        "SQLyog",
+        "MySQL Control Center",
+        "MySQL Front",
+        "Mascon",
+        "DBManager Professional",
+        "Navicat"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -436,7 +484,9 @@
         "dBase",
         "TIGER",
         "Harris NewsMaker",
-        "ArcView"
+        "ArcView",
+        "ASCII",
+        "Word"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

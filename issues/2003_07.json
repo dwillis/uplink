@@ -55,7 +55,8 @@
       ],
       "technologies": [
         "Excel",
-        "CD-ROM"
+        "CD-ROM",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -197,7 +198,8 @@
       "technologies": [
         "Excel",
         "Access",
-        "FoxPro"
+        "FoxPro",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -281,7 +283,10 @@
       ],
       "technologies": [
         "ArcView",
-        "GIS"
+        "GIS",
+        "Two-Theme Analyst",
+        "Adobe Illustrator",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -368,7 +373,9 @@
         "GPS",
         "ArcView",
         "Maptitude",
-        "GIS"
+        "GIS",
+        "USB",
+        "Garmin GPS III+"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -400,7 +407,12 @@
         "Windows Pocket PC",
         "Excel",
         "Adobe Acrobat",
-        "UltraEdit"
+        "UltraEdit",
+        "Windows",
+        "Pocket PC",
+        "Trimble",
+        "Magellan",
+        "PDF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

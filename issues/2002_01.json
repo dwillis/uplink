@@ -70,7 +70,11 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Paradox",
+        "SPSS",
+        "FTP"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -448,7 +452,8 @@
         "AutoTrack",
         "IRE-L",
         "anywho.com",
-        "landings.com"
+        "landings.com",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -809,7 +814,9 @@
         "Government & Politics"
       ],
       "technologies": [
-        "Access"
+        "Access",
+        "CA Datacom/DB",
+        "ASCII"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -918,7 +925,8 @@
         "Journalism & Newsroom"
       ],
       "technologies": [
-        "Internet"
+        "Internet",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -959,7 +967,8 @@
         "dBase",
         "FoxPro",
         "Excel",
-        "Lotus Approach"
+        "Lotus Approach",
+        "Windows"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

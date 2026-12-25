@@ -115,7 +115,8 @@
         "XDB",
         "Excel",
         "Macintosh",
-        "floppy disk"
+        "floppy disk",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -146,7 +147,10 @@
         "SQL",
         "FoxPro",
         "Paradox",
-        "XDB"
+        "XDB",
+        "Assembly Language",
+        "C",
+        "Nine Track Express"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

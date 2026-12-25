@@ -59,7 +59,10 @@
         "spreadsheet",
         "Internet",
         "Excel",
-        "Email"
+        "Email",
+        "Word",
+        "CDB Infotek",
+        "AutoTrack"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -87,7 +90,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Listserv"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

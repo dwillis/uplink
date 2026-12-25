@@ -24,7 +24,8 @@
       ],
       "technologies": [
         "GIS",
-        "CD-ROM"
+        "CD-ROM",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -53,7 +54,8 @@
       ],
       "technologies": [
         "ArcView",
-        "Spatial Analyst"
+        "Spatial Analyst",
+        "ArcIMS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -368,7 +370,9 @@
       "technologies": [
         "ArcView",
         "Excel",
-        "TIGER"
+        "TIGER",
+        "GIS",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

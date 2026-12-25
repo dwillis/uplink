@@ -56,7 +56,8 @@
         "Journalism & Newsroom"
       ],
       "technologies": [
-        "FoxPro"
+        "FoxPro",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -84,7 +85,8 @@
         "Technology"
       ],
       "technologies": [
-        "Internet"
+        "Internet",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -111,7 +113,11 @@
         "Investigative Methods",
         "Journalism & Newsroom"
       ],
-      "technologies": [],
+      "technologies": [
+        "SQL",
+        "CD-ROM",
+        "Macintosh"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -146,7 +152,11 @@
         "Internet",
         "World Wide Web",
         "FTP",
-        "Email"
+        "Email",
+        "Adobe Acrobat",
+        "Listserv",
+        "Usenet",
+        "PowerPoint"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -232,7 +242,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -287,7 +298,9 @@
       ],
       "technologies": [
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "Email",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -319,7 +332,9 @@
         "spreadsheet",
         "Internet",
         "CompuServe",
-        "PC"
+        "PC",
+        "Windows",
+        "Lotus 1-2-3"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

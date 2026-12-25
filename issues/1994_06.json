@@ -57,7 +57,14 @@
         "ProfNet",
         "CompuServe",
         "modem/BBS",
-        "Internet"
+        "Internet",
+        "PC",
+        "Dissertation Abstracts",
+        "NewsUSA",
+        "Newspaper Library",
+        "Phone-File",
+        "Magazine Database Plus",
+        "Academic American Encyclopedia"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -116,7 +123,8 @@
         "Internet",
         "World Wide Web",
         "gopher",
-        "FedWorld"
+        "FedWorld",
+        "modem/BBS"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -151,7 +159,17 @@
         "Hypercard",
         "Mosaic",
         "Visual Basic",
-        "FoxPro"
+        "FoxPro",
+        "Email",
+        "Windows",
+        "Macintosh",
+        "9-track tape",
+        "TCP/IP",
+        "SLIP",
+        "DBF",
+        "MacWeb",
+        "Amiga",
+        "XWindows"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -244,7 +262,8 @@
       ],
       "technologies": [
         "Internet",
-        "Email"
+        "Email",
+        "CompuServe"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

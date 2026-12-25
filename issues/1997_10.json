@@ -26,7 +26,10 @@
         "SPSS",
         "Excel",
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "PC",
+        "Access",
+        "Paradox"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -313,7 +316,9 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "CD-ROM"
+        "CD-ROM",
+        "Uniform Crime Reports",
+        "FARS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

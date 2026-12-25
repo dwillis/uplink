@@ -22,7 +22,12 @@
         "Data & Databases",
         "Government & Politics"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access",
+        "SQL",
+        "mainframe"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -49,7 +54,10 @@
         "Business & Economy"
       ],
       "technologies": [
-        "ASCII"
+        "ASCII",
+        "dBase",
+        "Access",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -79,7 +87,8 @@
       "technologies": [
         "Access",
         "Excel",
-        "FAADS"
+        "FAADS",
+        "SQL"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -384,9 +393,18 @@
         "Data & Databases"
       ],
       "technologies": [
-        "MS SQL Server",
+        "SQL Server",
         "Perl",
-        "ESRI ArcView 9.1"
+        "ESRI ArcView 9.1",
+        "ArcView",
+        "GIS",
+        "SAS",
+        "Spatial Analyst",
+        "Paint Shop Pro",
+        "JPEG",
+        "GIF",
+        "Intranet",
+        "Uniform Crime Reports"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

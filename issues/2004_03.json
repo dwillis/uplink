@@ -80,7 +80,9 @@
       ],
       "technologies": [
         "Access",
-        "CD-ROM"
+        "CD-ROM",
+        "Excel",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -249,7 +251,9 @@
       ],
       "technologies": [
         "Excel",
-        "ArcView"
+        "ArcView",
+        "GIS",
+        "dBase"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -335,7 +339,8 @@
       ],
       "technologies": [
         "Access",
-        "CD-ROM"
+        "CD-ROM",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -365,7 +370,9 @@
       "technologies": [
         "ArcView",
         "Access",
-        "Excel"
+        "Excel",
+        "shapefile",
+        "FTP"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -396,7 +403,8 @@
         "ArcView",
         "Excel",
         "Access",
-        "CD-ROM"
+        "CD-ROM",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "pre-v2",

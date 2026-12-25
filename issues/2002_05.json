@@ -312,7 +312,10 @@
         "Education",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "NCES"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -370,7 +373,23 @@
         "Intranet",
         "Web application",
         "Atex",
-        "spreadsheet"
+        "spreadsheet",
+        "HTML",
+        "Access",
+        "FoxPro",
+        "SQL Server",
+        "Oracle",
+        "MySQL",
+        "Unix",
+        "Linux",
+        "ColdFusion",
+        "IIS",
+        "FileMaker Pro",
+        "PC",
+        "Macintosh",
+        "Windows",
+        "ASP",
+        "Microsoft Office"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -484,7 +503,10 @@
         "Crime & Justice"
       ],
       "technologies": [
-        "Access"
+        "Access",
+        "Excel",
+        "spreadsheet",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -543,7 +565,8 @@
       ],
       "technologies": [
         "floppy disk",
-        "Email"
+        "Email",
+        "GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -599,7 +622,11 @@
         "SQL Server",
         "Access",
         "Visual Basic",
-        "SQL"
+        "SQL",
+        "NYSIIS",
+        "Soundex",
+        "Metaphone",
+        "Double Metaphone"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -739,7 +766,8 @@
         "SQL Server",
         "Access",
         "Magic File Renamer",
-        "WS_FTP"
+        "WS_FTP",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

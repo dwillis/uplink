@@ -24,7 +24,9 @@
       ],
       "technologies": [
         "ArcView",
-        "Excel"
+        "Excel",
+        "SPSS",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -85,7 +87,10 @@
       ],
       "technologies": [
         "CD-ROM",
-        "Excel"
+        "Excel",
+        "Access",
+        "ASCII",
+        "mainframe"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -284,7 +289,8 @@
         "Access",
         "Excel",
         "ArcView",
-        "SAS"
+        "SAS",
+        "Nexis"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -346,7 +352,11 @@
       "technologies": [
         "Access",
         "Excel",
-        "Monarch"
+        "Monarch",
+        "MapInfo",
+        "FTP",
+        "SQL",
+        "SQL Server"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -428,7 +438,8 @@
       "technologies": [
         "Website Watcher",
         "World Wide Web",
-        "Internet"
+        "Internet",
+        "Perl"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

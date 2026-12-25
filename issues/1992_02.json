@@ -52,7 +52,10 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "XDB",
+        "SQL"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -78,7 +81,11 @@
         "Data & Databases",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Paradox",
+        "Nine Track Express",
+        "floppy disk"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",

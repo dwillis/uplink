@@ -80,7 +80,8 @@
         "spreadsheet",
         "9-track tape",
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "FreeERISA"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -108,7 +109,8 @@
         "Government & Politics"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -137,7 +139,8 @@
       ],
       "technologies": [
         "Nexis",
-        "PACER"
+        "PACER",
+        "TRAC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -197,7 +200,8 @@
         "Excel",
         "Access",
         "ArcView",
-        "DBF"
+        "DBF",
+        "SQL Server"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -320,7 +324,8 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "FEC"
+        "FEC",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -348,7 +353,10 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "FoxPro",
+        "Internet",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

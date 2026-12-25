@@ -35,7 +35,9 @@
         "Netscape",
         "Internet Explorer",
         "CDB Infotek",
-        "IRSC"
+        "IRSC",
+        "AutoTrack",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -66,7 +68,10 @@
         "Internet",
         "World Wide Web",
         "Netscape",
-        "CompuServe"
+        "CompuServe",
+        "Listserv",
+        "EDGAR",
+        "THOMAS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -124,9 +129,12 @@
         "CD-ROM",
         "DOS",
         "Windows",
-        "Mac",
+        "Macintosh",
         "SAS",
-        "SPSS"
+        "SPSS",
+        "modem/BBS",
+        "Street Atlas USA",
+        "Global Explorer"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

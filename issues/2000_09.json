@@ -57,7 +57,17 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Lotus Notes",
+        "FoxPro",
+        "Access",
+        "Excel",
+        "SPSS",
+        "KnowledgeMan",
+        "Q&A",
+        "Alpha4",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -88,7 +98,12 @@
         "ArcView",
         "spreadsheet",
         "TIGER",
-        "shapefile"
+        "shapefile",
+        "GIS",
+        "MapInfo",
+        "Excel",
+        "Access",
+        "DBF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -313,7 +328,10 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "ArcView"
+        "ArcView",
+        "Excel",
+        "DBF",
+        "GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -473,7 +491,8 @@
       ],
       "technologies": [
         "Access",
-        "PDF"
+        "PDF",
+        "BASIC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

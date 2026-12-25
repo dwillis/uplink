@@ -28,7 +28,8 @@
         "ArcInfo",
         "shapefile",
         "geotiff",
-        "satellite imagery"
+        "satellite imagery",
+        "World Wind"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -59,7 +60,8 @@
         "Excel",
         "FoxPro",
         "dBase",
-        "Access"
+        "Access",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -379,7 +381,8 @@
       ],
       "technologies": [
         "Excel",
-        "Access"
+        "Access",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -436,7 +439,11 @@
       ],
       "technologies": [
         "SAS",
-        "spreadsheet"
+        "spreadsheet",
+        "Excel",
+        "Access",
+        "dBase",
+        "CSV"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -465,7 +472,9 @@
       "technologies": [
         "ArcView",
         "Avenue",
-        "Access"
+        "Access",
+        "SQL",
+        "NAD 1983"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

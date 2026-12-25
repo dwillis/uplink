@@ -23,7 +23,12 @@
         "Business & Economy"
       ],
       "technologies": [
-        "computer cartridges"
+        "computer cartridges",
+        "mainframe",
+        "SAS",
+        "FoxPro",
+        "SPSS",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -80,7 +85,8 @@
       ],
       "technologies": [
         "9-track tape",
-        "FTP"
+        "FTP",
+        "Listserv"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -108,7 +114,9 @@
         "Data & Databases"
       ],
       "technologies": [
-        "SAS"
+        "SAS",
+        "SQL",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -242,7 +250,12 @@
         "Oracle",
         "DB2",
         "Netscape",
-        "Internet Explorer"
+        "Internet Explorer",
+        "IIS",
+        "Pentium",
+        "SCSI",
+        "ASP",
+        "Visual Interdev"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

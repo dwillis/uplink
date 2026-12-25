@@ -170,7 +170,12 @@
         "Excel",
         "Access",
         "modem/BBS",
-        "ASCII"
+        "ASCII",
+        "floppy disk",
+        "Internet",
+        "Email",
+        "ArcView",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -208,7 +213,11 @@
         "FoxPro",
         "ODBC",
         "BCP",
-        "UniQuery"
+        "UniQuery",
+        "SQL",
+        "ASP",
+        "Visual Basic",
+        "HTML"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

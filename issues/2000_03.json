@@ -280,7 +280,9 @@
       "technologies": [
         "OSCAR",
         "FoxPro",
-        "SPSS"
+        "SPSS",
+        "Excel",
+        "SQL"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -408,7 +410,10 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "GIS"
+        "GIS",
+        "ArcView",
+        "MapInfo",
+        "GPS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

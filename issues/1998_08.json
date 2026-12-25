@@ -110,7 +110,8 @@
         "Education"
       ],
       "technologies": [
-        "Internet"
+        "Internet",
+        "SPSS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -248,7 +249,8 @@
       ],
       "technologies": [
         "Access",
-        "Excel"
+        "Excel",
+        "AutoNumber"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -307,7 +309,12 @@
       "technologies": [
         "Internet",
         "World Wide Web",
-        "Nexis"
+        "Nexis",
+        "DejaNews",
+        "AltaVista",
+        "HotBot",
+        "Northern Light",
+        "Listserv"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

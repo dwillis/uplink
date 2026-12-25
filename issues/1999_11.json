@@ -23,7 +23,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "floppy disk"
+        "floppy disk",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -51,7 +52,8 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -275,7 +277,9 @@
         "Access",
         "Word",
         "RTF",
-        "DBF"
+        "DBF",
+        "Monarch",
+        "ASCII"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -331,7 +335,7 @@
         "Demographics & Census"
       ],
       "technologies": [
-        "NICAR-L",
+        "Listserv",
         "Access"
       ],
       "provenance": {
@@ -389,7 +393,8 @@
       ],
       "technologies": [
         "Access",
-        "microfilm"
+        "microfilm",
+        "Northern Light"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -443,7 +448,9 @@
         "Business & Economy"
       ],
       "technologies": [
-        "World Wide Web"
+        "World Wide Web",
+        "spreadsheet",
+        "CD-ROM"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

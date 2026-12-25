@@ -48,7 +48,10 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -78,7 +81,15 @@
         "Macintosh",
         "PC",
         "BIOS",
-        "Intel"
+        "Intel",
+        "DOS",
+        "Pentium",
+        "Excel",
+        "Lotus 1-2-3",
+        "Access",
+        "Paradox",
+        "FoxPro",
+        "SQL"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -225,7 +236,11 @@
         "4MM DAT tape",
         "3480 cartridge",
         "CD-ROM",
-        "NICAR Database Library"
+        "NICAR Database Library",
+        "4MM DAT tapes",
+        "magnetic tape",
+        "mainframe",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -256,7 +271,10 @@
         "Internet",
         "World Wide Web",
         "Nexis",
-        "Dialog"
+        "Dialog",
+        "Usenet",
+        "FTP",
+        "HTML"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

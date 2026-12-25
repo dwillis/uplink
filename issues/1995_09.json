@@ -55,7 +55,8 @@
       "technologies": [
         "xBase",
         "Macintosh",
-        "9-track tape"
+        "9-track tape",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -115,7 +116,9 @@
         "Windows",
         "OS/2",
         "Macintosh",
-        "CD-ROM"
+        "CD-ROM",
+        "Pentium",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -279,7 +282,8 @@
         "FTP",
         "gopher",
         "Telnet",
-        "spreadsheet"
+        "spreadsheet",
+        "EDGAR"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

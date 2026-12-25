@@ -23,7 +23,9 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Access",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -78,7 +80,8 @@
       "technologies": [
         "Excel",
         "Access",
-        "CD-ROM"
+        "CD-ROM",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -338,7 +341,8 @@
         "Excel",
         "dBase",
         "shapefile",
-        "Street Map"
+        "Street Map",
+        "Adobe Illustrator"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -394,7 +398,8 @@
       "technologies": [
         "Excel",
         "ArcView",
-        "GIS"
+        "GIS",
+        "Uniform Crime Reports"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -454,7 +459,8 @@
         "MySQL",
         "SQL",
         "Microsoft SQL Server 2000",
-        "Perl"
+        "Perl",
+        "SQL Server"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

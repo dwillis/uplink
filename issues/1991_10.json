@@ -26,7 +26,8 @@
         "9-track tape",
         "VAX",
         "XDB",
-        "PC"
+        "PC",
+        "Qualstar 1260"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -118,7 +119,9 @@
         "R&R",
         "MapInfo",
         "PC",
-        "Qualstar tape drive"
+        "Qualstar tape drive",
+        "DOS",
+        "floppy disk"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

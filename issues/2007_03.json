@@ -45,7 +45,10 @@
         "Government & Politics",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access",
+        "Excel"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -71,7 +74,15 @@
         "Investigative Methods",
         "Agriculture & Land"
       ],
-      "technologies": [],
+      "technologies": [
+        "SQL Server",
+        "Intranet",
+        "ArcView",
+        "ArcMap",
+        "Spatial Analyst",
+        "JPEG",
+        "shapefile"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -97,7 +108,12 @@
         "Investigative Methods",
         "Government & Politics"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access",
+        "Internet",
+        "World Wide Web",
+        "microfilm"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -180,7 +196,8 @@
         "Access",
         "FoxPro",
         "SQL Server",
-        "SQL"
+        "SQL",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -236,7 +253,14 @@
         "Agriculture & Land"
       ],
       "technologies": [
-        "Farmsubsidy.org"
+        "Farmsubsidy.org",
+        "Excel",
+        "PDF",
+        "MySQL",
+        "Drupal",
+        "PHP",
+        "GIS",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -355,7 +379,11 @@
       "technologies": [
         "Access",
         "ASCII",
-        "Excel"
+        "Excel",
+        "ArcView",
+        "CrimeStat",
+        "PDF",
+        "Macromedia Dreamweaver"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -445,7 +473,14 @@
         "Firefox",
         "Internet Explorer",
         "HTML",
-        "JavaScript"
+        "JavaScript",
+        "SQL",
+        "Perl",
+        "Python",
+        "FTP",
+        "Gmail",
+        "PDF",
+        "CSV"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

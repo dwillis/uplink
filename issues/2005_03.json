@@ -215,7 +215,12 @@
         "Health & Environment"
       ],
       "technologies": [
-        "GIS"
+        "GIS",
+        "Access",
+        "Excel",
+        "SQL",
+        "shapefile",
+        "Seamless Image Database"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

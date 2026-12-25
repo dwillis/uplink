@@ -28,7 +28,8 @@
         "Word",
         "PC",
         "Internet",
-        "FEC Info"
+        "FEC Info",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -58,7 +59,8 @@
       "technologies": [
         "Listserv",
         "spreadsheet",
-        "Uniform Crime Reports"
+        "Uniform Crime Reports",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -206,7 +208,7 @@
         "Yahoo",
         "Lycos",
         "Excite",
-        "Alta Vista",
+        "AltaVista",
         "Usenet",
         "Infospace",
         "Four11",
@@ -214,7 +216,9 @@
         "Saavysearch",
         "Dejanews",
         "PR Newswire",
-        "World Wide Web"
+        "World Wide Web",
+        "Internet",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

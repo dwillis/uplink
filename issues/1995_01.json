@@ -50,7 +50,8 @@
       ],
       "technologies": [
         "FoxPro",
-        "Profnet"
+        "Profnet",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -191,7 +192,10 @@
       ],
       "technologies": [
         "XDB",
-        "Paradox"
+        "Paradox",
+        "DOS",
+        "PC-File",
+        "gopher"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -275,7 +279,8 @@
       ],
       "technologies": [
         "FoxPro",
-        "SQL"
+        "SQL",
+        "ASCII"
       ],
       "provenance": {
         "extracted_by": "pre-v2",

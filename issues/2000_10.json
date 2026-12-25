@@ -21,7 +21,11 @@
         "Business & Economy",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "World Wide Web",
+        "microfiche",
+        "GuideStar"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -46,7 +50,10 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "World Wide Web",
+        "modem/BBS"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -73,7 +80,9 @@
         "Demographics & Census"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "floppy disk",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -101,7 +110,8 @@
         "Health & Environment"
       ],
       "technologies": [
-        "National Practitioner Data Bank"
+        "National Practitioner Data Bank",
+        "Nexis"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -137,7 +147,8 @@
         "Word",
         "Monarch",
         "QBasic",
-        "HTML"
+        "HTML",
+        "DOS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -192,7 +203,10 @@
         "Education",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -221,7 +235,10 @@
       "technologies": [
         "Excel",
         "Internet",
-        "CDC Wonder database"
+        "CDC Wonder database",
+        "Word",
+        "MapInfo",
+        "STF-3 Census data"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -52,7 +52,12 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "SAS",
+        "Excel",
+        "SPSS",
+        "SQL"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -111,7 +116,9 @@
       "technologies": [
         "ArcView",
         "CD-ROM",
-        "9-track tape"
+        "9-track tape",
+        "MapInfo",
+        "CensusCD"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -140,7 +147,8 @@
       ],
       "technologies": [
         "Access",
-        "Nexis"
+        "Nexis",
+        "healthgrades.com"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -345,7 +353,21 @@
         "Intranet",
         "Internet",
         "PC",
-        "spreadsheet"
+        "spreadsheet",
+        "MapObjects",
+        "shapefile",
+        "MIF",
+        "TIGER",
+        "Excel",
+        "Access",
+        "ASP",
+        "Visual Basic",
+        "SQL Server",
+        "Oracle",
+        "FrontPage",
+        "Visual Interdev",
+        "Delphi",
+        "C++"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -429,7 +451,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "portable computers"
+        "portable computers",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -106,7 +106,9 @@
         "Public Safety",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Aviation Safety Reporting System"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -132,7 +134,9 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "SPSS"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -260,7 +264,8 @@
         "Internet",
         "World Wide Web",
         "WordPerfect",
-        "Email"
+        "Email",
+        "gopher"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

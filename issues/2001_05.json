@@ -56,7 +56,14 @@
         "Data & Databases",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel",
+        "Access",
+        "Adobe Acrobat",
+        "ArcView",
+        "Freehand",
+        "PDF"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -82,7 +89,11 @@
         "Data & Databases",
         "Public Safety"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access",
+        "Excel",
+        "FARS"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -112,7 +123,8 @@
         "FoxPro",
         "ArcView",
         "SPSS",
-        "Excel"
+        "Excel",
+        "SafeStat"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -142,7 +154,8 @@
       "technologies": [
         "Excel",
         "Access",
-        "SQL"
+        "SQL",
+        "Listserv"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -171,7 +184,8 @@
       ],
       "technologies": [
         "FoxPro",
-        "Excel"
+        "Excel",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -199,7 +213,8 @@
         "Technology"
       ],
       "technologies": [
-        "World Wide Web"
+        "World Wide Web",
+        "FARS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -401,7 +416,14 @@
       "technologies": [
         "Visual Basic",
         "EDGAR",
-        "Internet"
+        "Internet",
+        "Texis",
+        "SQL Server",
+        "Access",
+        "FoxPro",
+        "Lotus Notes",
+        "Medline",
+        "World Wide Web"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

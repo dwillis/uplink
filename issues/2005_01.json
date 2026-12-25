@@ -24,7 +24,10 @@
       ],
       "technologies": [
         "Campaign finance data",
-        "World Wide Web"
+        "World Wide Web",
+        "Excel",
+        "Access",
+        "GIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -51,7 +54,10 @@
         "Investigative Methods",
         "Crime & Justice"
       ],
-      "technologies": [],
+      "technologies": [
+        "ArcView",
+        "SPSS"
+      ],
       "provenance": {
         "extracted_by": "pre-v2",
         "extracted_at": "",
@@ -81,8 +87,10 @@
         "SQL Server",
         "dBase",
         "FTP",
-        "Microsoft FoxPro",
-        "Access"
+        "FoxPro",
+        "Access",
+        "Excel",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -273,7 +281,9 @@
       "technologies": [
         "Excel",
         "CD-ROM",
-        "ArcView"
+        "ArcView",
+        "shapefile",
+        "Adobe Acrobat"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -330,7 +340,9 @@
         "Government & Politics"
       ],
       "technologies": [
-        "spreadsheet"
+        "spreadsheet",
+        "Excel",
+        "Uniform Crime Reports"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -387,7 +399,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Access"
+        "Access",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -421,7 +434,10 @@
         "FoxPro",
         "Navicat",
         "MySQL Administrator",
-        "MySQL Query Browser"
+        "MySQL Query Browser",
+        "ASCII",
+        "ODBC",
+        "Windows"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

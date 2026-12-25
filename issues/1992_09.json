@@ -23,7 +23,10 @@
         "Public Safety"
       ],
       "technologies": [
-        "MISTER"
+        "MISTER",
+        "mainframe",
+        "XDB",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -59,7 +62,9 @@
         "Lotus 1-2-3",
         "VAX",
         "mainframe",
-        "PC"
+        "PC",
+        "ethernet",
+        "macro"
       ],
       "provenance": {
         "extracted_by": "pre-v2",

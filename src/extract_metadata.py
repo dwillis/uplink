@@ -12,6 +12,7 @@ Usage:
     uv run python src/extract_metadata.py --force        # redo all
     uv run python src/extract_metadata.py --issue 2001_07
     uv run python src/extract_metadata.py --dry-run
+    uv run python src/extract_metadata.py --add-technologies   # batch re-read of long articles; only adds tags
     uv run python src/extract_metadata.py --model claude-haiku-4.5
 """
 
@@ -89,6 +90,9 @@ mentioned in the article. Prefer these canonical names when applicable: \
 {tech_list}. Add other technologies verbatim (normalized casing) if \
 mentioned but not in that list. Empty array if none mentioned.
 
+Ignore contact lines such as "Jane Doe can be reached by e-mail at ..." when \
+listing technologies: an address is not a technology the article discusses.
+
 Return JSON only, matching the schema."""
 
 
@@ -136,14 +140,17 @@ def normalize_technology(tech, lookup):
     return lookup[key] if key in lookup else stripped
 
 
-def enrich_article(model, schema, system_prompt, article, lookup):
-    prompt = (
+def build_prompt(article):
+    return (
         f"Headline: {article.get('headline', '')}\n"
         f"Byline: {article.get('author_name', '')} "
         f"({article.get('author_title', '')})\n\n"
-        f"{article.get('full_text', '')[:4000]}"
+        f"{article.get('full_text', '')}"
     )
-    response = model.prompt(prompt, system=system_prompt, schema=schema)
+
+
+def enrich_article(model, schema, system_prompt, article, lookup):
+    response = model.prompt(build_prompt(article), system=system_prompt, schema=schema)
     result = json.loads(response.text())
     result["author_name"] = clean_field(result.get("author_name"))
     result["author_title"] = clean_field(result.get("author_title"))
@@ -162,12 +169,74 @@ def enrich_article(model, schema, system_prompt, article, lookup):
     return result
 
 
+CONTACT_LINE_RE = re.compile(r"[^.\n]*\b(?:be reached|contact|e-?mail)\b[^\n]*@[^\n]*", re.IGNORECASE)
+
+
+def is_named(tech, text, lookup):
+    """True if the text, contact lines aside, contains the tag's name or one
+    of its known variants as a whole word."""
+    text = re.sub(r"(?<=\w)-\s+(?=[a-z])", "", CONTACT_LINE_RE.sub(" ", text))
+    text = re.sub(r"\s+", " ", text)
+    names = {tech} | {variant for variant, canonical in lookup.items() if canonical == tech}
+    for name in names:
+        # "Access", "Word", "Excel" and "Windows" are also ordinary words, so
+        # a canonical name must match its own capitalization.
+        flags = 0 if name == tech and tech[:1].isupper() else re.IGNORECASE
+        if name.lower() == tech.lower() and name != tech and tech[:1].isupper():
+            continue
+        if re.search(rf"(?<![\w@]){re.escape(name)}(?:s|es)?(?!\w)", text, flags):
+            return True
+    return False
+
+
+def add_technologies(files, model_name, system_prompt, schema, lookup, min_chars, dry_run):
+    """Re-read long articles in full through the batch API and add any
+    technologies not tagged yet. Existing tags and other fields are kept."""
+    from extract_articles import extract_batched
+
+    jobs = [(f, i, a) for f in files for i, a in enumerate(json.loads(f.read_text())["articles"])
+            if len(a.get("full_text", "")) > min_chars]
+    print(f"{len(jobs)} article(s) longer than {min_chars} characters")
+    if dry_run or not jobs:
+        return
+    results = extract_batched([build_prompt(a) for _, _, a in jobs], model_name, system_prompt, schema)
+    data = {f: json.loads(f.read_text()) for f, _, _ in jobs}
+    added = errors = 0
+    rejected = {}
+    for (f, i, a), result in zip(jobs, results):
+        if isinstance(result, Exception):
+            print(f"  ERROR {f.stem} [{i}]: {result}")
+            errors += 1
+            continue
+        tags = data[f]["articles"][i].setdefault("technologies", [])
+        have = {t.lower() for t in tags}
+        for tech in result.get("technologies", []):
+            tech = normalize_technology(tech, lookup)
+            if not tech or tech.lower() in have:
+                continue
+            if not is_named(tech, a["full_text"], lookup):
+                rejected[tech] = rejected.get(tech, 0) + 1
+                continue
+            have.add(tech.lower())
+            tags.append(tech)
+            added += 1
+    for f, d in data.items():
+        f.write_text(json.dumps(d, indent=2) + "\n")
+    print(f"Added {added} tag(s); {errors} error(s)")
+    print("Rejected, name not found in the text: "
+          + ", ".join(f"{t} ({n})" for t, n in sorted(rejected.items(), key=lambda x: -x[1])))
+
+
 def main():
     parser = argparse.ArgumentParser(description="Enrich articles with affiliation/topics/technologies")
     parser.add_argument("--force", action="store_true", help="Re-run for every article")
     parser.add_argument("--issue", nargs="+", metavar="STEM", help="Only these issues, e.g. 2001_07 2002_05")
     parser.add_argument("--dry-run", action="store_true", help="Preview articles needing enrichment")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"LLM model to use (default: {DEFAULT_MODEL})")
+    parser.add_argument("--add-technologies", action="store_true",
+                        help="Re-read long articles in full and add technologies missing from their tags")
+    parser.add_argument("--min-chars", type=int, default=4000,
+                        help="With --add-technologies: only articles longer than this (default: 4000)")
     args = parser.parse_args()
 
     taxonomy = load_taxonomy()
@@ -178,6 +247,11 @@ def main():
 
     files = [ISSUES_DIR / f"{stem}.json" for stem in args.issue] if args.issue else sorted(ISSUES_DIR.glob("*.json"))
     files = [f for f in files if f.stem != "cleaned_stories" and f.exists()]
+
+    if args.add_technologies:
+        model_name = "claude-haiku-4-5" if args.model == DEFAULT_MODEL else args.model
+        add_technologies(files, model_name, system_prompt, schema, lookup, args.min_chars, args.dry_run)
+        return
 
     to_process = []
     total = 0

@@ -244,7 +244,12 @@
         "Government & Politics",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Internet",
+        "World Wide Web",
+        "CD-ROM",
+        "Listserv"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -350,7 +355,9 @@
         "Investigative Methods"
       ],
       "technologies": [
-        "FoxPro"
+        "FoxPro",
+        "spreadsheet",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

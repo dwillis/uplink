@@ -23,7 +23,10 @@
         "Demographics & Census"
       ],
       "technologies": [
-        "SPSS"
+        "SPSS",
+        "Access",
+        "Excel",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -55,7 +58,8 @@
         "FoxPro",
         "Perl",
         "SAS",
-        "Visual Basic"
+        "Visual Basic",
+        "SQL"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -113,7 +117,8 @@
       "technologies": [
         "GIS",
         "GPS",
-        "computer screen"
+        "computer screen",
+        "ArcView"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -143,7 +148,11 @@
       "technologies": [
         "CFFR",
         "FAADS",
-        "Federal Procurement Data System"
+        "Federal Procurement Data System",
+        "Consolidated Federal Funds Report",
+        "Federal Information Processing Standard",
+        "FIPS",
+        "Federal Assistance Awards Data System"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -234,7 +243,10 @@
         "SQL Server",
         "ODBC",
         "ADO",
-        "Unix"
+        "Unix",
+        "VBScript",
+        "World Wide Web",
+        "ASP"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

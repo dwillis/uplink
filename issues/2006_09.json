@@ -76,7 +76,10 @@
       ],
       "technologies": [
         "Access",
-        "CD-ROM"
+        "CD-ROM",
+        "Excel",
+        "Business Objects Crystal Reports",
+        "FARS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -186,7 +189,8 @@
         "Excel",
         "Nexis",
         "FTP",
-        "IRE and NICAR Database Library"
+        "IRE and NICAR Database Library",
+        "CERCLIS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -241,7 +245,11 @@
       ],
       "technologies": [
         "Federal Contracts Database",
-        "Internet"
+        "Internet",
+        "FoxPro",
+        "SPSS",
+        "Excel",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -270,7 +278,9 @@
       ],
       "technologies": [
         "SQL",
-        "Defense Medical Surveillance System"
+        "Defense Medical Surveillance System",
+        "Excel",
+        "FoxPro"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -53,7 +53,8 @@
       "technologies": [
         "CD-ROM",
         "9-track tape",
-        "erasable laser storage discs"
+        "erasable laser storage discs",
+        "magnetic tape"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -83,7 +84,8 @@
       "technologies": [
         "9-track tape",
         "CD-ROM",
-        "Paradox"
+        "Paradox",
+        "PAL"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -178,7 +180,13 @@
         "dBase",
         "Nine Track Express",
         "XyWrite",
-        "mainframe"
+        "mainframe",
+        "floppy disk",
+        "ASCII",
+        "DBF",
+        "spreadsheet",
+        "DOS",
+        "PC"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

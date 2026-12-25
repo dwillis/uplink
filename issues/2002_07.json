@@ -21,7 +21,9 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Uniform Crime Reports"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -47,7 +49,11 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Paradox",
+        "ArcView",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-12-25",
@@ -109,7 +115,9 @@
         "FoxPro",
         "Microsoft Visual FoxPro",
         "FTP",
-        "World Wide Web"
+        "World Wide Web",
+        "Summary File 3",
+        "DOS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -316,7 +324,8 @@
         "Access",
         "ArcView",
         "Excel",
-        "Internet"
+        "Internet",
+        "Listserv"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -344,7 +353,11 @@
         "Government & Politics"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Access",
+        "FoxPro",
+        "FTP",
+        "DBF"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -376,7 +389,8 @@
         "FTP",
         "PKZip",
         "Windows",
-        "DOS"
+        "DOS",
+        "WinZip"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

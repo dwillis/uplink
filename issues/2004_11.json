@@ -55,7 +55,12 @@
       ],
       "technologies": [
         "Marine Mammal Inventory Report",
-        "MMIR"
+        "MMIR",
+        "dBase",
+        "Access",
+        "DOS",
+        "Hackman",
+        "Nexis"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -193,7 +198,11 @@
         "Public Safety",
         "Demographics & Census"
       ],
-      "technologies": [],
+      "technologies": [
+        "Access",
+        "Excel",
+        "American FactFinder"
+      ],
       "provenance": {
         "extracted_by": "pre-v2",
         "extracted_at": "",
@@ -250,7 +259,8 @@
       "technologies": [
         "CD-ROM",
         "Access",
-        "SQL"
+        "SQL",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -364,7 +374,8 @@
       "technologies": [
         "FoxPro",
         "SQL",
-        "CD-ROM"
+        "CD-ROM",
+        "FTP"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -398,7 +409,9 @@
         "Subversion",
         "SQL Server",
         "Microsoft Office",
-        "Pentium"
+        "Pentium",
+        "Windows",
+        "Linux"
       ],
       "provenance": {
         "extracted_by": "pre-v2",

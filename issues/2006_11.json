@@ -48,7 +48,11 @@
         "Business & Economy",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "UCINET",
+        "NetDraw",
+        "spreadsheet"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -74,7 +78,10 @@
         "Journalism & Newsroom",
         "Demographics & Census"
       ],
-      "technologies": [],
+      "technologies": [
+        "spreadsheet",
+        "American FactFinder"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -271,7 +278,9 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Access",
+        "Nexis"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -302,7 +311,11 @@
         "ArcView",
         "Access",
         "XPDF",
-        "Excel"
+        "Excel",
+        "GIS",
+        "ASCII",
+        "Adobe Acrobat",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -333,7 +346,12 @@
         "MediaWiki",
         "PHP",
         "MySQL",
-        "Apache"
+        "Apache",
+        "Ruby",
+        "Instiki",
+        "Zulupad",
+        "Tiddlywiki",
+        "Stikipad"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

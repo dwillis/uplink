@@ -168,7 +168,13 @@
         "Government & Politics",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "dBase",
+        "FoxPro",
+        "Quattro Pro",
+        "Lotus 1-2-3",
+        "CD-ROM"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -235,7 +241,8 @@
         "FoxPro",
         "Access",
         "WordPerfect",
-        "DOS"
+        "DOS",
+        "Windows"
       ],
       "provenance": {
         "extracted_by": "pre-v2",

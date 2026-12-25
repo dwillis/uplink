@@ -23,7 +23,9 @@
         "Business & Economy"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Word",
+        "Access"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -84,7 +86,10 @@
       "technologies": [
         "Access",
         "GIS",
-        "spreadsheet"
+        "spreadsheet",
+        "Excel",
+        "ArcView",
+        "shapefile"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -144,7 +149,8 @@
         "Ultra Edit",
         "Access",
         "9-track tape",
-        "CD-ROM"
+        "CD-ROM",
+        "Excel"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -202,7 +208,11 @@
         "Data & Databases"
       ],
       "technologies": [
-        "spreadsheet"
+        "spreadsheet",
+        "Excel",
+        "Access",
+        "VBScript",
+        "ASP"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -255,7 +265,8 @@
         "Data & Databases"
       ],
       "technologies": [
-        "Excel"
+        "Excel",
+        "Visual Basic"
       ],
       "provenance": {
         "extracted_by": "pre-v2",
@@ -345,7 +356,11 @@
         "Access",
         "9-track tape",
         "CD-ROM",
-        "GIS"
+        "GIS",
+        "ArcView",
+        "shapefile",
+        "Excel",
+        "Courtlink"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

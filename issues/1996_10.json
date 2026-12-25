@@ -22,7 +22,11 @@
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Visual Basic",
+        "Access",
+        "Nexis"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
@@ -77,7 +81,9 @@
         "Data & Databases"
       ],
       "technologies": [
-        "FoxPro"
+        "FoxPro",
+        "Toxic Release Inventory",
+        "spreadsheet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -161,7 +167,8 @@
       "technologies": [
         "World Wide Web",
         "Internet",
-        "Excel"
+        "Excel",
+        "Email"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -191,7 +198,9 @@
       "technologies": [
         "Internet",
         "World Wide Web",
-        "Telnet"
+        "Telnet",
+        "Toxic Release Inventory",
+        "EDGAR"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
