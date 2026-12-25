@@ -60,6 +60,8 @@ def render_page_png(pdf_path, page_num, output_path, dpi=200):
     bitmap = page.render(scale=scale)
     image = bitmap.to_pil()
     image.save(output_path)
+    page.close()
+    pdf.close()
 
 
 def extract_page_text(page_path, model):
