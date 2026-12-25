@@ -1,7 +1,809 @@
 {
-  "total_articles": 1922,
+  "total_articles": 1936,
   "total_truncated": 206,
-  "total_toc_missing": 2,
+  "total_toc_missing": 9,
+  "unfaithful": {
+    "1991_02": [
+      {
+        "index": 4,
+        "headline": "Census Bureau Media Seminar Schedule",
+        "reason": "only 33% of phrases found in source"
+      }
+    ],
+    "1991_03": [
+      {
+        "index": 0,
+        "headline": "The Count of San Francisco",
+        "reason": "skips source text equal to 44% of its length"
+      },
+      {
+        "index": 1,
+        "headline": "Hartford's Toxic Front Page",
+        "reason": "skips source text equal to 36% of its length"
+      },
+      {
+        "index": 2,
+        "headline": "Plugging In The Dallas Morning News",
+        "reason": "skips source text equal to 54% of its length"
+      }
+    ],
+    "1991_06": [
+      {
+        "index": 0,
+        "headline": "The Safe and the Sorry, Working in Ohio",
+        "reason": "skips source text equal to 60% of its length"
+      }
+    ],
+    "1992_04": [
+      {
+        "index": 1,
+        "headline": "MO Education Department releases test scores to MICAR",
+        "reason": "skips source text equal to 35% of its length"
+      }
+    ],
+    "1992_07": [
+      {
+        "index": 6,
+        "headline": "Tech Tips",
+        "reason": "only 26% of phrases found in source"
+      }
+    ],
+    "1993_01": [
+      {
+        "index": 0,
+        "headline": "Read this before scanning text",
+        "reason": "skips source text equal to 42% of its length"
+      }
+    ],
+    "1993_08": [
+      {
+        "index": 2,
+        "headline": "Programming? As easy as SQL",
+        "reason": "skips source text equal to 90% of its length"
+      }
+    ],
+    "1994_11": [
+      {
+        "index": 1,
+        "headline": "Life after CAR Trek",
+        "reason": "skips source text equal to 38% of its length"
+      }
+    ],
+    "1994_12": [
+      {
+        "index": 4,
+        "headline": "AP scores with big FEC project",
+        "reason": "skips source text equal to 44% of its length"
+      }
+    ],
+    "1995_01": [
+      {
+        "index": 1,
+        "headline": "Restaurants on CAR menu",
+        "reason": "skips source text equal to 30% of its length"
+      }
+    ],
+    "1995_02": [
+      {
+        "index": 2,
+        "headline": "Property tax records disclose wealth of stories",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "1995_04": [
+      {
+        "index": 2,
+        "headline": "What's affecting test scores?",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "1995_07": [
+      {
+        "index": 2,
+        "headline": "Best votes money can buy",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "1995_10": [
+      {
+        "index": 11,
+        "headline": "U.S. Patent and Trademark Office announcement",
+        "reason": "skips source text equal to 70% of its length"
+      },
+      {
+        "index": 17,
+        "headline": "Join NICAR on the Internet",
+        "reason": "only 59% of phrases found in source"
+      }
+    ],
+    "1995_11": [
+      {
+        "index": 9,
+        "headline": "Beyond OSHA",
+        "reason": "only 68% of phrases found in source"
+      }
+    ],
+    "1995_12": [
+      {
+        "index": 0,
+        "headline": "Hitching a free ride",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 2,
+        "headline": "Legal griefs",
+        "reason": "only 69% of phrases found in source"
+      }
+    ],
+    "1996_01": [
+      {
+        "index": 6,
+        "headline": "Public-interest contributions and the candidates",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 8,
+        "headline": "From page four: Linking contributions",
+        "reason": "only 45% of phrases found in source"
+      }
+    ],
+    "1996_02": [
+      {
+        "index": 13,
+        "headline": "The ABCs of CAR",
+        "reason": "only 56% of phrases found in source"
+      }
+    ],
+    "1996_04": [
+      {
+        "index": 9,
+        "headline": "Two years at Pentium speed",
+        "reason": "skips source text equal to 34% of its length"
+      }
+    ],
+    "1996_08": [
+      {
+        "index": 0,
+        "headline": "Getting down to business",
+        "reason": "skips source text equal to 37% of its length"
+      }
+    ],
+    "1996_10": [
+      {
+        "index": 12,
+        "headline": "Excel tip: flipping data",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "1996_11": [
+      {
+        "index": 1,
+        "headline": "Ready, aim, FOIA",
+        "reason": "skips source text equal to 39% of its length"
+      },
+      {
+        "index": 2,
+        "headline": "Electronic FOIA Amendments get mixed review",
+        "reason": "skips source text equal to 44% of its length"
+      },
+      {
+        "index": 17,
+        "headline": "IRE committees always are on the lookout for good volunteers",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 18,
+        "headline": "Get your training",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "1996_12": [
+      {
+        "index": 1,
+        "headline": "Rocking the rules",
+        "reason": "skips source text equal to 51% of its length"
+      }
+    ],
+    "1997_03": [
+      {
+        "index": 4,
+        "headline": "Score!",
+        "reason": "only 66% of phrases found in source"
+      }
+    ],
+    "1997_05": [
+      {
+        "index": 0,
+        "headline": "Disaster on Deadline",
+        "reason": "skips source text equal to 36% of its length"
+      }
+    ],
+    "1997_07": [
+      {
+        "index": 1,
+        "headline": "Joining Hands",
+        "reason": "skips source text equal to 71% of its length"
+      }
+    ],
+    "1997_12": [
+      {
+        "index": 1,
+        "headline": "Error Free Goof-proofing CAR",
+        "reason": "skips source text equal to 30% of its length"
+      }
+    ],
+    "1998_04": [
+      {
+        "index": 5,
+        "headline": "FoxPro to Access and back again",
+        "reason": "skips source text equal to 34% of its length"
+      }
+    ],
+    "1998_06": [
+      {
+        "index": 9,
+        "headline": "Boolean Logic Primer",
+        "reason": "only 66% of phrases found in source"
+      }
+    ],
+    "1998_10": [
+      {
+        "index": 0,
+        "headline": "CAR-covered planet",
+        "reason": "skips source text equal to 38% of its length"
+      },
+      {
+        "index": 7,
+        "headline": "Jobs and Online CAR Projects notices",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 8,
+        "headline": "Environmental data",
+        "reason": "skips source text equal to 37% of its length"
+      }
+    ],
+    "1999_01": [
+      {
+        "index": 9,
+        "headline": "UPCOMING BOOT CAMPS",
+        "reason": "only 57% of phrases found in source"
+      },
+      {
+        "index": 14,
+        "headline": "Using aviation safety documents (#677)",
+        "reason": "skips source text equal to 49% of its length"
+      },
+      {
+        "index": 16,
+        "headline": "Hidden hazards (#618)",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 21,
+        "headline": "Bits, Bytes and Barks",
+        "reason": "only 44% of phrases found in source"
+      }
+    ],
+    "1999_03": [
+      {
+        "index": 0,
+        "headline": "Elderly evictions",
+        "reason": "skips source text equal to 40% of its length"
+      },
+      {
+        "index": 2,
+        "headline": "Money or mercy?",
+        "reason": "skips source text equal to 63% of its length"
+      },
+      {
+        "index": 13,
+        "headline": "Bits Bytes and Barks",
+        "reason": "only 58% of phrases found in source"
+      }
+    ],
+    "1999_05": [
+      {
+        "index": 0,
+        "headline": "Charting a flood",
+        "reason": "skips source text equal to 48% of its length"
+      }
+    ],
+    "1999_07": [
+      {
+        "index": 1,
+        "headline": "DADS PAY LITTLE: Welfare fails",
+        "reason": "skips source text equal to 43% of its length"
+      },
+      {
+        "index": 2,
+        "headline": "CAMPAIGN FINANCE: Kiddie donors",
+        "reason": "skips source text equal to 37% of its length"
+      }
+    ],
+    "1999_11": [
+      {
+        "index": 0,
+        "headline": "KIDS AND VIOLENCE: Behind school walls",
+        "reason": "skips source text equal to 38% of its length"
+      },
+      {
+        "index": 3,
+        "headline": "A few of the stories on school violence at the IRE Resource Center",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 7,
+        "headline": "Tipsheets available from the IRE Resource Center",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "1999_12": [
+      {
+        "index": 0,
+        "headline": "In pursuit of data",
+        "reason": "skips source text equal to 42% of its length"
+      }
+    ],
+    "2000_01": [
+      {
+        "index": 15,
+        "headline": "Predicting next Pope",
+        "reason": "only 42% of phrases found in source"
+      }
+    ],
+    "2000_05": [
+      {
+        "index": 8,
+        "headline": "Campaign Finance Resources",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 11,
+        "headline": "Mapping Resources",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2000_10": [
+      {
+        "index": 12,
+        "headline": "Web links",
+        "reason": "only 69% of phrases found in source"
+      }
+    ],
+    "2001_05": [
+      {
+        "index": 12,
+        "headline": "Body parts industry",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2001_07": [
+      {
+        "index": 0,
+        "headline": "Dispelling a myth",
+        "reason": "skips source text equal to 84% of its length"
+      }
+    ],
+    "2001_11": [
+      {
+        "index": 13,
+        "headline": "More tank stories",
+        "reason": "skips source text equal to 38% of its length"
+      },
+      {
+        "index": 14,
+        "headline": "A pet project",
+        "reason": "skips source text equal to 34% of its length"
+      }
+    ],
+    "2002_01": [
+      {
+        "index": 1,
+        "headline": "Data updates: Trucks, Dams, OSHA, SBA",
+        "reason": "skips source text equal to 47% of its length"
+      },
+      {
+        "index": 3,
+        "headline": "Poor airport security",
+        "reason": "skips source text equal to 50% of its length; stops at a 'continued on page' line"
+      },
+      {
+        "index": 4,
+        "headline": "CNN's 'Flight Risk'",
+        "reason": "skips source text equal to 57% of its length"
+      },
+      {
+        "index": 5,
+        "headline": "In-depth online",
+        "reason": "skips source text equal to 33% of its length"
+      },
+      {
+        "index": 9,
+        "headline": "Putting together the data puzzle",
+        "reason": "skips source text equal to 55% of its length"
+      },
+      {
+        "index": 19,
+        "headline": "Ranking with Excel",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2002_03": [
+      {
+        "index": 1,
+        "headline": "Building it from scratch: WTC victim database",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 2,
+        "headline": "Mining workplace data",
+        "reason": "skips source text equal to 49% of its length"
+      },
+      {
+        "index": 9,
+        "headline": "Automating parsing",
+        "reason": "skips source text equal to 50% of its length"
+      }
+    ],
+    "2002_05": [
+      {
+        "index": 1,
+        "headline": "Data updates",
+        "reason": "skips source text equal to 38% of its length"
+      },
+      {
+        "index": 2,
+        "headline": "Databases highlight tired truckers",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2002_09": [
+      {
+        "index": 3,
+        "headline": "Bits & Bytes New and updated from the Database Library",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2002_11": [
+      {
+        "index": 5,
+        "headline": "Aviation data (updated)",
+        "reason": "skips source text equal to 32% of its length"
+      },
+      {
+        "index": 9,
+        "headline": "Access forms help build inspections database",
+        "reason": "skips source text equal to 49% of its length"
+      }
+    ],
+    "2003_01": [
+      {
+        "index": 11,
+        "headline": "Free stats programs compare hospitals",
+        "reason": "skips source text equal to 40% of its length"
+      }
+    ],
+    "2003_05": [
+      {
+        "index": 16,
+        "headline": "readme.txt (priests stories)",
+        "reason": "skips source text equal to 33% of its length"
+      }
+    ],
+    "2003_07": [
+      {
+        "index": 6,
+        "headline": "CAR gives contest winners boost",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2003_09": [
+      {
+        "index": 4,
+        "headline": "Breaking news help",
+        "reason": "skips source text equal to 55% of its length"
+      }
+    ],
+    "2004_01": [
+      {
+        "index": 3,
+        "headline": "Bits & Bytes",
+        "reason": "skips source text equal to 102% of its length"
+      },
+      {
+        "index": 6,
+        "headline": "Delving into ancestry with SF4 data",
+        "reason": "skips source text equal to 37% of its length"
+      }
+    ],
+    "2004_03": [
+      {
+        "index": 1,
+        "headline": "Survey helps explain heart attack survival",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 5,
+        "headline": "Tangled webs",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 18,
+        "headline": "Curl-ing apart Web documents",
+        "reason": "skips source text equal to 58% of its length"
+      }
+    ],
+    "2004_05": [
+      {
+        "index": 5,
+        "headline": "Sex offenders",
+        "reason": "skips source text equal to 45% of its length"
+      }
+    ],
+    "2004_07": [
+      {
+        "index": 8,
+        "headline": "Newspaper winners bank on CAR",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 14,
+        "headline": "PDF to text using XPDF",
+        "reason": "skips source text equal to 98% of its length"
+      }
+    ],
+    "2004_09": [
+      {
+        "index": 4,
+        "headline": "Pollution beat book",
+        "reason": "skips source text equal to 234% of its length"
+      }
+    ],
+    "2004_11": [
+      {
+        "index": 4,
+        "headline": "Scrape away",
+        "reason": "skips source text equal to 34% of its length"
+      }
+    ],
+    "2005_01": [
+      {
+        "index": 4,
+        "headline": "Disaster aid",
+        "reason": "skips source text equal to 52% of its length"
+      },
+      {
+        "index": 14,
+        "headline": "Setting up, stocking your data warehouse",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2005_03": [
+      {
+        "index": 1,
+        "headline": "Analysis shows feds' claims about charity",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2005_09": [
+      {
+        "index": 0,
+        "headline": "Immigrants' deadly rides",
+        "reason": "skips source text equal to 32% of its length"
+      },
+      {
+        "index": 4,
+        "headline": "Global gathering",
+        "reason": "skips source text equal to 41% of its length"
+      }
+    ],
+    "2005_11": [
+      {
+        "index": 4,
+        "headline": "Entries in [Philip Meyer Journalism Awards]",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 10,
+        "headline": "Destination: Failing schools",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2006_01": [
+      {
+        "index": 2,
+        "headline": "Analysis finds bias in jury picks",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 6,
+        "headline": "Farm story gets CAR started",
+        "reason": "skips source text equal to 32% of its length"
+      }
+    ],
+    "2006_03": [
+      {
+        "index": 1,
+        "headline": "Data lifts lid on DeLay money",
+        "reason": "stops at a 'continued on page' line"
+      },
+      {
+        "index": 4,
+        "headline": "Campus crime",
+        "reason": "skips source text equal to 482% of its length"
+      },
+      {
+        "index": 7,
+        "headline": "Finding surprises in drug arrest files",
+        "reason": "skips source text equal to 70% of its length"
+      },
+      {
+        "index": 9,
+        "headline": "Simplifying database full-text searches",
+        "reason": "skips source text equal to 34% of its length"
+      }
+    ],
+    "2006_05": [
+      {
+        "index": 7,
+        "headline": "Stats help deflate big crowd count",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2006_07": [
+      {
+        "index": 3,
+        "headline": "Bits & Bytes",
+        "reason": "skips source text equal to 161% of its length"
+      }
+    ],
+    "2006_09": [
+      {
+        "index": 1,
+        "headline": "Databases show vets get uneven treatment",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2006_11": [
+      {
+        "index": 4,
+        "headline": "IRE Conference",
+        "reason": "skips source text equal to 93% of its length"
+      },
+      {
+        "index": 7,
+        "headline": "These sources speak when subjects won't",
+        "reason": "stops at a 'continued on page' line"
+      }
+    ],
+    "2007_01": [
+      {
+        "index": 0,
+        "headline": "DATA REVEALS CITY WORKERS' BONUS PAY",
+        "reason": "skips source text equal to 49% of its length"
+      },
+      {
+        "index": 8,
+        "headline": "DRILL FOR OIL DATA ON OPEC SITE",
+        "reason": "skips source text equal to 66% of its length"
+      },
+      {
+        "index": 14,
+        "headline": "TUNING UP YOUR ACCESS TABLES",
+        "reason": "skips source text equal to 37% of its length"
+      }
+    ],
+    "2007_03": [
+      {
+        "index": 7,
+        "headline": "IRE spring training",
+        "reason": "only 58% of phrases found in source"
+      }
+    ]
+  },
+  "uncredited": {
+    "1994_06": [
+      "Os Online"
+    ],
+    "1995_03": [
+      "Fleur Sbe"
+    ],
+    "1995_06": [
+      "Fred Schulte",
+      "Seth Hambiin"
+    ],
+    "1995_12": [
+      "Poynter Institute"
+    ],
+    "1996_04": [
+      "Jeff Green"
+    ],
+    "1996_05": [
+      "Fred Schulte",
+      "Russell Carollo"
+    ],
+    "1996_09": [
+      "Alan Cox",
+      "Bill Loving",
+      "David Armstrong",
+      "Mike Himowitz",
+      "Mike Wendland",
+      "Tom Boyer"
+    ],
+    "1996_10": [
+      "Aurelio Rojas"
+    ],
+    "1996_12": [
+      "Jody Sowell"
+    ],
+    "1998_02": [
+      "Kara Morisson"
+    ],
+    "1998_06": [
+      "Sound Images"
+    ],
+    "1998_07": [
+      "Sound Images"
+    ],
+    "1998_08": [
+      "Sound Images"
+    ],
+    "1998_09": [
+      "Sound Images"
+    ],
+    "1998_10": [
+      "Russell Clemings",
+      "Sound Images"
+    ],
+    "1999_03": [
+      "Ford Fessenden"
+    ],
+    "1999_04": [
+      "Mike Hudson"
+    ],
+    "1999_06": [
+      "Vince Gonzales"
+    ],
+    "1999_10": [
+      "Neill Borowski's",
+      "Resource Center",
+      "Robert Gebeloff",
+      "Susan Milton"
+    ],
+    "1999_12": [
+      "Data Service"
+    ],
+    "2000_03": [
+      "Helena Bengstsson"
+    ],
+    "2000_05": [
+      "Jennifer LaReur"
+    ],
+    "2000_07": [
+      "Gerry Langosa",
+      "Mark Houser"
+    ],
+    "2001_01": [
+      "Elliot Smith"
+    ],
+    "2001_11": [
+      "Mark K. Matthews"
+    ],
+    "2002_03": [
+      "Jo Sylwester",
+      "Providence Journal"
+    ],
+    "2002_05": [
+      "Providence Journal"
+    ],
+    "2005_11": [
+      "Michael A. Weber"
+    ],
+    "2006_07": [
+      "Gerry Lagnosa"
+    ]
+  },
   "gaps": [
     "1991_08",
     "1993_10",
@@ -14,269 +816,18 @@
     "2005_07"
   ],
   "fill": {
-    "total": 1922,
-    "missing_author": 702,
-    "missing_keywords": 135,
-    "missing_summary": 135,
-    "missing_topics": 135,
-    "missing_technologies": 590,
+    "total": 1936,
+    "missing_author": 704,
+    "missing_keywords": 0,
+    "missing_summary": 0,
+    "missing_topics": 0,
+    "missing_technologies": 447,
     "mislabeled_title": 0
   },
   "red": [],
-  "yellow": [
-    {
-      "stem": "1996_06",
-      "num_articles": 14,
-      "text_chars": 51503,
-      "captured_chars": 31000,
-      "ratio": 0.6019066850474729,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [],
-      "toc_missing": []
-    },
-    {
-      "stem": "1996_08",
-      "num_articles": 12,
-      "text_chars": 52698,
-      "captured_chars": 30014,
-      "ratio": 0.5695472313939808,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 11,
-          "headline": "New IRE-L and NICAR-L addresses",
-          "reason": "very short"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "1997_01",
-      "num_articles": 14,
-      "text_chars": 65520,
-      "captured_chars": 39565,
-      "ratio": 0.6038614163614163,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 1,
-          "headline": "Backgrounding sites",
-          "reason": "no sentence-ending punctuation"
-        },
-        {
-          "index": 5,
-          "headline": "IRE membership online join notice",
-          "reason": "very short"
-        },
-        {
-          "index": 13,
-          "headline": "Jobs",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "1998_06",
-      "num_articles": 14,
-      "text_chars": 68123,
-      "captured_chars": 41481,
-      "ratio": 0.608913289197481,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 3,
-          "headline": "Two WEB SITES TO CHECK OUT FOR YEAR 2000 COMPUTER ISSUES INCLUDE:",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "2002_09",
-      "num_articles": 13,
-      "text_chars": 75954,
-      "captured_chars": 44483,
-      "ratio": 0.58565710824973,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [],
-      "toc_missing": []
-    },
-    {
-      "stem": "2003_09",
-      "num_articles": 16,
-      "text_chars": 102301,
-      "captured_chars": 66328,
-      "ratio": 0.6483612085903364,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [],
-      "toc_missing": []
-    },
-    {
-      "stem": "2005_01",
-      "num_articles": 20,
-      "text_chars": 93507,
-      "captured_chars": 51657,
-      "ratio": 0.5524399242837434,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 14,
-          "headline": "Setting up, stocking your data warehouse",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "2006_03",
-      "num_articles": 10,
-      "text_chars": 58533,
-      "captured_chars": 35293,
-      "ratio": 0.602959014572976,
-      "band": "yellow",
-      "override_reason": null,
-      "flags": [],
-      "truncated": [
-        {
-          "index": 1,
-          "headline": "Data lifts lid on DeLay money",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    }
-  ],
-  "green_count": 130,
-  "overridden": [
-    {
-      "stem": "1998_11",
-      "num_articles": 11,
-      "text_chars": 51764,
-      "captured_chars": 46232,
-      "ratio": 0.8931303608685573,
-      "band": "override",
-      "override_reason": "5 of 13 inventory items are ads; TOC cross-check shows 0 missing headlines -- extraction is complete, ads just consume text-character share",
-      "flags": [],
-      "truncated": [],
-      "toc_missing": []
-    },
-    {
-      "stem": "2002_03",
-      "num_articles": 13,
-      "text_chars": 72936,
-      "captured_chars": 20476,
-      "ratio": 0.2807392782713612,
-      "band": "override",
-      "override_reason": "5 of 19 inventory items are ads; TOC cross-check shows 0 missing headlines",
-      "flags": [],
-      "truncated": [],
-      "toc_missing": []
-    },
-    {
-      "stem": "2002_07",
-      "num_articles": 3,
-      "text_chars": 71847,
-      "captured_chars": 19085,
-      "ratio": 0.26563391651704316,
-      "band": "override",
-      "override_reason": "1 of 5 inventory items is a masthead with no article text; only 3 real articles in this issue, all captured",
-      "flags": [],
-      "truncated": [],
-      "toc_missing": []
-    },
-    {
-      "stem": "2004_09",
-      "num_articles": 19,
-      "text_chars": 96142,
-      "captured_chars": 39362,
-      "ratio": 0.4094152399575628,
-      "band": "override",
-      "override_reason": "6 of 27 inventory items are ads; TOC cross-check shows 0 missing headlines",
-      "flags": [],
-      "truncated": [
-        {
-          "index": 9,
-          "headline": "Editor's note",
-          "reason": "very short"
-        },
-        {
-          "index": 18,
-          "headline": "readme.txt",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "2005_11",
-      "num_articles": 16,
-      "text_chars": 78865,
-      "captured_chars": 20258,
-      "ratio": 0.2568693336714639,
-      "band": "override",
-      "override_reason": "5 of 23 inventory items are ads; TOC cross-check shows 0 missing headlines",
-      "flags": [],
-      "truncated": [
-        {
-          "index": 2,
-          "headline": "SPOTLIGHT: For more about hurricane destruction see:",
-          "reason": "very short"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "2006_05",
-      "num_articles": 10,
-      "text_chars": 45809,
-      "captured_chars": 16374,
-      "ratio": 0.3574406775961056,
-      "band": "override",
-      "override_reason": "2 of 15 inventory items are ads plus 2 mastheads; TOC cross-check shows 0 missing headlines",
-      "flags": [],
-      "truncated": [
-        {
-          "index": 4,
-          "headline": "Deadly roads",
-          "reason": "very short"
-        }
-      ],
-      "toc_missing": []
-    },
-    {
-      "stem": "2006_07",
-      "num_articles": 10,
-      "text_chars": 77463,
-      "captured_chars": 35022,
-      "ratio": 0.45211262150962395,
-      "band": "override",
-      "override_reason": "9 of 22 inventory items are ads (unusually ad-heavy issue); TOC cross-check shows 0 missing headlines",
-      "flags": [],
-      "truncated": [
-        {
-          "index": 0,
-          "headline": "A bumpy ride",
-          "reason": "no sentence-ending punctuation"
-        }
-      ],
-      "toc_missing": []
-    }
-  ],
+  "yellow": [],
+  "green_count": 145,
+  "overridden": [],
   "file_coverage": {
     "pdf_stems": [
       "1990_10",

@@ -23,6 +23,8 @@ Usage:
     uv run python src/extract_articles.py 2001_07 --stage extract
     uv run python src/extract_articles.py 2001_07 --assemble-only
     uv run python src/extract_articles.py --from-report --dry-run
+    uv run python src/extract_articles.py --all --repair --batch # only articles that fail the source check
+    uv run python src/extract_articles.py --all --refresh-verified
     uv run python src/extract_articles.py 2001_07 --model qwen3.5:35b
 """
 
@@ -31,10 +33,12 @@ import difflib
 import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
 import llm
 
+from fidelity import MIN_SUPPORT, IssueSource, merge_others, missing_bylines, problems, tokens
 from pipeline_common import ISSUES_DIR, WORK_DIR, is_continuation_fragment, parse_text_pages
 
 INVENTORY_DIR = WORK_DIR / "inventory"
@@ -173,6 +177,21 @@ def run_inventory(stem, model, force=False):
     response = call_with_retry(lambda: model.prompt(text, system=INVENTORY_SYSTEM_PROMPT, schema=INVENTORY_SCHEMA))
     inventory = json.loads(response.text())
 
+    # An article the inventory misses is lost for good, so check it against
+    # the names signed in the source and ask once more if any are absent.
+    missing = missing_bylines(text, [i.get("byline", "") for i in inventory.get("articles", [])])
+    if missing:
+        retry = call_with_retry(lambda: model.prompt(
+            f"{text}\n\n--- END OF ISSUE ---\nA previous inventory missed the items signed by these "
+            f"names: {', '.join(missing)}. List every item in the whole issue, including theirs.",
+            system=INVENTORY_SYSTEM_PROMPT, schema=INVENTORY_SCHEMA))
+        second = json.loads(retry.text())
+        still = missing_bylines(text, [i.get("byline", "") for i in second.get("articles", [])])
+        if len(still) < len(missing):
+            inventory, missing = second, still
+        if missing:
+            print(f"  [WARN] {stem}: signed in source but not inventoried: {', '.join(missing)}")
+
     for item in inventory.get("articles", []):
         found_first = anchor_found(item.get("first_words", ""), text)
         found_last = anchor_found(item.get("last_words", ""), text)
@@ -246,7 +265,8 @@ def existing_good_articles(stem):
     """Articles already in issues/{stem}.json with substantial, non-truncated
     full_text, keyed by normalized headline -- used to skip re-extracting
     content that's already good rather than reprocessing every issue from
-    scratch."""
+    scratch. Length and a clean ending aren't enough (an abridgement has
+    both), so the wording must also hold up against the source."""
     from report import looks_truncated
 
     issue_path = ISSUES_DIR / f"{stem}.json"
@@ -254,9 +274,9 @@ def existing_good_articles(stem):
         return {}
     old_articles = json.loads(issue_path.read_text()).get("articles", [])
     good = {}
-    for a in old_articles:
+    for a, score in zip(old_articles, IssueSource(stem).score_all(old_articles)):
         full_text = a.get("full_text", "")
-        if len(full_text) >= MIN_GOOD_LENGTH and not looks_truncated(full_text):
+        if len(full_text) >= MIN_GOOD_LENGTH and not looks_truncated(full_text) and not problems(score):
             norm = re.sub(r"[^a-z0-9 ]", "", a.get("headline", "").lower()).strip()
             good[norm] = a
     return good
@@ -329,7 +349,7 @@ def run_extract(stem, model, force=False):
             print(f"ERROR: {e}")
             continue
 
-        full_text = result.get("full_text", "")
+        full_text = result["full_text"] = strip_heading(result.get("full_text", ""), item["headline"])
         # An unreliable end anchor means the model was told to use its own
         # judgment on where to stop, so requiring the (bad) anchor to appear
         # at the end would just penalize a correct, longer extraction.
@@ -346,7 +366,198 @@ def run_extract(stem, model, force=False):
         time.sleep(0.3)
 
 
-def assemble(stem):
+def strip_heading(text, headline):
+    """Drop the headline (and the byline line under it) when the model repeats
+    them at the top of full_text; both have their own fields."""
+    lines = text.strip().split("\n")
+    if not headline or tokens(lines[0]) != tokens(headline):
+        return text.strip()
+    rest = "\n".join(lines[1:]).strip()
+    first, _, after = rest.partition("\n")
+    if re.match(r"By [A-Z]", first) and len(first) < 120 and after.strip():
+        rest = after.strip()
+    return rest or text.strip()
+
+
+def repair_prompt(source, article, item, previous=None):
+    """Prompt to re-extract one article from the whole issue. `previous` is
+    the score of a failed attempt, whose skipped passages are listed."""
+    prompt = (
+        f"Headline: {article['headline']}\n"
+        f"Byline: {item.get('byline') or article.get('author_name', '')}\n"
+        f"Article begins: \"{item.get('first_words', '')}\"\n"
+        f"Article ends (approximate): \"{item.get('last_words', '')}\"\n"
+        f"The article may be split across several pages; include every part, in order. "
+        f"Never abridge or use an ellipsis for text you skipped.\n\n"
+        f"--- ISSUE TEXT (includes other articles; extract only this one) ---\n\n{source.text}"
+    )
+    if previous:
+        skipped = "\n".join(f"- {g[:300]}" for g in previous["gaps"][:6])
+        prompt += (f"\n\n--- END OF ISSUE TEXT ---\nA previous attempt was not a complete verbatim copy: "
+                   f"{'; '.join(problems(previous))}. Skipped passages (some may belong to other items or ads; "
+                   f"include only this article's):\n{skipped}")
+    return prompt
+
+
+def extract_threaded(prompts, model_name, workers):
+    """Run Stage B prompts in parallel; returns a result dict or Exception for each."""
+    model = llm.get_model(model_name)
+
+    def run(prompt):
+        try:
+            return json.loads(call_with_retry(
+                lambda: model.prompt(prompt, system=EXTRACT_SYSTEM_PROMPT, schema=EXTRACT_SCHEMA)).text())
+        except Exception as e:
+            return e
+
+    with ThreadPoolExecutor(workers) as pool:
+        return list(pool.map(run, prompts))
+
+
+def extract_batched(prompts, model_name, system=EXTRACT_SYSTEM_PROMPT, schema=EXTRACT_SCHEMA):
+    """Same, through the Anthropic Message Batches API: half the price, and
+    not subject to the account's concurrent-connection limit."""
+    import anthropic  # installed with llm-anthropic
+
+    client = anthropic.Anthropic(api_key=llm.get_key("", "anthropic", "ANTHROPIC_API_KEY"))
+    batch = client.messages.batches.create(requests=[{
+        "custom_id": str(n),
+        "params": {
+            "model": model_name.removeprefix("anthropic/"),
+            "max_tokens": 16000,
+            "system": system,
+            "messages": [{"role": "user", "content": prompt}],
+            "tools": [{"name": "record", "description": "Record the result", "input_schema": schema}],
+            "tool_choice": {"type": "tool", "name": "record"},
+        },
+    } for n, prompt in enumerate(prompts)])
+    print(f"  batch {batch.id}: {len(prompts)} request(s)", flush=True)
+    while batch.processing_status != "ended":
+        time.sleep(15)
+        batch = client.messages.batches.retrieve(batch.id)
+    out = [RuntimeError("no result returned")] * len(prompts)
+    for entry in client.messages.batches.results(batch.id):
+        n = int(entry.custom_id)
+        if entry.result.type != "succeeded":
+            out[n] = RuntimeError(f"batch request {entry.result.type}")
+            continue
+        message = entry.result.message
+        block = next((c for c in message.content if c.type == "tool_use"), None)
+        if message.stop_reason == "max_tokens" or block is None:
+            out[n] = RuntimeError(f"incomplete response ({message.stop_reason})")
+        else:
+            out[n] = block.input
+    return out
+
+
+def is_improvement(old, new):
+    """Accept a repair only if it recovers source wording without paraphrasing
+    or absorbing neighbouring articles."""
+    if new["support"] is None or new["support"] < MIN_SUPPORT or new["shared"] > max(0.15, old["shared"]):
+        return False
+    old_words = old["words"] * (old["support"] or 0)
+    new_words = new["words"] * new["support"]
+    if len(problems(new)) < len(problems(old)):
+        return new_words >= 0.9 * old_words
+    return new_words > 1.1 * old_words and len(problems(new)) <= len(problems(old))
+
+
+def repair(stems, model_name, workers, batch=False, dry_run=False):
+    """Re-extract only the articles that fail the source check, in place."""
+    from truncation_audit import audit_issue
+
+    jobs = []
+    for stem in stems:
+        articles = json.loads((ISSUES_DIR / f"{stem}.json").read_text())["articles"]
+        source = IssueSource(stem)
+        covers = [source.covered([a.get("full_text", "")]) for a in articles]
+        cut = {row["index"] for row in audit_issue(stem)
+               if row["verdict"] == "truncated" and row["confidence"] == "ok"}
+        inv_path = INVENTORY_DIR / f"{stem}.json"
+        items = json.loads(inv_path.read_text())["articles"] if inv_path.exists() else []
+        for i, article in enumerate(articles):
+            others = merge_others(covers, i)
+            score = source.score(article.get("full_text", ""), others)
+            reasons = problems(score) + (["truncation audit"] if i in cut else [])
+            if reasons:
+                item = next((it for it in items if it["headline"] == article["headline"]), {})
+                jobs.append((stem, i, article, score, reasons, item, source, others))
+    print(f"{len(jobs)} article(s) to repair in {len({j[0] for j in jobs})} issue(s)", flush=True)
+    if dry_run:
+        for stem, i, article, _, reasons, *_ in jobs:
+            print(f"  {stem}[{i}] {article['headline'][:55]} -- {'; '.join(reasons)}")
+        return
+
+    best = {}
+    todo = {n: None for n in range(len(jobs))}  # job number -> score of its failed attempt
+    for attempt in (1, 2):
+        numbers = list(todo)
+        prompts = [repair_prompt(jobs[n][6], jobs[n][2], jobs[n][5], todo[n]) for n in numbers]
+        results = extract_batched(prompts, model_name) if batch else extract_threaded(prompts, model_name, workers)
+        todo = {}
+        for n, result in zip(numbers, results):
+            if isinstance(result, Exception):
+                print(f"  [ERROR] {jobs[n][0]}[{jobs[n][1]}] attempt {attempt}: {str(result)[:150]}", flush=True)
+                todo[n] = None
+                continue
+            score = jobs[n][6].score(result.get("full_text", ""), jobs[n][7])
+            if n not in best or len(problems(score)) < len(problems(best[n][1])):
+                best[n] = (result, score)
+            if problems(score):
+                todo[n] = score
+        if not todo:
+            break
+
+    accepted = {}
+    for n, (stem, i, article, old, *_) in enumerate(jobs):
+        if n not in best:
+            continue
+        result, new = best[n]
+        ok = is_improvement(old, new)
+        left = "; still: " + "; ".join(problems(new)) if problems(new) else ""
+        print(f"  [{'FIXED' if ok else 'KEPT OLD'}] {stem}[{i}] {article['headline'][:45]}: "
+              f"{old['words']} -> {new['words']} words{left}", flush=True)
+        if ok:
+            accepted.setdefault(stem, []).append((i, result, new))
+
+    for stem, fixes in accepted.items():
+        path = ISSUES_DIR / f"{stem}.json"
+        data = json.loads(path.read_text())
+        for i, result, new in fixes:
+            a = data["articles"][i]
+            a["full_text"] = strip_heading(result["full_text"], a["headline"])
+            for key in ("author_name", "affiliation", "author_title"):
+                a[key] = a.get(key) or result.get(key, "")
+            # Derived from the old text; the backfill scripts regenerate these.
+            a.update(summary="", keywords=[], topics=[], technologies=[])
+            a["provenance"] = {"extracted_by": model_name, "extracted_at": date.today().isoformat(),
+                               "verified": not problems(new)}
+        tmp = path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(data, indent=2) + "\n")
+        tmp.replace(path)
+    print(f"Fixed {sum(map(len, accepted.values()))} of {len(jobs)}")
+
+
+def refresh_verified(stems):
+    """Recompute provenance.verified from the source comparison."""
+    changed = 0
+    for stem in stems:
+        path = ISSUES_DIR / f"{stem}.json"
+        data = json.loads(path.read_text())
+        dirty = False
+        for a, score in zip(data["articles"], IssueSource(stem).score_all(data["articles"])):
+            verified = not problems(score)
+            prov = a.setdefault("provenance", {})
+            if prov.get("verified") != verified:
+                prov["verified"] = verified
+                changed += 1
+                dirty = True
+        if dirty:
+            path.write_text(json.dumps(data, indent=2) + "\n")
+    print(f"verified changed on {changed} article(s)")
+
+
+def assemble(stem, model_name=DEFAULT_MODEL):
     """Merge work/inventory + work/articles into issues/{stem}.json (schema v2)."""
     issue_path = ISSUES_DIR / f"{stem}.json"
     old_data = json.loads(issue_path.read_text()) if issue_path.exists() else {}
@@ -418,7 +629,7 @@ def assemble(stem):
             "technologies": old_article.get("technologies", []),
             "provenance": {
                 "extracted_by": old_article.get("provenance", {}).get("extracted_by", "pre-v2")
-                                if reused else DEFAULT_MODEL,
+                                if reused else model_name,
                 "extracted_at": old_article.get("provenance", {}).get("extracted_at", "")
                                 if reused else date.today().isoformat(),
                 "verified": not extracted.get("unverified", False),
@@ -429,6 +640,9 @@ def assemble(stem):
         if old_article.get("id"):
             merged = {"id": old_article["id"], **merged}
         new_articles.append(merged)
+
+    for a, score in zip(new_articles, IssueSource(stem).score_all(new_articles)):
+        a["provenance"]["verified"] = a["provenance"]["verified"] and not problems(score)
 
     new_data = {
         "schema_version": 2,
@@ -465,6 +679,13 @@ def main():
     parser.add_argument("--force", action="store_true", help="Re-run stages even if output exists")
     parser.add_argument("--dry-run", action="store_true", help="Print the stems that would be processed and exit")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"LLM model to use (default: {DEFAULT_MODEL})")
+    parser.add_argument("--repair", action="store_true",
+                        help="Re-extract, in place, only articles that fail the source comparison")
+    parser.add_argument("--refresh-verified", action="store_true",
+                        help="Recompute provenance.verified against the source (no LLM calls)")
+    parser.add_argument("--workers", type=int, default=2, help="Parallel LLM calls for --repair (default: 2)")
+    parser.add_argument("--batch", action="store_true",
+                        help="Send --repair calls through the Anthropic Message Batches API")
     args = parser.parse_args()
 
     if args.from_report:
@@ -477,6 +698,12 @@ def main():
         parser.error("Provide stems, or use --from-report / --all")
 
     print(f"{len(stems)} issue(s): {', '.join(stems) if len(stems) <= 10 else stems[0] + ' .. ' + stems[-1]}")
+    if args.refresh_verified:
+        refresh_verified(stems)
+        return
+    if args.repair:
+        repair(stems, args.model, args.workers, args.batch, args.dry_run)
+        return
     if args.dry_run:
         for s in stems:
             print(f"  {s}")
@@ -487,14 +714,14 @@ def main():
     for stem in stems:
         print(f"=== {stem} ===")
         if args.assemble_only:
-            assemble(stem)
+            assemble(stem, args.model)
             continue
         if args.stage in (None, "inventory"):
             run_inventory(stem, model, force=args.force)
         if args.stage in (None, "extract"):
             run_extract(stem, model, force=args.force)
         if args.stage is None:
-            assemble(stem)
+            assemble(stem, args.model)
 
 
 if __name__ == "__main__":

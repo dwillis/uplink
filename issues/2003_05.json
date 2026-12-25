@@ -25,7 +25,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": false
+        "verified": true
       }
     },
     {
@@ -311,16 +311,27 @@
       }
     },
     {
+      "id": "2003-may-june-readmetxt-racial-profiling-stories",
       "headline": "readme.txt (racial profiling stories)",
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "Multiple publications (The Seattle Times, The Boston Globe, The Providence Journal)",
       "full_text": "The Seattle Times examined more than one million traffic stops and found black motorists in some areas of the state were more likely to be searched than whites. The story is available on the Web at http://seattletimes.nwsource.com/htm/localnews/134609738_racial05m.html.\n\nThe Boston Globe analyzed more than 750,000 traffic tickets from police departments in Massachusetts and discovered racial disparities in many areas of traffic enforcement. The two-part series is available at www.boston.com/globe/metro/packages/traffic/010603.shtm\n\nThe Providence Journal also examined ticket data and found that some Rhode Island police departments searched vehicles driven by blacks and Hispanics as much as five times as often as those driven by whites. Read the story on the newspaper's Web site, www.projo.com. Registration is required.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "Multiple major newspapers conducted investigations revealing significant racial disparities in traffic stops and vehicle searches across Washington, Massachusetts, and Rhode Island, with Black and Hispanic motorists being searched at disproportionately higher rates than white drivers.",
+      "keywords": [
+        "disparities",
+        "traffic",
+        "searches"
+      ],
+      "topics": [
+        "Demographics & Census",
+        "Crime & Justice",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -328,16 +339,39 @@
       }
     },
     {
+      "id": "2003-may-june-os-x-lays-foundation-for-car-on-the-mac",
       "headline": "OS X lays foundation for CAR on the Mac",
       "kicker": "CAR TOOL",
       "author_name": "Derek Willis",
-      "author_title": "",
+      "author_title": "Technology Reporter",
       "affiliation": "Center for Public Integrity",
       "full_text": "OS X lays foundation for CAR on the Mac\n\nBy Derek Willis, Center for Public Integrity\n\nLast summer I did something I never thought I would do: I bought a Mac. I wasn't a \"Mac guy.\" In fact, I had always considered Apple computers novelties that were nice to look at and easy to use, but not for me. All of my favorite software ran on the PC and little of it ran on the Mac.\n\nThen came Apple's new operating system, OS X (called OS Ten) and those gorgeous PowerBooks that ran it. I wanted one, not just because it was a lot prettier than my dull laptop. After reading reviews and trading e-mail with PowerBook users, I decided that I was ready to make the switch.\n\nSo I unloaded my PC laptop and got a used PowerBook that handles serious computer-assisted reporting work. From spreadsheets to databases, scripting to Internet utilities, OS X has plenty of options available for journalists doing CAR.\n\nEven if you work in a Mac-based newsroom you may not have seen OS X. It's still new and many older Mac applications haven't been updated to run on OS X (Most will function, but often sluggishly). Unlike many new versions of Windows, OS X isn't merely an upgrade. It's an entirely new operating system based on Unix. That means OS X is not only sturdy and reliable, but it can run scores of applications that are designed for Unix and its open-source cousin, Linux.\n\nOS X is extremely stable. I can count on two fingers the number of times I've had to reboot my machine since last summer, and both of those occurrences can be blamed squarely on user error. In fact, if a program stops responding you can shut it down without affecting the rest of the system at all.\n\nThe desktop looks a little like the older Mac versions, but with some great new features. The first is the dock, which serves as a placeholder for favorite applications. It's also where OS X puts minimized programs. Using the familiar bar atop the desktop you can connect to remote servers, search for files and log onto the Internet.\n\nOS X's search function alone is worth mention. Besides being easy to use, it also has advanced features that permit you to index the contents of folders holding text files, Web pages and other common documents so that you can search them. The indexing feature can be turned on or off for any folder, meaning you won't fill up the hard drive with unused indexes. The rest of the desktop can be as cluttered or uncluttered with program icons and folders as you like, but there is one very un-Mac object: the terminal window.\n\nCAR gateway\n\nThis is the gateway to OS X's Unix-based system and a primary reason why this OS is ready for CAR. The terminal window can be used to launch Unix applications, such as the MySQL database, to run Perl scripts or telnet into remote computers. It's much like the DOS command line. The terminal program provides access to the Unix file system and the Mac files and folders.\n\nWhen it comes to the critical CAR programs - spreadsheets and database managers - OS X has some good choices available but other shortcomings. First the spreadsheet: Microsoft makes a version of Office for OS X that includes Excel. If you do not want to pay several hundred dollars for it you can opt for the spreadsheet that comes with the free OpenOffice suite for OS X. (Read \"Office package needs more work\" in the January-February 2003 Uplink for details.) The spreadsheet, called Calc, reads and writes Excel files and generally is a decent substitute.\n\nMany of the leading PC database managers, such as Microsoft Access and FoxPro, won't run on OS X without emulation software, which can be fussy, but that doesn't mean users are out of luck. OpenOffice users can use an Access-like query by example grid to query databases via ODBC (Open Data Base Connectivity) but will first need to set up the ODBC connection. An open source developer is working on a Unix-based set of tools that can read Access mdb files. For the next version, the developer plans to add file-writing capabilities.\n\nData work\n\nOne of the more popular database managers for OS X is MySQL, a powerful program that will be familiar to most FoxPro and SQL users, and pretty easy to pick up for others. (See \"MySQL primed for heavy-duty action\" in the March-April 2003 Uplink for a review of the program). Many of MySQL's powerful features can be accessed using the terminal's command line, but OS X developers have created some nice front-ends to make the database work even easier.\n\nMy favorite is CocoaMySQL, a freeware program that allows users to write and save SQL queries and has an Access-like filter function. Its tabbed interface makes it easy to switch back and forth between tasks, such as adding a field to a table and running queries. The program is still being refined and more features are in the works, according to Lorenz Textor, its developer. (Why CocoaMySQL? One of the two main programming languages for OS X applications is Cocoa. The other is called Carbon.)\n\nAnother option is to administer MySQL through a Web browser using PHPMyAdmin, another open source program that requires the Apache Web server and some fine-tuning to set up. See www.devshed.com/Server_Side/Administration/BuildingOnOsX/page1.html for details.\n\nImporting data into MySQL is even easier on the Mac than a PC because while the best import utility runs via the command line, OS X allows you to drag and drop file names and locations between folders and the terminal, saving plenty of keystrokes. And MySQL's biggest advantage over other database managers is its speed.\n\nMapping fans don't have much reason to switch to OS X yet, but an open-source GIS program called GRASS runs on the Mac. Still, it's hardly a substitute for more refined programs, such as ArcView, MapInfo and Maptitude.\n\nUtilities\n\nWhat about the other little components in the CAR toolbox? OS X runs many great basic utilities, including the FTP program Transmit ($39) or the free RBrowserLite, both of them similar to popular Windows FTP clients. The all-purpose text editor BBEditLite, which is free, or its more powerful full version ($149) have extensive search and replace functions and can do some things Word doesn't, such as save a file directly to an FTP site.\n\nInitially, Web browsers for OS X disappointed me. Microsoft Internet Explorer for Mac (5.2) isn't nearly as good as the PC version, but Apple recently introduced a new browser, Safari, that works quite well. You can also install other popular browsers such as Netscape, Mozilla or Opera.\n\nThere are some things I do miss about Windows: the right-click, for instance. But the functionality isn't missing in OS X, it merely requires a switch to a keyboard combination. And if you can't completely give up your Windows PC, OS X easily reads Windows disks and e-mail attachments, making file transfers a snap. I even connected my PowerBook to my former company's internal network and was able to access network folders with no trouble.\n\nMaybe the biggest upside of OS X is that it has a vibrant developer community that already has produced a number of useful applications. They range from Jefferson, a front-end to the Library of Congress' popular Thomas Web site, to NetNewsWire, which reads \"feeds\" produced by news sites and weblogs. Each week brings a new application or tool to try, and another reason why OS X has given Apple much more than a pretty face.\n\nContact Derek Willis by e-mail at derek@thescoop.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "Derek Willis discusses how Apple's new OS X operating system provides a robust foundation for computer-assisted reporting (CAR) work, offering Unix-based stability, terminal access to powerful tools like MySQL and Perl, and compatibility with professional journalism software like spreadsheets and databases.",
+      "keywords": [
+        "OS X",
+        "journalism",
+        "reporting"
+      ],
+      "topics": [
+        "Technology",
+        "Investigative Methods",
+        "Journalism & Newsroom"
+      ],
+      "technologies": [
+        "OS X",
+        "PowerBook",
+        "Unix",
+        "Linux",
+        "Excel",
+        "MySQL",
+        "Perl",
+        "Telnet",
+        "OpenOffice",
+        "Calc",
+        "Access",
+        "FoxPro",
+        "ODBC"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -345,16 +379,31 @@
       }
     },
     {
+      "id": "2003-may-june-putting-a-useful-face-on-mysql",
       "headline": "Putting a useful face on MySQL",
       "kicker": "OPEN SOURCE",
       "author_name": "Aron Pilhofer",
       "author_title": "",
       "affiliation": "Center for Public Integrity",
       "full_text": "MySQL is a free, high-end database server with speed, features and raw power that compare favorably to applications that cost thousands of dollars. (See the March-April 2003 Uplink). But users may be surprised to find that the program does not include a client application for querying and managing data.\n\nThe good news is there are plenty of clients developed by others. With MySQL's popularity growing during the past decade, dozens of third-party clients - freeware, shareware, open source and commercial - have been developed.\n\nThe bad news is that I have not found one that combines rich features, stability and ease of use in a single package, though some come close. All of the popular clients discussed below, except MySQL Front, are in heavy development, so a year from now it is likely a do-it-all tool will emerge.\n\nMySQL-Front\nFreeware, Windows Only\nhttp://efux.de/mysqlfront/MySQL-Front_2.5_Setup.exe\n\nPros: MySQL-Front may not have the most features, but it has the most useful ones and is well suited for serious data analysis. Its layout is nearly identical to Microsoft SQL Server's Query Analyzer. MySQL-Front's tabbed layout puts the query design window up front where it belongs and keeps the number of open windows to a minimum. The query results pane and the database management and design functions are a mouse click away under tabbed windows of their own.\n\nServers, databases, tables and field names are accessible from a menu tree along the left side of the client. Along the bottom is a scrolling log of commands passed to the database server - a useful feature. Many of my database tasks are repetitive updates of files collected over several years. It's sometimes difficult to keep track of which tables have been updated. The log solves that problem. Every time I perform a major update, I save a copy of the log. The log provides a record of the updates and allows me to reconstruct a table from scratch. To do that, I just run the log files (a string of SQL commands) on the raw data.\n\nCons: The biggest problem with MySQL-Front is that development halted with version 2.5, released in September 2002. MySQL-Front also lacks some of the more advanced import capabilities of other clients, such as the ability to import MS Access files to MySQL.\n\nBottom line: MySQL-Front is one of the two clients I have on my desktop all the time. It is one of the most mature MySQL front-ends available at any price.\n\nMascon\nShareware ($49), Windows and Linux\nwww.scibit.com\n\nPros: Mascon is another rugged client application that includes most of the critical features users need. Mascon makes managing tables and indexes a snap. Creating a table is as easy as typing in a name for each field and defining the type of data to be stored there. Indexes can be found under a tab in the same dialog box.\n\nMascon excels at importing data. No other client imports data as seamlessly, especially from Microsoft Access, FoxPro or Excel. MySQL, like most database servers, is fairly strict about how field names and how certain data types - especially dates - are formatted. Access is a good deal more liberal about such things, and that's where problems arise when trying to transfer data back and forth. Mascon handles these potential stumbling blocks.\n\nCons: Mascon lacks some of the features that should be standard in any client, most notably the ability to manage user accounts and permissions. It also lacks the clean, convenient query interfaces of MySQL-Front and MySQL Control Center (see below). The query designer is a separate window from the list of tables, and there's no way to view the field names without opening the table in a new window. Unless you have memorized every field you want to query, your desktop is likely to end up awash in open table views and query windows.\n\nThe cost is a potential drawback, although the $49 license covers future upgrades.\n\nBottom line: Mascon is worth the price for the import and database design features alone.\n\nSQLyog\nFreeware, Windows\nwww.webyog.com\n\nPros: This is the one client that may push MySQL-Front off my desktop. SQLyog borrows heavily from MySQL-Front in terms of design, but also offers some nice improvements. SQLyog puts the query design window right up front. Underneath are tabbed windows showing query results, server messages, details about the active table and a log of commands.\n\nA useful feature is the ability to apply a quick filter to results set based upon a value of that set, similar to an autofilter in Excel or Access. The program supports importing from text files or an ODBC data source. The ODBC import wizard worked well in limited testing and allows a great deal of control over importing. If a particular column name is troublesome, for example, the wizard allows users to assign a different one to the target table.\n\nCons: A few minor quibbles. The menus could be simplified, and there is far too much overlap between menus and icons. The layout is not intuitive, and is somewhat confusing. There is no way to browse your data. To scroll through a table, you have to execute a select all query. Perhaps the largest drawback with SQLyog is that it is freeware and not open source. Just as development on MySQL-Front stopped when the developer called it quits, the same could happen with SQLyog.\n\nMySQL Control Center\nOpen Source (free), Windows, Linux (OS X soon)\nwww.mysql.com/downloads/mysqlcc.html\n\nPros: Control Center is the closest thing to an official client. It is an open source project of the company that develops MySQL, though it remains a separate product. As of this writing, Control Center was still in beta (version 0.9.2 is the most current), but it is already one of the better clients available.\n\nI like the server/database/table tree along the left. But rather than list field names as a fourth branch of the tree, they are displayed in the center pane, which is a bit less convenient than MySQL-Front. The query design window, unfortunately, has to be opened separately from the main application.\n\nControl Center has a command log and the program includes outstanding tools for server and user management. The menus are easy to find and very intuitive. Table design and indexing is also very simple and straightforward.\n\nCons: Control Center lacks quite a bit right now, including documentation of any kind. Most of the functions and features are easy to figure out if you're familiar with similar environments. But to those new to MySQL, this could be an issue. Control Center also does not have any data import or export features. There also are a few annoying quirks. For example, the results pane is limited to 1,000 records with no apparent way to alter it.\n\nBottom line: This could be an outstanding client down the road, but it's not there yet.\n\nOther clients to consider:\n\nDBManager Professional\n(formerly DBTools)\nwww.dbtools.com.br/EN/index.php\n\nThis tool has every feature imaginable and more. It can import from just about any format, has an Access-like query designer and all the administration tools anyone could want. So what's not to like? Plenty. For starters, the import tool chokes when dealing with odd Access tables or field names, or large amounts of data. It also does not import Access 2000 tables. The table design window is clunky and complex. Worst of all, the program sucks up memory and eventually freezes if a query returns a large result, more than a few hundred-thousand records.\n\nNavicat\nwww.mysqlstudio.com\n\nNavicat is an outstanding commercial product, with some features I wish other clients supported. It is one of a few clients that sport a true Access-like query design grid. Users can create relationships between tables by dragging and dropping, which is a godsend when you need to join large tables and multiple fields. But the menus and general layout are cluttered and confusing. The biggest downside to Navicat is price: It costs $88 for a license, good for one year of support and upgrades.\n\nThese are just a sampling of the clients available for MySQL; there are many others, including the Access-like database query client built into the OpenOffice suite. Access itself can serve as an outstanding front-end for MySQL.\n\nContact Aron Pilhofer by e-mail at apilhofer@publicintegrity.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article reviews MySQL client applications, comparing free and paid options like MySQL-Front and Mascon that provide querying and data management interfaces for the popular database server.",
+      "keywords": [
+        "MySQL",
+        "database",
+        "clients"
+      ],
+      "topics": [
+        "Technology",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "MySQL",
+        "SQL Server",
+        "Excel",
+        "Access",
+        "FoxPro",
+        "SQL"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -362,16 +411,33 @@
       }
     },
     {
+      "id": "2003-may-june-access-forms-ease-data-input-drudgery",
       "headline": "Access forms ease data input drudgery",
       "kicker": "Tech tip",
       "author_name": "Matt Scallan",
-      "author_title": "",
+      "author_title": "Reporter",
       "affiliation": "Times-Picayune",
       "full_text": "Sometimes the biggest hurdle in computer-assisted reporting is getting the information into the computer.\n\nWe've all read great stories gleaned from forms, traffic tickets or other paper records that had to be punched into a database one field at a time.\n\nIt's a lousy job, but if you have to do it, Microsoft Access database manager has a lot of tools that can significantly speed up your work. The least glamorous job on my beat is typing police reports every other week. It's not fun, but using a customized Access 97 form with AutoCorrect functions, input masks and lookup tables accelerates the process.\n\nI use separate Access forms to enter information about arrests and incidents that are then combined into a single report for use in our Harris NewsMaker pagination system. Access sorts the incidents and the people arrested, adds our newspaper's boilerplate language and formatting, then exports the data into a text report.\n\nUsing these tools, it takes about 10 keystrokes to type a report of a vehicle burglary in the 2200 block of Veterans Memorial Boulevard on Aug. 22. An added benefit is we store our police reports in a database, something that makes it easier to track and map crime trends. Our bureau has used the data to report stories about a rash of auto thefts outside movie theaters and holiday-season car burglaries.\n\nThese techniques can be applied to any data entry project.\n\nCombo boxes\n\nOur incidents form uses a combo box (drop-down list box) that allows us to pick from a table of street names and enter that data into a field in another table.\n\nWe got our streets table from the ESRI Web site at www.esri.com/data/download/cen2000_tigerline/index.html. After downloading the streets file for our area from the Web site, we imported the dBASE table that came in the package of files into Access. You may have to do some data cleanup in the streets table in Access because some of the entries typically have errors.\n\nWorking in the form design view, I placed a combo box onto my form. That launched a combo box Wizard that guided me step-by-step through the process of linking the combo box to the streets table and instructing Access to place the selected street name into a field in the incidents table.\n\nTyping in street names is time consuming, especially if you don't remember whether something is a street, drive, avenue or boulevard. The combo box speeds up the work by displaying matching street names when you type the beginning of the street name inside the box.\n\nWith the combo box in place I can type \"Veter\" and \"Veterans Memorial Boulevard\" pops into place. In addition to entering data with combo boxes like this, you can use a combo box to query a field.\n\nCorrections\n\nI used the Microsoft Office Name AutoCorrect feature (available through the Tools menu) to change abbreviations typed in the incident box of the form to the full phrase. For example, when I type \"vburg,\" Access automatically converts it to \"Vehicle Burglary.\" Just make sure you don't pick an abbreviation that you would use in a news story.\n\nI added buttons in design view, launched a Wizard and created command buttons to add records, delete records, and execute a query. When creating an \"add record\" button, I always label it Add & Record. The ampersand underlines the R and activates the Alt-R as the hot key.\n\nI used input masks to save keystrokes when entering dates in both the incidents and arrests forms. (For more information see article Q311167 in the Microsoft Knowledge Base at http://support.microsoft.com). If all of your data comes from this year, the input mask 99/99/\"2003\";0; lets you complete the data by typing the four digits for the month and day. When Access sees a \"9\" in an input mask it requires you to enter a digit. A zero is an optional number. Use this input mask, \"99/99/0099\", for dates of birth. Why? Because Access treats 1/01/29 as Jan. 1, 2029, not 1929. If you must type in dates earlier than 1930, using double zeros gives you the option of typing in the four-digit year.\n\nThe output\n\nI created an Access report to create a text file of the arrests that's ready to import into our pagination system. The report sorts arrests by community, street and the last name of those arrested. This is the code, inserted into the detail section of the report in design view, that does this:\n\n=Trim([First] & \" \" & [Last] & \", \" & Age([DOB]) & \", \" & [address] & \" \" & [city] & \" was arrested \" & Format([Date], \"mmmm d\") & \" in the \" & [block] & \" \" & [location] & \" \" & [Community] & \", and booked with \" & [charge] & \" \" & [Details] & \" \" & [Notes] & \".\")\n\nThe code merges the fields together into a text file and separates them with spaces. The Age function in the code converts the information in the DOB field into a numerical age based on the date the report is run.\n\nThe specialized characters are unique to our computer system. I punched in the ASCII code for these characters to produce them since the generic version of MS Word handles them differently.\n\nContact Matt Scallan by e-mail at mscallan@cox.net.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article explains how journalists can use Microsoft Access database tools like combo boxes, AutoCorrect, input masks, and lookup tables to significantly speed up computer-assisted reporting, particularly when data entry is required for documents like police reports, traffic tickets, and other paper records.",
+      "keywords": [
+        "Access",
+        "reporting",
+        "database"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Investigative Methods",
+        "Technology"
+      ],
+      "technologies": [
+        "Access",
+        "AutoCorrect",
+        "Excel",
+        "dBase",
+        "TIGER",
+        "Harris NewsMaker",
+        "ArcView"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -379,16 +445,26 @@
       }
     },
     {
+      "id": "2003-may-june-readmetxt-access-forms",
       "headline": "readme.txt (Access forms)",
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "NICAR",
       "full_text": "Download a copy of the police reports and incidents Access 97 database from the NICAR Web site at www.nicar.org/techtips.htm\n\nFor more information about using Microsoft Access forms to build database applications see \"User Friendly Forms\" in the April 2000 Uplink and \"Fronts for Forms\" in the June 2000 Uplink.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article provides instructions for downloading a police reports and incidents Access 97 database from the NICAR website, and references additional resources about creating user-friendly database applications using Microsoft Access forms.",
+      "keywords": [
+        "database",
+        "Access",
+        "NICAR"
+      ],
+      "topics": [
+        "Technology",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -396,20 +472,32 @@
       }
     },
     {
+      "id": "2003-may-june-readmetxt-priests-stories",
       "headline": "readme.txt (priests stories)",
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "Capital News Service (University of Maryland)",
       "full_text": "The IRE Resource Center has copies of the stories mentioned in this article.\n\nStory No. 19857: \"Crisis in the Catholic Church.\" The Boston Globe series tracks decades of abuse within the Roman Catholic Church and the efforts of church leaders to cover up the problem.\n\nStory No. 19855: \"Catholic Bishops and Sex Abuse.\" The Dallas Morning News exposes the negligence of U.S. bishops in failing to stop sexual misconduct within the Catholic Church, even after church leaders agreed on a policy to suspend errant priests.\n\nStory No. 20219: \"Decades of Damage.\" A New York Times survey finds more than 1,200 priests were involved in the abuse of more than 4,000 minors in the last 60 years.\n\nThe Arizona Republic story, \"Priests with troubled pasts,\" will soon be available from the IRE Resource Center. Search the story database at www.ire.org/resourcecenter.\n\nTo order a story, call the Resource Center at 573-882-3364 or rescntr@nicar.org.\n\nCapital News Service (University of Maryland): \"Killer Coasters\" by Kathleen Johnston Jarboe. Jarboe investigated rates of injuries on roller coasters that had been deemed safe by ride inspectors. She used Access and Excel to examine a state database of safety inspections of amusement park rides. (Story No. 19442)\n\nCapital News Service (University of Maryland): \"State Salaries\" by Hanah Cho. Cho found that top university officials earned many times the salary of the state's governor and other state officials. She used Access and Excel to analyze spreadsheets of salary information for the highest salaries earned in Maryland. (Story No. 19441)\n\nCapital News Service (University of Maryland): \"Foster Shuffle\" by Michelle Krupa. This story investigated cases in which children put into foster care because their parents were accused of sexual abuse wound up back in their homes. Krupa used Access and Excel to examine the federal Adoption and Foster Care Analysis and Reporting System database kept by the National Data Archive on Child Abuse and Neglect. (Story No. 19440)",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "The IRE Resource Center provides access to major investigative journalism stories including Boston Globe's coverage of Catholic Church abuse scandals, Dallas Morning News expos\u00e9s on bishop negligence, New York Times surveys of priest abuse statistics, and Capital News Service investigations into amusement park safety, government salaries, and foster care system failures.",
+      "keywords": [
+        "investigation",
+        "journalism",
+        "abuse"
+      ],
+      "topics": [
+        "Public Safety",
+        "Investigative Methods",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "Access",
+        "Excel"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     }
   ]

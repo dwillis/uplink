@@ -8,24 +8,29 @@
       "headline": "Get set for 2003 CAR conference",
       "kicker": "CHARLOTTE",
       "author_name": "Brant Houston",
-      "author_title": "",
-      "affiliation": "IRE and NICAR",
-      "full_text": "Hands-on classes extended into the evening so you don't have to miss a favorite panel. A special three-day track for those just starting computer-assisted reporting. A series of smaller workshops for those more advanced in CAR. These are just a few of the highlights of IRE's upcoming Annual Computer-Assisted Reporting Conference in Charlotte, N.C., March 14-16. Although we had to do a quick hotel switch (now we are at the Hilton & Towers because of slowed construction of the Westin) we have just as many panels and classes planned. This conference marks the 10th anniversary of IRE's first CAR conference, which also was held in North Carolina.",
-      "summary": "Highlights of the upcoming Annual Computer-Assisted Reporting Conference in Charlotte, NC, including hands-on classes and workshops.",
+      "author_title": "Executive Director",
+      "affiliation": "IRE",
+      "full_text": "Hands-on classes extended into the evening so you don't have to miss a favorite panel.\n\nA special three-day track for those just starting computer-assisted reporting.\n\nA series of smaller workshops for those more advanced in CAR.\n\nThese are just a few of the highlights of IRE's upcoming Annual Computer-Assisted Reporting Conference in Charlotte, N.C., March 14-16.\n\nAlthough we had to do a quick hotel switch (now we are at the Hilton & Towers because of slowed construction of the Westin) we have just as many panels and classes planned.\n\nThis conference marks the 10th anniversary of IRE's first CAR conference, which also was held in North Carolina. In 1993, The News & Observer in Raleigh hosted several hundred journalists who gathered to share their knowledge - although with a bit more conflict. For example, some panel topics pitted one type of software against another (database managers vs. spreadsheets!) instead of looking at how all these tools work together. (Ironically enough, we also had to move at the last minute in Raleigh from the hotel to the nearby convention center because of a hotel snafu.)\n\nThe conference, composed of more than 50 panels and workshops, begins on Thursday afternoon with small roundtable sessions for those who have been practicing CAR for years. These workshops will look at more complex topics: intranet services for the newsroom, the latest in programming and data cleaning, the possible uses of social networking software, and new advances in GIS (mapping) software.\n\nCo-hosted by The Charlotte Observer and NBC News and with major sponsorships by the Gannett Foundation and Knight-Ridder, the conference will offer continual hands-on training classes. The classes include sessions for both the beginner and advanced practitioner in effectively using the Internet, spreadsheets, database managers, statistics and mapping.\n\nThe panels will, as always, cover specific beats and showcase the best stories of the past year. Unlike previous years, the planners have sketched out a recommended path for those new to CAR, sort of a mini-boot camp.\n\nFriday morning will open with an overview of CAR stories and techniques when just starting out. Most examples will involve smaller datasets that are accessible on the Web, have been built by other reporters, or are slices of data that can be quickly obtained from the IRE and NICAR database library.\n\nThe Friday panels for beginners will offer an overview of CAR, including stories and techniques from the most frequently covered beats, and how to get good data from the Web. In the afternoon beginners can go to hands-on classes to learn how to do simple analysis with spreadsheets. Some of the data will be from the Census.\n\nOn Saturday morning, the beginners' track will discuss how to weave CAR into a beat, how to use CAR techniques to investigate municipal government and using Census data in everyday reporting. The hands-on sessions that afternoon will focus on learning these skills.\n\nSunday morning panelists will talk about getting a story off the ground, and offer story ideas and organizing and writing tips. The track will finish with a hands-on session to walk through importing data to analysis to writing a lead.\n\nContact IRE Executive Director Brant Houston by e-mail at brant@ire.org.",
+      "summary": "IRE's 10th annual Computer-Assisted Reporting Conference in Charlotte, N.C. (March 14-16) features hands-on classes, beginner tracks, and advanced workshops designed to serve journalists at all skill levels in learning CAR tools and techniques. The conference includes over 50 panels and workshops covering beats, data analysis, and investigative reporting methods.",
       "keywords": [
-        "CAR",
         "conference",
-        "Charlotte"
+        "journalism",
+        "reporting"
       ],
       "topics": [
         "Journalism & Newsroom",
         "Investigative Methods",
         "Technology"
       ],
-      "technologies": [],
+      "technologies": [
+        "spreadsheet",
+        "GIS",
+        "Internet",
+        "Census"
+      ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -35,23 +40,27 @@
       "kicker": "SPOTLIGHT: MEDICINE & HEALTH",
       "author_name": "Robert Gebeloff",
       "author_title": "Reporter",
-      "affiliation": "The Newark Star-Ledger",
-      "full_text": "When The Star-Ledger first began examining the world of medical implants, we soon faced a major irony: We were reporting on a flawed regulatory system and, to do it, we were crunching numbers based on data coming out of this flawed system. But we found that troubled data isn't necessarily useless data. It just requires a little more thought. We already knew from documents and interviews that the Food and Drug Administration's regulation of the medical device industry was lax. The results of our analysis of FDA recall and malfunctioning device data provided numbers that illustrated the scope of the problem in our project, \"Foreign Objects: The Risky World of Medical Implants.\" It showed us what kinds of devices we needed to examine and illustrated what kinds of problems were cropping up with these devices. The idea of looking into the medical device industry, and specifically implantable devices, came out of our Washington bureau. Reporters Robert Cohen and J. Scott Orr had covered regulatory changes at the FDA for several years and had taken note of some medical device recalls that had made national headlines.",
-      "summary": "Analysis of FDA data reveals issues with medical implants and regulatory system flaws.",
+      "affiliation": "The Star-Ledger",
+      "full_text": "When The Star-Ledger first began examining the world of medical implants, we soon faced a major irony:\n\nWe were reporting on a flawed regulatory system and, to do it, we were crunching numbers based on data coming out of this flawed system. But we found that troubled data isn't necessarily useless data. It just requires a little more thought.\n\nWe already knew from documents and interviews that the Food and Drug Administration's regulation of the medical device industry was lax. The results of our analysis of FDA recall and malfunctioning device data provided numbers that illustrated the scope of the problem in our project, \"Foreign Objects: The Risky World of Medical Implants.\" It showed us what kinds of devices we needed to examine and illustrated what kinds of problems were cropping up with these devices.\n\nThe idea of looking into the medical device industry, and specifically implantable devices, came out of our Washington bureau. Reporters Robert Cohen and J. Scott Orr had covered regulatory changes at the FDA for several years and had taken note of some medical device recalls that had made national headlines.\n\nSo when editors asked them to propose a project with a national scope, they decided that it would be worth digging beyond these scattered stories to take an in-depth look at problems with medical devices and the government's regulatory role.\n\nAssembling information and looking for sources, they began talking with investigative editor Tom Curran about possible data analysis and brought me onto the project.\n\nData entry time\n\nOur first goal was to acquire a database of FDA product recalls, and we were quick to learn that the agency had no such database.\n\nThe FDA rarely orders recalls. Instead, manufacturers voluntarily recall their products and the FDA publishes a list of voluntary recalls on its Web site.\n\nIf you want to find out if a product has been recalled, you can search. But if you want to find out how many heart valves have been recalled, which manufacturers have the most recalls, what reasons are most often given for recalls, you're out of luck.\n\nThat is, unless you create your own database, which we did. Orr spent weeks going through the recall notices, pulling out recalls of implants, and capturing vital information about each product and problem.\n\nSo this was a database built painstakingly by hand. But it was worth it. We found that the FDA had published recall notices for 573 implant devices since 1992 - far more than the handful that received national attention.\n\nWe also found the number of recalls to be on the rise. From 1992 through 1998, an average of 40 implanted medical devices were withdrawn per year. That number jumped to 96 in 1999, 79 in 2000, and 117 in 2001.\n\nMAUDE matching\n\nNext we wanted to match our recall data to the FDA's Manufacturer and User Facility Device Experience Database. MAUDE, for short, is a key component of the FDA's \"aftermarket surveillance\" program.\n\nThe IRE & NICAR Database Library makes the MAUDE database available to news organizations. News organizations may purchase the data for the entire United States on CD. For more information see www.ire.org/datalibrary/databases/maude/. Also see \"Digging into health, medicine\" on page 1 of this issue of Uplink for more information about how MAUDE has been used in news reporting.\n\nDoctors, distributors and manufacturers who become aware of cases in which a device may have malfunctioned or otherwise injured a patient are supposed to fill out an incident report and, ultimately, manufacturers are required to forward any incident reports they receive to the FDA.\n\nWe learned from the outset that MAUDE is incomplete. Not every doctor fills out an incident report each time there is a problem with a medical device.\n\nAlso, as we discovered in our reporting, manufacturers don't always report what they know. The FDA doesn't have the staff to conduct as many inspections as they'd like, but when they do get around to auditing the companies they regulate, they sometimes find stacks of incident reports that had never made it into MAUDE.\n\nWe knew that going into it. What we didn't realize is just how much of a bear MAUDE can be to work with. We bought the data on CD from NICAR, and if there were two words to describe MAUDE from a technical perspective, they would be big and messy.\n\nHow big is big? If you buy the disks, be prepared to process about 1.5 GB of raw data, which will swell up to more than 2 GB once you create field indexes. The database is composed of interlocking tables, including one that contains a narrative of the incident. It took Microsoft SQL Server all night to index that one.\n\nMessy data\n\nOnce you get past that, then you have to deal with the mess. No, the data is not badly formatted. It's just poorly reported. You'll find manufacturers identified 50 different ways in the database. You'll find the same product identified 20 different ways.\n\nWe wanted to get an idea of how many deaths involving implantable devices were reported to the government, and what kinds of devices were most often cited in these death reports. Fortunately, each incident record contains a three-character product type code that can be joined to a lookup table containing more than 5,000 types of medical devices.\n\nUnfortunately, the coding system seems to have been devised at random. The letters in the code have no bearing on the type of product. Products related to artificial hips don't all begin with H, and implantable products don't all begin with I.\n\nWe got a little outside help here. A source at ECRI, a nonprofit medical device research organization, sent us a list of what they consider implantable medical devices. It was tied to their own coding system, but by eyeballing their list and eyeballing the FDA list, we were able to create a table of FDA product codes for implants. (Our ECRI source was gracious enough to review this list for us).\n\nAfter running the list of implants against the MAUDE tables, we were able to report that since 1991, manufacturers, doctors and hospitals filed more than 155,000 adverse event reports involving 422 types of implants. Included in these were 2,333 cases in which a patient died.\n\nThese are big numbers, and they're far from perfect. For one, MAUDE reports only include incidents where devices may have caused a problem - there's no requirement for each incident in the database to be investigated.\n\nMoreover, the entire question of cause of death is tricky. Many patients who receive certain kind of implants are dying to begin with and recognize the risk of their procedure - yet in the database, a death is a death is a death.\n\nBut the numbers did accurately reflect what was reported to the government, and in the context of all of our reporting, served to make the story more factual and more interesting.\n\nRead \"Foreign Objects\" online at www.nj.com/specialprojects/implants/.\n\nContact Robert Gebeloff by e-mail at rgebeloff@starledger.com.",
+      "summary": "The Star-Ledger investigated medical device recalls and FDA regulatory failures by creating a database of 573 implant recalls since 1992, finding that recalls were rising significantly and demonstrating how flawed regulatory data could still yield useful insights for journalism.",
       "keywords": [
-        "medical",
+        "recalls",
         "implants",
-        "regulation"
+        "FDA"
       ],
       "topics": [
         "Health & Environment",
         "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "CD-ROM",
+        "MAUDE",
+        "World Wide Web"
+      ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -223,6 +232,31 @@
       }
     },
     {
+      "id": "2003-february-better-watchdog-workshops",
+      "headline": "Better Watchdog Workshops",
+      "kicker": "",
+      "author_name": "",
+      "author_title": "",
+      "affiliation": "",
+      "full_text": "Investigative Reporting on the Beat\n\nInvestigative Reporters and Editors Inc. and the Society of Professional Journalists, with funding from the Sigma Delta Chi Foundation, have joined forces to offer a series of workshops focused on doing investigative reporting while covering a beat.\n\nThe workshops, specifically for journalists at small- to medium-sized news organizations and those in bureaus of larger organizations, will emphasize the use of freedom-of-information laws and address juggling a beat while producing investigative and enterprise pieces.\n\n\"You'll learn enough in the first 15 minutes to keep you busy for a month.\" Kevin McGrath, The Wichita Eagle\n\nWorkshops are scheduled for: Feb. 22 - Tempe, Ariz. April 5 - Atlanta, Ga. March 8 - Storrs, Conn. April 12 - Spokane, Wash. March 22 - St. Petersburg, Fla. April 12 - Long Island, N.Y. March 28 - Minneapolis, Minn. Oct. 4 - Eugene, Ore. March 29 - Columbia, Mo. Oct. 25 - State College, Pa. April 5 - Cleveland, Ohio\n\nFor more information, visit www.ire.org/training/betterwatchdog.\n\nTo request a workshop for your area, contact Executive Director Brant Houston at watchdog@ire.org.",
+      "summary": "Investigative Reporters and Editors Inc. and the Society of Professional Journalists are offering workshops on conducting investigative reporting while covering a beat, with sessions scheduled across multiple cities for journalists at small to medium-sized news organizations.",
+      "keywords": [
+        "investigative",
+        "workshops",
+        "journalism"
+      ],
+      "topics": [
+        "Journalism & Newsroom",
+        "Investigative Methods"
+      ],
+      "technologies": [],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": true
+      }
+    },
+    {
       "id": "2003-february-tv-pioneer-cox-rolls-with-changes",
       "headline": "TV pioneer Cox rolls with changes",
       "kicker": "BROADCAST CAR",
@@ -308,7 +342,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
-        "verified": true
+        "verified": false
       }
     },
     {

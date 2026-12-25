@@ -52,7 +52,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -85,16 +85,27 @@
       }
     },
     {
+      "id": "2006-september-october-bits-and-bytes",
       "headline": "Bits & Bytes",
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE and NICAR",
       "full_text": "2007 CAR conference The 2007 CAR Conference will be held in Cleveland on March 8-11, featuring panels by the best in the business as well as hands-on classes. The Plain Dealer hosts the conference at the Renaissance Cleveland Hotel. The conference is sponsored by the Gannett Foundation.\n\nThe best-practices panels will discuss using CAR to cover the census, crime, education, local and state government, Freedom of Information issues, and transportation, among others. In the hands-on classes, participants can learn to use spreadsheets, database managers, mapping, statistics and how to apply new technology and programming techniques in your work. IRE and NICAR welcome suggestions for panel topics, speakers or class offerings, too. Submit ideas to confideas@ire.org and reference the 2007 CAR conference.\n\nThe online registration form is available at www.ire.org/cgi-bin/secure-form.cgi?form=clevelandReg Registrants who book their hotel rooms by Friday, February 9, can get the discounted rate of $119 plus tax per night.\n\nIf you have hotel or general conference questions, please contact Ev Ruch-Graham, senior conference coordinator at ev@ire.org or 573-882-8969. If you have registration questions, please contact John Green, membership coordinator, at jgreen@ire.org or 573-882-2772.\n\nIn the News\n\nIRE and NICAR offer \"In the News\" updates to help journalists pursue in-depth stories while covering breaking news. These include databases, news articles and tipsheets related to the latest events.\n\nWhen British authorities disrupted a terrorism plot to blow up transatlantic aircraft in August, \"In the News\" offered resources to journalists for covering aviation safety and terrorism.\n\nAnother \"In the News\" package featured storm events and federal assistance data. The storm events database has helped in the reporting of enterprise stories, such as determining the most costly weather events to hit a certain area.\n\nSee these \"In the News\" reports and more by visiting www.ire.org/inthenews archive.\n\nFederal contracts\n\nThe IRE and NICAR Database Library's federal contracts database now includes the complete set of entries for fiscal year 2005. All together, the data includes some 1 million records for the fiscal year 2005, and the Database Library continues to update fiscal year 2006 contracts monthly.\n\nThe Database Library's federal contracts collection contains more than 2.7 million records. The database includes the contracting agency, name and location of the business, the worksite, the amount of the transaction, type of work, and much more.\n\nJournalists can use the data to report on connections between businesses and government officials, cover the impact of federal dollars in their communities, and monitor federal agency contract expenditures. For more information about the federal contracts database, visit www.ire.org/datalibrary/databases or call the Database Library at 573-884-7711.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "The 2007 CAR Conference will be held in Cleveland March 8-11 at the Renaissance Cleveland Hotel, featuring best-practices panels and hands-on classes on computer-assisted reporting techniques for journalists. IRE and NICAR also highlight their \"In the News\" resources and updated federal contracts database with over 2.7 million records to assist journalists in investigative reporting.",
+      "keywords": [
+        "conference",
+        "journalism",
+        "database"
+      ],
+      "topics": [
+        "Journalism & Newsroom",
+        "Investigative Methods",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "spreadsheet"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -127,15 +138,23 @@
       }
     },
     {
+      "id": "2006-september-october-about-our-contributors",
       "headline": "About our contributors",
       "kicker": "",
       "author_name": "",
-      "author_title": "",
-      "affiliation": "",
+      "author_title": "Investigative reporter",
+      "affiliation": "McClatchy Washington Bureau",
       "full_text": "Chris Adams is an investigative reporter with the McClatchy (formerly Knight Ridder) Washington Bureau. He previously worked at the Wall Street Journal and The (New Orleans) Times Picayune.\n\nNancy Amons, chief investigative reporter for WSMV-Nashville's I-team, specializes in computer-assisted reporting and investigations into government. She is a member of IRE's contest committee.\n\nTrebor Banstetter writes about the airline industry for the Fort Worth Star-Telegram. A 1992 graduate of the Missouri School of Journalism, Banstetter participated in several Boot Camps, ranging from a student session in 1991 to Advanced CAR Statistics in 2000.\n\nRussell Carollo is a senior writer for The Sacramento Bee, specializing in computer-assisted reporting and long-term projects. Carollo, formerly of the Dayton Daily News, has used databases for three projects about the war in Iraq.\n\nMichael Fabey is now the Pentagon reporter for Aviation Week/Aerospace Daily. He previously reported on air and space warfare for Defense News.\n\nJohn Ferro, projects editor at the Poughkeepsie (N.Y.) Journal, joined the paper in 1987 as an agate clerk in sports and later became city desk editor. He is an alumnus of the March 2006 CAR Boot Camp.\n\nLarry Kaplow, Middle East correspondent for Cox News Service, is currently stationed in Baghdad. He previously worked as state capital bureau chief for the Palm Beach Post.\n\nMatthew Kauffman reports for the investigative desk at the Hartford Courant, manages the newsroom's in-house databases and assists colleagues on computer-assisted reporting stories. He's a 2005 alumnus of the CAR Boot Camp.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "This text profiles eight accomplished investigative and specialized journalists from various news organizations, highlighting their expertise in areas ranging from computer-assisted reporting and government investigations to military and international coverage.",
+      "keywords": [
+        "journalists",
+        "investigative",
+        "reporting"
+      ],
+      "topics": [
+        "Investigative Methods",
+        "Government & Politics"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",

@@ -38,22 +38,23 @@
       "author_name": "Paul Overberg and Anthony DeBarros",
       "author_title": "Database Editor",
       "affiliation": "USA Today",
-      "full_text": "Some of the best databases are not the ones you buy or acquire through FOIA but the ones you build yourself, one fact at a time. That's what USA Today found when it set out to chronicle the thousands of lives lost in the terrorist attacks of Sept. 11. The result was several stories that effectively challenged official reports of the death toll, as well as a major enterprise story that chronicled the last moments inside the World Trade Center. On Sept. 12, USA Today's four database editors huddled to catch their breath and draw up a CAR-based plan.",
-      "summary": "USA Today recounts how their data editors manually constructed a database of September 11 victims to verify death toll figures and tell personal stories.",
+      "full_text": "Some of the best databases are not the ones you buy or acquire through FOIA but the ones you build yourself, one fact at a time. That's what USA Today found when it set out to chronicle the thousands of lives lost in the terrorist attacks of Sept. 11. The result was several stories that effectively challenged official reports of the death toll, as well as a major enterprise story that chronicled the last moments inside the World Trade Center.\n\nOn Sept. 12, USA Today's four database editors huddled to catch their breath and draw up a CAR-based plan.",
+      "summary": "USA Today built its own database to chronicle lives lost in the September 11 terrorist attacks, which challenged official death tolls and produced an enterprise story about the final moments in the World Trade Center.",
       "keywords": [
-        "9/11",
-        "WTC",
-        "victims"
+        "database",
+        "journalism",
+        "September11"
       ],
       "topics": [
+        "Investigative Methods",
         "Data & Databases",
-        "Investigative Methods"
+        "Journalism & Newsroom"
       ],
       "technologies": [],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
-        "verified": true
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": false
       }
     },
     {
@@ -63,26 +64,28 @@
       "author_name": "David Herzog",
       "author_title": "",
       "affiliation": "NICAR and Missouri School of Journalism",
-      "full_text": "A quick scan of your daily paper or network news program shows that workplace woes are big news: Enron, once a little-known energy company, now is a household word. Workers - and not just at Enron - are fretting about the health of their employer- backed retirement savings plans. In this issue of Uplink, we focus on workplace data. Stephanie Armour of USA Today recounts how she used computer-assisted-reporting's most basic tool - the spreadsheet - to build her own database of cases of immigrant maids being abused by their employers. In another article, Armour shares some reporting ideas and data sources that you can use to scrutinize employers and suspect workplace practices. Over the years, many journalists have plunged into the massive enforcement database kept by the federal Occupational Safety and Health Administration, only to come up gasping for air. Ron Nixon, the national trainer for IRE & NICAR in this issue offers some guidance for journalists who want to stay afloat while working with the OSHA data. After the fall of Enron flattened out its employee retirement savings plans, heavy in company stock, St. Paul Pioneer Press business reporter Jim McCartney turned to the web for the local angle. McCartney wanted to see whether the retirement savings plans offered by the 15 biggest publicly-traded companies in the Twin Cities were loaded with company stock. So he turned to the online 10k Wizard and looked for 11K annual reports the companies submitted to the U.S. Securities Exchange Commission that provide detailed financial information about employer 401(k) retirements savings plans. After looking over the documents and punching the numbers into his calculator, McCartney wrote a Feb. 2 story saying two-thirds of the top companies had 401(k) plans in which company stock accounted for at least 40 percent of the total assets. Pension plan administrators every year submit detailed information about the plans using Form 5500, available with other documents on the Department of Labor's Web site. Foreign/immigrant workers. Data from the Immigration and Naturalization Service can provide some clues. The INS data, sold by the NICAR database library, specifies the sex, age, marital status, country of birth, country of last permanent residency, port of entry and ZIP Code of intended residence for immigrants. State workers compensation data, used by journalists investigating bogus injury claims and injury patterns at problem work sites, can be put to other uses. Last year, reporters at the Washington Post dug through ten years of Maryland Workers Compensation Commission data as they probed the Prince George's County Police Department.",
-      "summary": "An exploration of various workplace data sources, including OSHA logs, pension filings, and workers' compensation records, used by journalists to investigate employer practices.",
+      "full_text": "A quick scan of your daily paper or network news program shows that workplace woes are big news: Enron, once a little-known energy company, now is a household word. Workers - and not just at Enron - are fretting about the health of their employer-backed retirement savings plans.\n\nIn this issue of Uplink, we focus on workplace data. Stephanie Armour of USA Today recounts how she used computer-assisted-reporting's most basic tool - the spreadsheet - to build her own database of cases of immigrant maids being abused by their employers. In another article, Armour shares some reporting ideas and data sources that you can use to scrutinize employers and suspect workplace practices.\n\nOver the years, many journalists have plunged into the massive enforcement database kept by the federal Occupational Safety and Health Administration, only to come up gasping for air. Ron Nixon, the national trainer for IRE & NICAR in this issue offers some guidance for journalists who want to stay afloat while working with the OSHA data.\n\nThese articles just touch on what you do. There are plenty of other angles that data-savvy reporters can follow.\n\nPensions\n\nAfter the fall of Enron flattened out its employee retirement savings plans, heavy in company stock, St. Paul Pioneer Press business reporter Jim McCartney turned to the web for the local angle.\n\nMcCartney wanted to see whether the retirement savings plans offered by the 15 biggest publicly-traded companies in the Twin Cities were loaded with company stock. So he turned to the online 10k Wizard and looked for 11K annual reports the companies submitted to the U.S. Securities Exchange Commission that provide detailed financial information about employer 401(k) retirements savings plans. Not all plans are covered; only those in which the employer matches employee contributions in company stock, and grants the employees the right to buy more shares. McCartney said he found the data on 10k Wizard, a subscription service, up to date.\n\nMcCartney obtained data about other pension plans at FreeERISA, a site that offers no-cost access to pension plan data collected by the Department of Labor's Pension and Welfare Benefits Administration under the Employee Retirement Income Security Act. McCartney said that the data for some companies was outdated by as much as three years.\n\nAfter looking over the documents and punching the numbers into his calculator, McCartney wrote a Feb. 2 story saying two-thirds of the top companies had 401(k) plans in which company stock accounted for at least 40 percent of the total assets. McCartney found two companies based in the Twin Cities - Target and Best - with company stock concentrations higher than Enron's.\n\nComfortable with heavy-duty number crunching? You can obtain the entire ERISA database from the U.S. Department of Labor, and compare some 750,000 pension plans across the country. Pension plan administrators every year submit detailed information about the plans using Form 5500, available with other documents on the Department of Labor's Web site. In the coming months, IRE and NICAR will be selling the pension data in an easy-to-use format.\n\nFive years ago, News 12 Long Island reporter Mark Lagerkvist obtained the massive database (a whopping 6gb on 27 9-track tapes!) from the department via a federal Freedom of Information Act request. After carving out smaller data sets and analyzing them, Lagerkvist broadcast \"Stolen Dreams,\" a special report on how employers plundered pension plans.\n\nForeign/immigrant workers\n\nSoon after the Sept. 11 attacks, federal agents began sweeping the United States for suspected terrorists, focusing on Middle Eastern men. Foreign visitors, legally in the United States with temporary work visas, were questioned. So were legal immigrants.\n\nSo where are these workers? Data from the Immigration and Naturalization Service, part of the U.S. Justice Department, can provide some clues. The INS data, sold by the NICAR database library, specifies the sex, age, marital status, country of birth, country of last permanent residency, port of entry and ZIP Code of intended residence for immigrants.\n\nWith some rudimentary queries in your database manager, you'd be able to find out what national groups live in your area, and see which occupations are the most prevalent for the groups.\n\nWorkers compensation\n\nState workers compensation data, used by journalists investigating bogus injury claims and injury patterns at problem work sites, can be put to other uses.\n\nLast year, reporters at the Washington Post dug through ten years of Maryland Workers Compensation Commission data as they probed the Prince George's County Police Department. [For details, see \"Detailing Questionable Police Shootings Required Extensive Search of Documents\" in the March-April 2002 issue of The IRE Journal.] While examining fatal shootings by police, the reporters mined the data for cases where police officers filed disability claims because of the stress and emotional trauma related to the shootings. One field in the database covering 700,000 unique claims sometimes contained a detailed narrative of the shootings. After identifying the cases, the reporters obtained the original case documents on file with the commission.\n\nPost reporters used the data again when they were looking at out-of-control police dogs. This time, the reporters queried for cases where police filed disability claims because they were bitten by department canines.\n\nOther journalists have put workers compensation data to use in more traditional ways. In 1997, Mary Fricker and Bob Norberg, reporters at the Santa Rosa Press Democrat analyzed workers comp data and unmasked claims that fraud was behind one third of the disputed cases.\n\nDavid Herzog, formerly an investigative reporter with The Providence Journal, can be reached by e-mail at dherzog@nicar.org",
+      "summary": "Journalists are using spreadsheets and online databases to investigate workplace issues, from employer abuses to retirement plan risks, with examples including Stephanie Armour's reporting on immigrant maid exploitation and Jim McCartney's analysis of corporate 401(k) plans heavily invested in company stock.",
       "keywords": [
         "workplace",
-        "pensions",
-        "OSHA"
+        "retirement",
+        "databases"
       ],
       "topics": [
-        "Business & Economy",
+        "Data & Databases",
         "Investigative Methods",
-        "Data & Databases"
+        "Business & Economy"
       ],
       "technologies": [
         "spreadsheet",
-        "10K Wizard"
+        "9-track tape",
+        "Internet",
+        "World Wide Web"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
-        "verified": true
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": false
       }
     },
     {
@@ -90,26 +93,26 @@
       "headline": "Following the riverboat pilots",
       "kicker": "SPOTLIGHT: WORKPLACE",
       "author_name": "Jeffrey Meitrodt",
-      "author_title": "",
-      "affiliation": "The New Orleans Times-Picayune",
-      "full_text": "Teal Grue was the poster boy for our lead story about what's wrong with Louisiana's archaic system of selecting and overseeing Mississippi River pilots. Grue dropped out of high school after 10th grade, had a DUI conviction, and tested positive for marijuana before becoming an elite river pilot. We reviewed resumes and typed them into an Excel spreadsheet after The Times-Picayune decided to investigate what some believe is the ultimate good-old-boys club in Louisiana. Louisiana pilots earned about $321,000 each last year, and we documented that widespread nepotism makes it virtually impossible for non-relatives to join. Of the 100 people elected to become river pilots in recent years, 85 are related to other pilots. We also analyzed accident reports and pilot misconduct records, which are judged by the pilots themselves. The records contained several bombshells. First, we discovered that two pilots were allowed to keep their jobs after testing positive for cocaine use in 2000. Second, we found that one group racked up nearly 100 accidents yet failed to discipline a single pilot in a decade.",
-      "summary": "An investigation by The Times-Picayune reveals high salaries, nepotism, and lack of accountability among Louisiana's riverboat pilots through spreadsheet analysis of resumes and accident reports.",
+      "author_title": "maritime reporter",
+      "affiliation": "The Times-Picayune",
+      "full_text": "Teal Grue was the poster boy for our lead story about what's wrong with Louisiana's archaic system of selecting and overseeing Mississippi River pilots.\n\nGrue dropped out of high school after 10th grade. He pleaded guilty to drunk driving in 1990. He tested positive for marijuana in 1998 and was forced into drug rehab. And he didn't get his first maritime license until 1999, less than two years before his father helped him join the elite ranks of Louisiana's river pilots.\n\nWe didn't write about Teal Grue because someone tipped us off. His stunning resume was simply one of many we reviewed and typed into an Excel spreadsheet after The Times-Picayune decided to investigate what some believe is the ultimate good-old-boys club in Louisiana.\n\nRiver pilots have one of the most dangerous jobs in the state. They operate on the most treacherous waterway in North America. And under state law, they are free to elect and regulate themselves - a privilege shared by none of their peers in the United States.\n\nThe idea of Teal Grue steering a 100,000-ton oil tanker down the lower Mississippi upset a lot of people. So did the rest of \"River Barons,\" a four-day series by maritime reporter Keith Darce and myself that started running in The Times-Picayune on Nov. 4, 2001. State legislators have called on the governor to hold a special session to deal with the issue in 2002. The governor, who stayed out of previous reform efforts, has finally agreed that the system needs fixing.\n\nWe didn't think the issue was that provocative last spring, when we first decided to take a look at the people who guide foreign-flag vessels along the Mississippi River. At the time, we wanted to find out if two rumors were true: that Louisiana pilots are some of the highest paid mariners in the country and that widespread nepotism makes it virtually impossible for non-relatives to join the ranks.\n\nGetting started\n\nThe first task was relatively easy. Since their pay is typically decided by a public agency, pilot compensation is a matter of public record in many states. To fill in the blanks, we called around to various pilot groups and interviewed experts who had conducted compensation studies.\n\nWe found out that Louisiana pilots, who earned about $321,000 each last year, were near the top of the heap.\n\nThe second task was much harder. Unlike most states, which regulate pilots through independent state agencies, Louisiana leaves that job to the pilots themselves. That means that most of the records we needed to document the prevalence of nepotism, and investigate other pilot practices, were in the hands of the pilots, who are legally considered state officials.\n\nWe knew that the quickest way to kill our project was to file a voluminous public-records request at the beginning of our reporting. In the past, the pilots have vigorously resisted outside scrutiny. One of the groups even refused to give a copy of its bylaws to the National Transportation Safety Board when the federal agency was investigating an accident involving one of the group's pilots.\n\nTo avoid litigation, we took a low-key approach. We contacted the leaders of the three pilot groups that operate on the Lower Mississippi and asked them to help us understand what they do and why they're paid so much money.\n\nThe groups were happy to cooperate. They had just taken a bruising in the press over the huge raises they had won from the Louisiana Public Service Commission, and they were also smarting from a failed legislative effort last spring to shift pilot oversight to the state.\n\nThe pilots let us ride with them on ships, bunk at their stationhouses and interview anybody we wanted in their organizations. Two months later, when we filed our first records request, the pilots were unhappy but still cooperative. By then they understood that we were as interested in what they do and how they do it as we were in nailing them for their mistakes.\n\nThe records\n\nThe main records we wanted from the pilots were their job applications and the accident reports they filled out if one of their ships clipped a bridge or smashed into a fleet of barges.\n\nNone of the pilot records were available electronically. We wound up with six boxes of documents, and it took us about three weeks to type everything we needed into Excel spreadsheets.\n\nIn the past, the pilots have vigorously resisted outside scrutiny.\n\nThe applications were rich with revealing personal information. All applicants were required to furnish a birth certificate, and many were also asked to supply the names of their siblings and spouses. That proved invaluable in documenting nepotism, as well as tracking campaign contributions (many of which were made by pilot wives). To help us summarize the data, we added yes/no fields indicating whether an applicant's father was a pilot, or whether any other family member was a pilot.\n\nThe results were irrefutable: Of the 100 people elected to become river pilots in recent years, 85 are related to other pilots, with some able to trace their family connections back five or six generations.\n\nThe applications also yielded surprising information about the criminal and educational backgrounds of many of those selected to become pilots. We created separate, standardized fields for each type of data. On education, for instance, we used four descriptive phrases: \"didn't grad HS,\" \"HS grad,\" \"some college,\" \"college grad.\" Anything interesting, like the fact that someone dropped out of school after 10th grade, we threw into an all-purpose \"notes\" field.\n\nThe analysis\n\nWe analyzed the data using both Excel and Access. If we wanted to know, for example, the number of people arrested for drunk driving, we'd export the spreadsheet containing application data into Access and run a query to count the number of applicants arrested for DWI. If we just wanted to find an example of someone with a DWI, we would sort the data in Excel by a yes/no field and look at the \"notes\" column to see who provided the best anecdote.\n\nAdding that kind of summary information to the spreadsheets saved us time, since we didn't have to go back and look at all of the hard records every time we wanted to find an example for a story.\n\nWe also added a field showing the number of years an applicant had been working in the maritime business. This wasn't a question on the form, but we could calculate the figure by looking at various records (resumes, character references, etc.) contained in the application file. This made it possible for us to prove that winning candidates were invariably less experienced than the outsiders who tried to break into the organizations.\n\nSurprising results\n\nOne of the most unexpected findings of our series involved pilot discipline. Originally, we didn't think public safety would be a major factor in the series. But to make sure we didn't miss anything important, we asked the groups to provide accident and pilot misconduct records, which are investigated and judged by the pilots themselves.\n\nThe files were a mess. Names were frequently abbreviated, and rarely spelled the same way twice. To solve dirty data problems, and make it possible for us to combine data from various spreadsheets, we assigned each pilot a unique identification number. That made it easy to analyze the data - to calculate, for instance, which pilot had the most collisions on the river.",
+      "summary": "An investigation into Louisiana's system of river pilot selection reveals widespread nepotism, questionable oversight, and pilots earning around $321,000 annually despite lacking rigorous standards. The series exposed problems including inadequately vetted individuals like Teal Grue, a high school dropout with drug and alcohol issues, gaining access to pilot positions.",
       "keywords": [
+        "pilots",
         "nepotism",
-        "river pilots",
-        "Louisiana"
+        "investigation"
       ],
       "topics": [
         "Investigative Methods",
-        "Government & Politics",
-        "Public Safety"
+        "Public Safety",
+        "Government & Politics"
       ],
       "technologies": [
         "Excel"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -120,24 +123,25 @@
       "author_name": "Mark Fazlollah and Peter Nicholas",
       "author_title": "",
       "affiliation": "Philadelphia Inquirer",
-      "full_text": "There was quick action when the Philadelphia Inquirer reported that the Department of Justice had dramatically overstated its record of convicting terrorists, with conservative and liberal congressmen calling for an investigation. The December story, which documented a five-year pattern of inflated terrorism statistics, went unchallenged by the Justice Department. Our basic data came from Syracuse University's Transactional Records Access Clearinghouse (TRAC). We paired the justice information with federal court data offered through the Public Access to Court Electronic Records (PACER). The pairing is painfully time consuming and best suited to small samplings of cases. PACER allowed us to select all cases filed on a specific date in any federal court district. For each federal district, we entered the date of each Justice Department's terrorism case. Usually, there were no more than a dozen criminal cases filed on a single day. Of those, there usually would be only one with the specific criminal charge matching the Justice Department data. In one supposed case of terrorism in Seattle, a pilot sent a phony report that another pilot was planning a hijacking due to a personal feud. The agent told us this was his 'only real case of terrorism' in three years. Now Congress wants to know how pervasive the problem is.",
-      "summary": "The Philadelphia Inquirer used TRAC and PACER data to prove the Department of Justice was inflating terrorism conviction statistics with non-terrorist criminal cases.",
+      "full_text": "There was quick action when the Philadelphia Inquirer reported that the Department of Justice had dramatically overstated its record of convicting terrorists, with conservative and liberal congressmen calling for an investigation.\n\nThe December story, which documented a five-year pattern of inflated terrorism statistics, went unchallenged by the Justice Department. The U.S. attorney's office in San Francisco, which had one of the worst records of pumping up the stats, acknowledged almost immediately that its numbers were wrong.\n\nAmong San Francisco cases of supposed terrorism were: the Mexican immigrant who concocted a phony passport application; the babbling man who walked into an FBI office and threatened to kill former President Bill Clinton - though he didn't realize Clinton was no longer president; the woman who totally lost it on a flight from Australia and demanded that the stewardess bring her the Virgin Mary (not to be confused with a Bloody Mary)\n\nIt was terribly tedious, but it produced results.\n\nThere were many other run-of-the-mill criminal cases that federal prosecutors were listing as terrorism. And the misinformation was going to Congress and the public.\n\nMisrepresenting figures\n\n\"Where they were misrepresenting those figures of the terrorists convicted, it shows they may be lying to the Congress of the United States, and those responsible for that should be removed from office,\" Rep. Dan Burton, R-Ind., chairman of the Committee on Government Reform said in a news conference called in response to the Inquirer story.\n\nBurton's committee pulled the General Accounting Office into the battle to get an accurate accounting of terrorism cases. The GAO says its investigation probably will be ready in this spring.\n\nHere's how we got the story:\n\nOur basic data came from Syracuse University's Transactional Records Access Clearinghouse.\n\nEach year TRAC gets raw Justice Department data and markets it in a highly useable form. The Justice Department organizes all federal cases into different criminal categories ranging from bribery to brutality and from white-collar crime to witness intimidation. And there is terrorism.\n\nThe justice data was complete up to Sept. 30, but it did not include the names of defendants or their federal court case numbers.\n\nAbout the data\n\nThe Transactional Records Access Clearinghouse (TRAC) is a data gathering, data research and data distribution organization associated with Syracuse University.\n\nEstablished in 1989 as a research center at Syracuse, it also has offices in Washington, D.C.\n\nTRAC provides comprehensive data about federal staffing, spending, and the enforcement activities of the federal government. Its service TRACFED allows journalists to explore the database of U.S. attorneys' cases, reported by the Justice Department.\n\nFor more about TRAC, go to trac.syr.edu\n\nFinding a sample\n\nTo get that, we paired the justice information with federal court data offered through the Public Access to Court Electronic Records (PACER). This is a commercial service but the charges are reasonable - often only 25 cents to electronically access a full court docket for an individual case. The pairing is painfully time consuming and best suited to small samplings of cases.\n\nThe justice data listed only 463 cases of terrorism. We further reduced the number of cases by focusing only on federal convictions that were labeled as terrorism cases.\n\nThe common denominators in the two data systems are the dates of filing criminal charges, the federal court districts in which the cases are filed and the lead criminal charges.\n\nPACER allowed us to select all cases filed on a specific date in any federal court district. For each federal district, we entered the date of each Justice Department's terrorism case.\n\nDigging into files\n\nThe northern district of California, for example, had 14 convictions over a five-year period, requiring us to review the electronic docket information for every case on each of the 14 days.\n\nIt was terribly tedious, but it produced results.\n\nUsually, there were no more than a dozen criminal cases filed on a single day. Of those, there usually would be only one with the specific criminal charge matching the Justice Department data.\n\nThere were additional checks we used to ensure we identified the right cases. PACER gave us the names of the judge and federal prosecutor in each case. The Justice data provided the initials of the judge and prosecutor. Once we had the name of the defendants, we could look for news articles that had been written by local papers.\n\nWe contacted defense lawyers, who were shocked that the Justice Department was classifying their clients' cases as terrorism. They faxed us copies of indictments and other court records. Reporters from our sister Knight Ridder papers pulled court files for us in several federal districts.\n\nReactions, examples\n\nConfronted with the results of our research, some federal prosecutors were willing to discuss cases. We also reached out to FBI agents that investigated them.\n\nIn one supposed case of terrorism in Seattle, two commercial pilots were feuding.\n\nPilot Eugene Allen tried to hurt the other's career by sending authorities a phony report that the pilot was planning a hijacking. Officials quickly called in the FBI's anti-terrorism unit in Seattle.\n\nThe lead FBI agent, who worked three years with the anti-terrorism task force, cracked the case in two weeks. He got a confession from Allen, who eventually pleaded guilty to misdemeanor charges and was sentenced to a brief period of probation.\n\nReality of terrorism\n\nThe agent told us this was his \"only real case of terrorism\" in three years. Even after Sept. 11, he didn't understand the reality of terrorism.\n\nPerhaps that was the most disturbing problem we uncovered.\n\nNow Congress wants to know how pervasive the problem is.\n\nOther ways the data can be used: The same test that we did with the Justice Department's terrorism reporting can be done with other categories of crimes.\n\nFor example, are federal environmental enforcement prosecutions hitting big polluters or only getting small fish? Was it a mechanic who accidentally dumped a barrel of oil or was it a petroleum company that polluted Houston bay?\n\nThe same can be done for analyzing enforcement of organized crime cases, anti-trust cases, medical fraud, money laundering or any other category of federal prosecution.\n\nEven for large categories of cases, such as drug enforcement, reporters can do sampling.\n\nMark Fazlollah can be reached by e-mail at mfazlollah@phillynews.com.\n\nPeter Nicholas can be reached by e-mail at pnicholas@krwashington.com.",
+      "summary": "The Philadelphia Inquirer exposed a five-year pattern of inflated terrorism statistics by the Department of Justice, leading to bipartisan congressional calls for investigation and a GAO review. The report revealed that federal prosecutors had been misclassifying routine criminal cases as terrorism, including absurd examples like a passport application fraud and a woman's in-flight outburst.",
       "keywords": [
-        "DOJ",
         "terrorism",
-        "TRAC"
+        "statistics",
+        "investigation"
       ],
       "topics": [
-        "Investigative Methods",
         "Crime & Justice",
+        "Data & Databases",
         "Government & Politics"
       ],
       "technologies": [
+        "Nexis",
         "PACER"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -174,29 +178,30 @@
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "NICAR",
-      "full_text": "Listserv messages you may have missed between members of NICAR-L. Topics include the benefits of using FTP software over browser downloads for speed and batching files; converting SPSS data to Excel using 'File/Save As'; copying import specifications between Access databases using the 'Get External Data' function and checking the 'Import/Export Specs' option; creating dot-density maps in ArcView by aggregating point data into census tracts; using the instr(), Left(), and Mid() functions in Access to split name fields; and calculating weighted averages for school test scores. Another user tip addresses disk space errors in Access by changing the location of TEMP files in the Windows Environment settings.",
-      "summary": "A compilation of technical advice from NICAR listservs, covering file transfers, database management in Access, and mapping techniques.",
+      "affiliation": "NICAR, IRE",
+      "full_text": "Listserv messages you may have missed between members of NICAR-L, Census-L and IREplus-L. To learn about joining these mailing lists and searching their archives visit www.ire.org/membership/listserv.html\n\nDownloading with FTP\n\nQ: What does using FTP software do for you in downloading that simply right-clicking and saving doesn't?\n\nA: I had some problems downloading files through Netscape; when I started using the FTP client, not only did those problems disappear, but I also started seeing about 30 percent faster download times. It also allows you to select an entire set of files to download, rather than right-clicking on them one at a time. If it's just one file, I'd probably right-click on it, too. If it's a set like the 40 per-state SF-1 census files from last summer, right-clicking gets a little tiresome.\n\nSPSS and Excel\n\nQ: I don't use SPSS and know nothing about it. But I want to tell someone who has some data in SPSS how to give it to me in Excel (I'm not sure they know for sure how).\n\nA: File/Save As/Excel ought to do it, as long as the SPSS table doesn't have more variables or cases (i.e., columns or rows) than Excel can handle.\n\nCopying import specs\n\nQ: I was under the impression that you could export or somehow copy import specifications between Access databases, but I can't remember how to do it nor find any way to do it in the help file. Can someone explain how to do it or point me to the relevant help entry?\n\nA: Open the database to which you want to add the import specs. Go to File, Get External Data, Import. Then select the database that contains the import specs you want. On the import dialogue window, click the button labeled Options. Check the box labeled Import/Export Specs. Then click OK. It won't seem like anything happened, but the specs should be in the new database.\n\nSummarizing with maps\n\nQ: I need help creating a dot-density map. I have a point (dot) theme. Let's say each dot represents a single crime in the county. And I have a census tract theme. How do I assign the dots to their respective tracts and then tell ArcView to show me one dot for, say, every 50 in each tract?\n\nA: If I understand, you already have a dot density map with one dot per crime, but want to aggregate it by tract and restate it as 1 dot per 50 crimes. If this is the case, you want to take your joined table and click on the summarize button, which is a Sigma \u2014 this will start a dialog box, through which you want to select your Tractid field and Summarize by Count. What you'll end up with is a dbf that has:\n\ntract 1 504 tract 2 444\n\nThen you can add this new dbf table and join it to your original tract theme and make a dot density map (double-click on the theme and pick dot density instead of graduated value)\n\nSplitting those names\n\nQ: I have a \"name\" field in an Access table I need to separate. The names appear like: SMITH, JOHN DAVID. I need to get the individual names in to different columns via update query... simply tell Access to put all characters before the comma in the first new field (lastname), and all remaining characters after the comma into a second new field (restname).\n\nA: Use instr() to find the commas. Something like this:\n\nLeft(name,instr(\",\")-1) for the last name. Mid(name, instr(\",\")+1) for the rest.\n\nLooking at test scores\n\nQ: I'm currently helping the education reporter with the state school scores released to the media yesterday. I would like to know what would be the best approach to calculate every district's score on each category, English, language and arts. The same with science. The education reporter received the results on an Excel table. I was thinking about basic math: adding all the percentages and then dividing them by the number of schools on each district.\n\nA: A better approach might be to calculate a WEIGHTED average. To do that, multiply the average for each school by the number of kids who took the test, add those numbers together, then divide by the total number of kids.\n\nDeleting the right records\n\nQ: I'm trying to write a query in SQL Server 7.0 to delete some data. I have two tables, each of which has the same unique code field. I want to delete from Table1 all the rows where the code matches the code field in Table2, but every wording I try gives me an error.\n\nA: Try: Delete from table 1 where uniqueid in (select uniqueid from table2)\n\nSpace, memory problem\n\nQ: I'm trying to change the date field from text to a date and it worked fine on a smaller dataset. Now, on a much larger dataset, I get this: \"Microsoft Access can't change the data type. There isn't enough disk space or memory.\" Funny, I have more than 30 gigs of free space and 256 megs of RAM. Seems that would be plenty to change a stinking date field. What gives? Anyone got any ideas? I have workarounds aplenty at my disposal, but seems like I should be able to attack this head on without having to leave Access.\n\nA: Although your database may be on a drive with 30 gigs of free space, Access may be using another drive for the TEMP files it creates. To change the folder used by Access, go to control panels and double click on the \"System\" icon. Go to the \"Environment\" tab, and you will see which folders are set for TMP and TEMP files. Just change the folder settings to a folder on the drive with all the room and you should be all set.",
+      "summary": "A compilation of listserv Q&A responses from journalism data journalism communities covering technical topics including FTP download benefits, converting SPSS data to Excel, copying import specifications in Access databases, creating dot-density maps in ArcView, and splitting name fields in databases.",
       "keywords": [
-        "Access",
-        "Excel",
-        "listserv"
+        "databases",
+        "technical",
+        "journalism"
       ],
       "topics": [
-        "Data & Databases",
-        "Technology",
-        "Investigative Methods"
+        "Journalism & Newsroom",
+        "Technology"
       ],
       "technologies": [
         "FTP",
+        "Netscape",
         "SPSS",
         "Excel",
         "Access",
-        "ArcView"
+        "ArcView",
+        "DBF"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -206,26 +211,58 @@
       "kicker": "ONLINE",
       "author_name": "John Tedesco",
       "author_title": "",
-      "affiliation": "San Antonio Express-News",
-      "full_text": "What kinds of Internet sites are being bookmarked these days by web-savvy reporters? The right URL address can lead to aviation accident reports, campaign contribution databases, people finders, tax records for charities and prison inmate tracking systems. Sites discussed include Liszt for listservs, Google Groups, Profnet for experts, PubMed for health studies, PACER for court records, Martindale for lawyers, GuideStar for charities, OSHA for worker safety, and FedStats for federal figures. Some of the best sites are maintained by reporters and researchers, such as the Journalist's Toolbox, Power Reporting, and The Reporter's Desktop.",
-      "summary": "A guide to the most useful websites for investigative journalists, covering everything from charity tax filings to federal court records and expert finders.",
+      "affiliation": "NICAR",
+      "full_text": "What kinds of Internet sites are being bookmarked these days by web-savvy reporters?\n\nI asked members of NICAR's listserv recently for the most helpful sites they've come across and quickly learned that journalists have staked out interesting and informative territory on the World Wide Web.\n\nThe listserv itself, and the replies received, became an example of the Internet's growing importance to the media. The right URL address can lead to aviation accident reports, campaign contribution databases, people finders, material safety data sheet repositories, tax records for charities and prison inmate tracking systems, to name a few.\n\nThe Web for journalists\n\nI used the suggestions for a presentation I gave about how the Internet can help journalists. Here are some of the Web sites we talked about:\n\nListervs: www.liszt.com/ - The place to locate e-mail discussion groups.\n\nNewsgroups: www.groups.google.com/ - Formerly called Deja News, this newsgroup archive was acquired by the Google search engine and covers just about every topic.\n\nExperts: www.profnet.com - A way to find experts online in a variety of fields. Profnet is now requiring journalists to register before they search the database of experts, but registration is free.\n\nHealth: www.ncbi.nlm.nih.gov/pubmed/ - Look up abstracts from medical studies.\n\nCourts: http://pacer.uspci.uscourts.gov - Federal court records at your fingertips. Recent cases offer access to the actual court documents.\n\nLawyers: http://lawyers.martindale.com/xp/Martindale/home.xml - Track down lawyers in any part of the country and even outside the United States.\n\nCharities: www.guidestar.org - The nonprofit group Philanthropic Research, Inc. helps donors research other charities. Look up financial information and 990 tax forms that nonprofits file with the IRS.\n\nType in some keywords, use the control key to select which fields you want to search, and GPO does the work for you.\n\nWorker safety: www.osha.gov/cgi-bin/est/est1 - OSHA offers a large database of company safety violations.\n\nAirline crashes: http://nasdac.faa.gov/asp/fw_ntsb.asp - Using an aircraft's N-number or serial number, you can find out whether a plane has experienced past problems.\n\nGovernment records: www.access.gpo.gov/su_docs/aces/aaces002.html - The Government Printing Office offers a slow but neat way to conduct keyword searches across multiple federal databases. Type in some keywords, use the control key to select which fields you want to search, and GPO does the work for you. Includes access to bills and Congressional reports.\n\nStatistics: www.fedstats.gov - An easy-to-use clearinghouse for a variety of federal figures.\n\nInternet: www.netsol.com/cgi-bin/whois/whois - Need to know who's behind an Internet site? Type their Web address and find out.\n\nPolitics: www.opensecrets.org - One of many places to look up how much money politicians are raising and who is giving to them.\n\nOpen records: www.rcfp.org/tapping/index.cgi - Find out what records are public in any state.\n\nChemicals: www.msdssearch.com - A repository of material safety data sheets.\n\nInmates: www.bop.gov/ - Use this site to locate federal prisoners.\n\nThe Web by journalists\n\nSome of the best sites on the Internet are maintained by reporters and researchers. Among them:\n\nInvestigative Reporters and Editors: www.ire.org - Offers tip sheets, story abstracts and resources to members. Check the listserv archive to see if your topic has been discussed. Also offers a compilation of web sites at www.ire.org/training and breaks down sites by beat at www.ire.org/resourcecenter/initial-search beat.html.\n\nThe Journalist's Toolbox: www.journaliststoolbox.com/\n\nPower Reporting: www.powerreporting.org\n\nA Journalist's Guide to the Internet: http://reporter.umd.edu\n\nAssignment Editor: www.assignmenteditor.com/\n\nFast Facts: http://gwu.edu/~gprice/handbook.htm\n\nThe Reporter's Desktop: www.reporter.org/desktop/\n\nDeadline Online: www.deadlineonline.com\n\nTo learn more\n\nSearch Engine Watch: http://searchenginewatch.com/ Journalist Danny Sullivan reviews search engines and offers good tips. Sign up for his e-mail newsletter.\n\nThe same kind of web site, with e-mail newsletters, can be found at Research Buzz: www.researchbuzz.com/, by Tara Calishain.\n\nScout Report: http://scout.cs.wisc.edu/index.html - Researchers at the University of Wisconsin-Madison seek out authoritative Web sites in a variety of fields and make their recommendations available to anyone. Browse their archives and subscribe to their free, weekly e-mail.\n\nWeb Search FAQ: www.infotoday.com/searcher/oct01/price.htm - Gary Price at George Washington University has useful web pages for journalists and wrote this article about using search engines to your advantage.\n\nPandia: www.pandia.com/ - Reviews search engines, highlights their advantages and disadvantages.\n\nIRE: www.ire.org - Look up tip sheets about mining the World Wide Web for information.\n\nGood Internet advice for reporters can be found outside the electronic realm. A Journalist's Guide to the Internet, by Christopher Callahan, and Find it Online, by Alan M. Schlein, were written by journalists whose sites are mentioned above. Super Searchers in the News, by Paula J. Hane, is a book of interviews with reporters and news researchers who talk about how they search the World Wide Web.",
+      "summary": "A journalism guide highlighting useful websites and online resources that reporters are bookmarking, including databases for campaign contributions, court records, medical research, charity information, and government documents.",
       "keywords": [
-        "Internet",
-        "research",
-        "journalism"
+        "journalists",
+        "websites",
+        "research"
       ],
       "topics": [
-        "Investigative Methods",
-        "Technology",
-        "Journalism & Newsroom"
+        "Journalism & Newsroom",
+        "Technology"
       ],
       "technologies": [
         "Internet",
-        "World Wide Web"
+        "World Wide Web",
+        "Email",
+        "Newsgroups",
+        "Usenet",
+        "Google",
+        "FTP"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": true
+      }
+    },
+    {
+      "id": "2002-march-april-ire-and-nicar-conference-san-francisco-2002",
+      "headline": "IRE and NICAR Conference San Francisco 2002",
+      "kicker": "",
+      "author_name": "Gina Bramucci",
+      "author_title": "<UNKNOWN>",
+      "affiliation": "IRE and NICAR",
+      "full_text": "CONFERENCE San Francisco 2002\n\nReporters and editors are bound for the City by the Bay this year for the IRE National Conference, May 30-June 2. The conference has become an invaluable tradition for newsrooms around the country, offering journalists the chance to enrich their skills through workshops and panel discussions featuring top-notch investigative reporters.\n\nThe IRE conference comes at a crucial moment in journalism. With national security high on the public agenda, reporters and editors are facing increasing challenges to freedom of information. The San Francisco conference will present beat basics, while giving special attention to the major stories and information access issues that have emerged in the past year.\n\nPanels will highlight the best investigative journalism from around the nation, delving into energy regulation and deregulation, immigration, military and defense issues and campaign finance reform. In light of the high-profile collapse of Enron and the Kmart bankruptcy, attendees also can expect tips on using business documents and covering corporate fraud.\n\nThis year's conference will integrate international journalists into panels more than ever before. \"The issues we cover have clearly become global,\" said Brant Houston, IRE's executive director. \"IRE is expanding and building on the network of journalists helping each other.\"\n\nWith the San Francisco Chronicle as a local host, the conference location also will allow for greater focus on coverage of diversity, said Houston. \"A great thing about San Francisco is the diversity of the media in scope, ethnicity and approach,\" he said.\n\nNuts, bolts and more\n\nIn addition, the always-popular presenters Donald Barlett and James Steele will make another appearance this year, sharing what they've learned in more than three decades of prize-winning investigative journalism. (Note their story on the Olympics in the March-April 2002 issue of The IRE Journal.)\n\nFast-track sessions aimed at print, broadcast and online journalists will deliver the nuts and bolts of beat reporting\u2014offering tips for backgrounding individuals and for covering schools, businesses, city halls and courts.\n\nOn Thursday, panels dedicated to computer-assisted reporting will help journalists learn and fine-tune their CAR skills. Veteran reporters will collaborate with NICAR staff to tackle issues related to the criminal justice system, as well as campaign finance, the latest census releases, mapping and geographical information systems.\n\nOther panels devoted to computer-assisted reporting will include:\n\nThe converging investigation: TV, print and Web together\nThe 20 databases you need to have\nAir security and safety\nEarly warning systems: Data on failing infrastructures\nImmigration and labor safety\nMilitary and defense\nPublic health\nEnvironment and energy\n\nAs always, the winners and finalists of the IRE Awards will be announced on Saturday. The awards presentation is an occasion for IRE to pay tribute to the best investigative reporting from 2001.\n\nOn Sunday, speakers will expand the work they did last year to help reporters strengthen their skills and build their careers.\n\nElections, registration\n\nEach year, IRE addresses membership business during the conference. Elections for board of director seats will take place on Saturday, June 1. Members can request an absentee ballot if unable to attend the conference. (See more detail in the March-April 2002 of The IRE Journal.) A separate election for IRE Awards contest judges will take place immediately following board elections.\n\nThe conference will be held at the San Francisco Hyatt Regency. Members can register online at www.ire.org/training/sanfran/ or photocopy the form found in this issue of Uplink. Hotel reservations can be made by calling the Hyatt Regency at 415-788-1234 or 800-233-1234.\n\nGina Bramucci can be reached by e-mail at gina@ire.org",
+      "summary": "The 2002 IRE National Conference will be held in San Francisco from May 30-June 2, featuring workshops and panels on investigative journalism topics including corporate fraud, information access issues, and computer-assisted reporting. The conference aims to integrate international journalists while highlighting major investigative stories on energy, immigration, military issues, and campaign finance reform.",
+      "keywords": [
+        "conference",
+        "journalism",
+        "investigation"
+      ],
+      "topics": [
+        "Journalism & Newsroom",
+        "Investigative Methods",
+        "Technology"
+      ],
+      "technologies": [
+        "GIS"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -234,18 +271,18 @@
       "headline": "Automating parsing",
       "kicker": "Tech tips",
       "author_name": "Ron Nixon",
-      "author_title": "",
-      "affiliation": "IRE and NICAR",
-      "full_text": "A few years back while I was a reporter at the Roanoke (Va.) Times, I came across a problem in a database that confounded me for days: names spelled hundreds of different ways. After searching the Web I found a little program called Splitter made for Microsoft Access databases. The program not only splits names no matter how they are entered, it also guesses the gender. One of my favorites programs, NameChop, is available for free from Semaphore Corp.'s Website. In addition to NameChop, Semaphore also gives away DupeDetect, a program that lets you flag duplicate records. Another program that works fairly well at parsing files is McXtract. A parsing program that had gotten attention on the IRE listserv for parsing is ParseRat, which costs about $50 and parses addresses as well. Programmers in the open source movement have also developed a parsing and data-cleaning program called Potters Wheel.",
-      "summary": "Ron Nixon reviews various software tools like Splitter and NameChop that automate the tedious process of parsing and cleaning dirty name and address data.",
+      "author_title": "National Trainer",
+      "affiliation": "Roanoke Times",
+      "full_text": "A few years back while I was a reporter at the Roanoke (Va.) Times, I came across a problem in a database that confounded me for days. I'd been given a database with names in it spelled hundreds of different ways: first, comma, last; last, comma, first; first, space, last; etc. It was a parsing nightmare. After a few days of writing string functions until I was blue in the face, I gave up. Then someone mentioned that there was probably existing software that could help with my problem.\n\nThey were right. After searching the Web I found a little program called Splitter made for Microsoft Access databases. The program not only splits names no matter how they are entered into a database, it also guesses the gender and will create a new table leaving your original table alone. The program, made by Australian Terry Chapman, costs about $40 and is easily downloaded.\n\nSplitter is not alone. There are literally dozens of shareware packages out that that nearly eliminate the need to spend countless hours poring over data, trying to write a program to clean and parse names and addresses.\n\nOther programs\n\nOne of my favorites programs, NameChop, is available for free from Semaphore Corp.'s Website. Semaphore is a company that cleans mailing lists. NameChop works on dbf and text files. You create additional fields in your table with first, last, middle initial, suffixes and prefixes and let it rip. The program takes a few seconds and your data problems are gone. In addition to NameChop, Semaphore also gives away DupeDetect, a program that lets you flag duplicate records by selection criteria to match on like first name, last name and Zip Code, etc. The program then flags the duplicates and gives you the option to delete them.\n\nAnother program that works fairly well at parsing files is McXtract, made by Pierre R. Geevers, a programmer from Nantes, France. The program allows you to import text files in various formats and parse out information. I've only tried the demo, but it seems to work pretty well with big text files.\n\nA parsing program that had gotten attention on the IRE listserv for parsing is ParseRat. The program costs about $50 and not only parses names, but does addresses as well. According to ParseRat's Web site, it can read most files types and export many file types as well. There is a demo that can be downloaded for 30 days.\n\nProgrammers in the open source movement have also developed a parsing and data-cleaning program that could be useful to reporters. It's called Potters Wheel and it not only does data cleaning and name parsing, but statistical analysis as well. The program is available for free.\n\nThese programs won't solve all your problems. There will still be databases that you'll come across with dirty data that is not easily cleaned. But these little programs make it easier to get to the thing we love most: analyzing the data and getting to the story.",
+      "summary": "A reporter describes several shareware and open-source programs that help journalists parse and clean messy database entries for names and addresses, eliminating tedious manual data formatting work.",
       "keywords": [
         "parsing",
-        "software",
-        "data cleaning"
+        "databases",
+        "journalism"
       ],
       "topics": [
-        "Investigative Methods",
         "Data & Databases",
+        "Investigative Methods",
         "Technology"
       ],
       "technologies": [
@@ -258,9 +295,9 @@
         "Potters Wheel"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
-        "verified": true
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": false
       }
     },
     {
@@ -268,24 +305,26 @@
       "headline": "Money in - and from - the bank",
       "kicker": "CAMPAIGN FINANCE",
       "author_name": "Aron Pilhofer",
-      "author_title": "",
-      "affiliation": "IRE and NICAR",
-      "full_text": "The News Journal in Wilmington, Del., discovered a sudden upsurge in campaign spending by MBNA, one of the nation's largest issuers of credit cards. MBNA executives were the single largest identifiable group of contributors to then-candidate George W. Bush's presidential campaign, giving more than $250,000. MBNA ended up as the most generous campaign contributor among finance/credit companies in 2000, giving more than $3.5 million. The News Journal uncovered memos that showed how top MBNA executives were influencing employees to contribute to candidates the company favored. Campaign-finance reform advocates said it was more than coincidental that the company's interest in national politics came at a time when an important piece of bankruptcy reform legislation was pending in Congress. The project involved compiling data from several campaign finance sources, including raw FEC data and paper filings.",
-      "summary": "The Wilmington News Journal investigated a surge in campaign donations from MBNA executives, linking the spending to efforts to pass bankruptcy reform legislation.",
+      "author_title": "Staff",
+      "affiliation": "News Journal",
+      "full_text": "Sometimes, the best campaign finance stories happen right in your own back yard. That's what the News Journal in Wilmington, Del., discovered when the paper investigated a sudden upsurge in campaign spending by the state's second largest employer: MBNA, one of the nation's largest issuers of credit cards.\n\nReporter Robert Long, who led the project, became interested after noticing an unusually large number of contributions coming from company executives.\n\n\"After seeing MBNA ranking high in some presidential races, we started to take an in-depth look at their campaign activities,\" he said.\n\nPoring through FEC reports in the spring of 2000, when the paper first began its examination, the News Journal found that MBNA executives were the single largest identifiable group of contributors to then-candidate George W. Bush's presidential campaign, giving more than $250,000.\n\nAt the time, MBNA was second only to investment bank Goldman Sachs in total contributions to presidential candidates.\n\nFollowing the money\n\nIn several follow-up articles, the News Journal documented the company's lavish campaign spending on state and national candidates and party committees throughout the 2000 election cycle.\n\nMBNA ended up as the most generous campaign contributor among finance/credit companies in 2000, giving more than $3.5 million to federal candidates and committees. That's $1 million more than the company contributed during the previous four election cycles combined, according to the Center for Responsive Politics.\n\nIn the course of reporting the story, the News Journal uncovered memos that showed how top MBNA executives were influencing employees to contribute to candidates the company favored.\n\nCompany executives said the firm was interested in promoting good government. But campaign-finance reform advocates said it was more than coincidental that the company's interest in national politics came at a time when an important piece of bankruptcy reform legislation was pending in Congress.\n\nMBNA and others in the credit industry had been pushing hard to make it more difficult for those who file bankruptcy claims to walk away from debts they owe. Following the election, both houses of Congress passed similar bankruptcy reform bills.\n\nThe paper also tracked MBNA's soft money donations and donations made to all of the members of congressional banking committees - and found a close correlation between whom the company was giving to and how committee members voted on bankruptcy legislation.\n\nCompiling the data\n\nThe project involved compiling data from several campaign finance sources:\n\nTo compile the federal numbers, the News Journal used raw FEC data, downloaded from the agency's Web site.\nDelaware had not yet begun computerizing state filings, so that data had to be typed into a database by hand.\nThe paper also keyed in some data from paper filings submitted by MBNA's federal political action committee.\n\nAs with any campaign finance project, there were problems.\n\n\"In many of the FEC filings, MBNA was listed as an employer for MBNA employees. But in the state reports and some of the FEC reports, they weren't,\" Long said. \"So we built a database of corporate officers - which we got from annual reports, PAC reports and other sources - compiled addresses from voting records and were able to use those to match spouses who were also donating to Bush and other Republicans.\"\n\nFixing the problems\n\nOther problems included:\nFinding executives' spouses, which involved some guesswork because the FEC does not include the full address of all contributors. The News Journal used a methodology similar to that used by the Center for Responsive Politics: Persons with the same last name; listing the same city, state and ZIP Code; contributing the same amount to the same candidate on the same day were considered related.\nJuggling many different databases, from different data sources, which made the analysis tricky.\nManaging a moving target. The paper constantly had to update numbers as the company made more contributions, and the reporters found more ways in which MBNA was contributing.\n\nAll in all, it wasn't a pretty collection of data, Long said, \"but it was accurate and got the job done.\"",
+      "summary": "The News Journal in Wilmington, Delaware investigated MBNA's unprecedented surge in campaign spending during the 2000 election cycle, discovering that company executives were the largest identifiable group of contributors to George W. Bush's presidential campaign and that MBNA gave over $3.5 million to federal candidates while coincidentally pushing for bankruptcy reform legislation in Congress.",
       "keywords": [
         "MBNA",
-        "campaign finance",
-        "bankruptcy"
+        "campaign",
+        "finance"
       ],
       "topics": [
         "Government & Politics",
-        "Business & Economy",
-        "Data & Databases"
+        "Data & Databases",
+        "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "FEC"
+      ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -296,54 +335,24 @@
       "author_name": "Jeff C. South",
       "author_title": "Professor",
       "affiliation": "Virginia Commonwealth University",
-      "full_text": "My Legislative Reporting students at Virginia Commonwealth University created and analyzed a relatively small database: a list of all gifts received last year by state legislators, the governor and other top officials. The dataset contained fewer than 1,000 records, totaling about $185,000 in gifts, taken from the conflict-of-interest forms. We highlighted the biggest gifts - including trips to hunt caribou in the Arctic Circle and quail in Georgia. Many gifts have a cachet that campaign donations don't. Access is the goal of most big gifts and campaign contributions. Constituents may view certain gifts more suspiciously than campaign contributions. The class entered the Schedule E information into a spreadsheet using Microsoft Excel. We then analyzed the data with Excel's PivotTable Report feature. This allowed us to see how much each donor had given in gifts and how much each lawmaker had received. One student decided to write about gifts given to Gov. Jim Gilmore, who reported 337 gifts worth almost $55,500.",
-      "summary": "VCU journalism students built a database of gifts given to Virginia legislators, highlighting expensive trips and potential conflicts of interest.",
+      "full_text": "In computer-assisted reporting, there's a tendency to think that bigger is better: that the more records you crunch, the more impact your story will have.\n\nBut my Legislative Reporting students at Virginia Commonwealth University dispelled that notion last spring when they created and analyzed a relatively small database: a list of all gifts received last year by state legislators, the governor and other top officials.\n\nThe dataset contained fewer than 1,000 records, totaling about $185,000 in gifts, taken from the conflict-of-interest forms officials filed in January. However, the resulting stories created quite a buzz at the Capitol and, thanks to AP, resonated across the state.\n\nWe put our stories online, with a searchable database detailing the gifts reported by each legislator. We highlighted the biggest gifts - including trips to hunt caribou in the Arctic Circle and quail in Georgia. And we raised ethical questions: Should lawmakers be accepting such freebies from businesses, interest groups and lobbyists seeking to influence the legislative process?\n\nStory can get response\n\nThe gifts project struck a louder chord than I had expected. Stateline.org, a Web site devoted to state government issues, wrote a story about our efforts, and several journalists praised our efforts. Our Web site received thousands of hits - and numerous visitors sent appreciative e-mails. We got more response on our gifts package than on a much larger CAR project my spring 2000 class did on campaign contributions.\n\nBecause that project was so time-consuming, I planned to scale back this year. I figured the gifts project would be more manageable: We'd get the Statements of Economic Interests filed by each legislator, type into Excel the information about gifts, then sort and subtotal the data.\n\nNot terribly flashy, I thought, but the project will teach students about the importance of getting and computerizing - public records.\n\nDrawing attention\n\nIn retrospect, here are some reasons why our package on legislative gifts drew attention - and why you might want to put such a story on your to-do list:\n\nMany gifts have a cachet that campaign donations don't. A lobbyist may get more ingratiating bang for the buck with a $100 steak dinner than with a $100 or even $1,000 check to a campaign committee. In Virginia, where $5,000 campaign contributions are pretty common, an interest group could spend less money but make a bigger impression by sending a key legislator on a vacation.\n\nGifts often guarantee face time with lawmakers - giving lobbyists an opportunity to state their case for or against legislation. We found that legislators received $26,000 in meals and $24,000 in trips, with lobbyists usually serving as hosts. Access is the goal of most big gifts and campaign contributions, according to government watchdog groups.\n\nConstituents may view certain gifts more suspiciously than campaign contributions. People might sympathize with politicians' need for money to run for office. But they might think it's grubby for Virginia lawmakers to accept free Washington Redskins tickets, golf equipment and eyeglasses - things ordinary folks must pay for.\n\nThe rules governing gifts may be looser than the rules on campaign donations. In Virginia, lawmakers cannot accept campaign contributions during the legislative session - but they can accept gifts any time. (Virginia has no limits on the amount or size of gifts or campaign donations legislators can receive.)\n\nCampaign donations often are online (in Virginia, thanks to the Virginia Public Access Project [www.vpap.org]). Not so for gifts; those records had been available only on paper in Richmond. Our project made the gifts data available to the public for the first time over the Internet.\n\nHow the work progressed\n\nIf you're interested in doing a similar project in your state, first get the rules on legislative gift-giving. You can find them on the Web site of the National Conference of State Legislatures (http://www.ncsl.org/).\n\nHere's how we did our investigation:\n\nAt the start of the session, we ordered copies of the Statements of Economic Interests for members of the House of Delegates (from the House Clerk's Office) and for members of the Virginia Senate (from the Senate Clerk's Office). These statements, also called conflict-of-interest forms, list legislators' debts, investments, employers, real estate holdings and other financial information.\n\nWe zeroed in on Schedule E, on which legislators must list all gifts of $50 or more received the previous year. We had 140 legislators to contend with (100 House members and 40 senators); the class was made up of 13 students and an instructor. So we each took the records for 10 legislators and entered the Schedule E information into a spreadsheet.\n\nWe did the data entry in Microsoft Excel. For each gift, students entered the recipient's name, the giver's name, the giver's city and state, the description of the gift, the value of the gift and any notes made on the legislator's form.\n\nWe then combined each student's data into a single spreadsheet - with all gifts on all legislators. We fixed typos and inconsistencies, especially in the spelling of donors' names. Then we analyzed the data with Excel's PivotTable Report feature. This allowed us to see how much each donor had given in gifts and how much each lawmaker had received.\n\nStories flow from data\n\nAfter doing the analysis, the class discussed possible stories: about the top givers and recipients, about expensive or unusual gifts, about why donors give gifts to legislators.\n\nOne student decided to write about gifts given to Gov. Jim Gilmore, Lt. Gov. John Hager (who presides over the Senate) and Attorney General Mark Earley. These officials file their Statements of Economic Interests with the Secretary of the Commonwealth.\n\nAfter obtaining those forms, the class again divvied up the data entry so we could sort and total the top officials' gifts in Excel. (It would have been hard to do this by hand or with a calculator: Gilmore reported 337 gifts worth almost $55,500.)\n\nTo guide us in this project, we found an article Kit Wagar of The Kansas City Star did for the September 1999 issue of Uplink. Using Excel and FoxPro, Kit had analyzed the gifts given to the Missouri Legislature.\n\nJeff South can be reached by e-mail at jcsouth@vcu.edu",
+      "summary": "A journalism professor describes how his Virginia Commonwealth University students created a small but impactful database analyzing gifts received by state legislators, which generated significant public attention and demonstrated that computer-assisted reporting doesn't require massive datasets to produce meaningful stories.",
       "keywords": [
-        "ethics",
-        "legislature",
-        "gifts"
+        "gifts",
+        "journalism",
+        "database"
       ],
       "topics": [
-        "Data & Databases",
         "Government & Politics",
-        "Investigative Methods"
+        "Investigative Methods",
+        "Data & Databases"
       ],
       "technologies": [
         "Excel"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
-        "verified": true
-      }
-    },
-    {
-      "id": "2002-march-april-mining-workplace-data-continued",
-      "headline": "Mining workplace data (continued)",
-      "kicker": "workplace",
-      "author_name": "David Herzog",
-      "author_title": "",
-      "affiliation": "IRE and NICAR",
-      "full_text": "& NICAR in this issue offers some guidance for journalists who want to stay afloat while working with the OSHA data.\n\nThese articles just touch on what you do. There are plenty of other angles that data-savvy reporters can follow.\n\nPensions\n\nAfter the fall of Enron flattened out its employee retirement savings plans, heavy in company stock, St. Paul Pioneer Press business reporter Jim McCartney turned to the web for the local angle.\n\nMcCartney wanted to see whether the retirement savings plans offered by the 15 biggest publicly-traded companies in the Twin Cities were loaded with company stock. So he turned to the online 10k Wizard and looked for 11K annual reports the companies submitted to the U.S. Securities Exchange Commission that provide detailed financial information about employer 401(k) retirements savings plans. Not all plans are covered; only those in which the employer matches employee contributions in company stock, and grants the employees the right to buy more shares. McCartney said he found the data on 10k Wizard, a subscription service, up to date.\n\nMcCartney obtained data about other pension plans at FreeERISA, a site that offers no-cost access to pension plan data collected by the Department of Labor's Pension and Welfare Benefits Administration under the Employee Retirement Income Security Act. McCartney said that the data for some companies was outdated by as much as three years.\n\nAfter looking over the documents and punching the numbers into his calculator, McCartney wrote a Feb. 2 story saying two-thirds of the top companies had 401(k) plans in which company stock accounted for at least 40 percent of the total assets. McCartney found two companies based in the Twin Cities - Target and Best - with company stock concentrations higher than Enron's.\n\nComfortable with heavy-duty number crunching? You can obtain the entire ERISA database from the U.S. Department of Labor, and compare some 750,000 pension plans across the country. Pension plan administrators every year submit detailed information about the plans using Form 5500, available with other documents on the Department of Labor's Web site. In the coming months, IRE and NICAR will be selling the pension data in an easy-to-use format.\n\nFive years ago, News 12 Long Island reporter Mark Lagerkvist obtained the massive database (a whopping 6gb on 27 9-track tapes!) from the department via a federal Freedom of Information Act request. After carving out smaller data sets and analyzing them, Lagerkvist broadcast \"Stolen Dreams,\" a special report on how employers plundered pension plans.\n\nForeign/immigrant workers\n\nSoon after the Sept. 11 attacks, federal agents began sweeping the United States for suspected terrorists, focusing on Middle Eastern men. Foreign visitors, legally in the United States with temporary work visas, were questioned. So were legal immigrants.\n\nSo where are these workers? Data from the Immigration and Naturalization Service, part of the U.S. Justice Department, can provide some clues. The INS data, sold by the NICAR database library, specifies the sex, age, marital status, country of birth, country of last permanent residency, port of entry and ZIP Code of intended residence for immigrants.\n\nWith some rudimentary queries in your database manager, you'd be able to find out what national groups live in your area, and see which occupations are the most prevalent for the groups.\n\nWorkers compensation\n\nState workers compensation data, used by journalists investigating bogus injury claims and injury patterns at problem work sites, can be put to other uses.\n\nLast year, reporters at the Washington Post dug through ten years of Maryland Workers Compensation Commission data as they probed the Prince George's County Police Department. [For details, see \"Detailing Questionable Police Shootings Required Extensive Search of Documents\" in the March-April 2002 issue of The IRE Journal.] While examining fatal shootings by police, the reporters mined the data for cases where police officers filed disability claims because of the stress and emotional trauma related to the shootings. One field in the database covering 700,000 unique claims sometimes contained a detailed narrative of the shootings. After identifying the cases, the reporters obtained the original case documents on file with the commission.\n\nPost reporters used the data again when they were looking at out-of-control police dogs. This time, the reporters queried for cases where police filed disability claims because they were bitten by department canines.\n\nOther journalists have put workers compensation data to use in more traditional ways. In 1997, Mary Fricker and Bob Norberg, reporters at the Santa Rosa Press Democrat analyzed workers comp data and unmasked claims that fraud was behind one third of the disputed cases.",
-      "summary": "Journalists can use public databases like 10-K Wizard, FreeERISA, and Department of Labor records to investigate pension plans and retirement savings, with examples of reporters uncovering excessive company stock concentrations in major corporations' 401(k) plans.",
-      "keywords": [
-        "pensions",
-        "databases",
-        "investigation"
-      ],
-      "topics": [
-        "Data & Databases",
-        "Investigative Methods",
-        "Business & Economy"
-      ],
-      "technologies": [
-        "10k Wizard",
-        "FreeERISA",
-        "9-track tape"
-      ],
-      "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },

@@ -55,7 +55,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": false
+        "verified": true
       }
     },
     {
@@ -109,7 +109,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -191,7 +191,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -285,16 +285,26 @@
       }
     },
     {
+      "id": "2004-january-february-download-sf4-data-easily",
       "headline": "Download SF4 data easily",
       "kicker": "",
       "author_name": "Paul Overberg",
       "author_title": "",
       "affiliation": "USA Today",
       "full_text": "The best place to start learning about the potential of SF2 and SF4 is American FactFinder. Even if you've downloaded and tamed the hundreds of tables for your state, FactFinder is sometimes the best way to get a quick profile of a group from SF2 or SF4. This example uses SF4, the data and groups tabulated from the long form, but you can adapt it to SF2.\n\nStart at FactFinder's home page, http://factfinder.census.gov. Click on the box labeled \"Data Sets\" On the page that loads click on the radio button for SF4, and from the options that appear to the right, click on \"List all tables.\"\n\nIn the page that loads, you'll see profiles (DP), quick tables (QT), geographic comparison tables (GCT), then a long list of population (PCT) and housing (HCT) tables. For simplicity, choose DP-4 and click on \"Next.\"\n\nWhen the page reloads, use the top drop-down list to choose the geography you're interested in. For this example, choose \"Place.\"\n\nWhen the page reloads, choose \"California\" from the state drop-down list, wait for the page to reload and pick \"Los Angeles city\" from the place list.\n\nClick the \"Add\" button below to push it into the selection box below. Then click on the \"Show result\" box.\n\nWhen the page reloads, you see Table DP-4 for Los Angeles. Ignore it and look across the top of the page, where you'll see \"You are here:\" followed by a series of hyperlinks back into each step we've just taken. The last live link is \"Population groups.\" Click on it and a two-tab page loads.\n\nWe made it! These are the groups for which every table of SF4 is separately produced, from the whole nation down to just your census tract, as long as there are 100 of that group.\n\nClick on the \"Ancestry groups\" tab, then click on \"Dutch,\" \"Add,\" and \"Show result.\"\n\nWhen the page reloads, it redisplays DP-4 for Los Angeles and below, DP-4 just for the 16,156 Angelenos who filled in \"Dutch\" on the ancestry question. From this point, use the Print/Download button at the top of the page to shape your output.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article provides a step-by-step guide for using American FactFinder to access and analyze Census Bureau SF2 and SF4 data, allowing users to generate demographic profiles for specific geographic areas and population groups, such as ancestry groups within cities.",
+      "keywords": [
+        "FactFinder",
+        "Census",
+        "Demographics"
+      ],
+      "topics": [
+        "Demographics & Census"
+      ],
+      "technologies": [
+        "American FactFinder",
+        "Internet"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -302,33 +312,63 @@
       }
     },
     {
+      "id": "2004-january-february-cell-phone-lookup",
       "headline": "Cell phone lookup",
       "kicker": "Tech tip",
       "author_name": "James E. Wilkerson",
-      "author_title": "",
-      "affiliation": "The (Allentown, Pa.) Morning Call",
-      "full_text": "A stack of paper records is a funny thing to computer-assisted reporting types - it can evoke feelings of longing, fear and loathing at the same time.\n\nYou look at it and think, \"Imagine what great stuff is in there,\" but recoil at the thought of getting all of the information on them onto your hard drive.\n\nAt least, that's how I felt when our city reporter dumped photocopied pages of phone records on my desk, after getting the billing records for all city-owned cell phones.\n\nWe hadn't looked closely at government phone records in a long time, so I was excited about what we might find. But as I started looking through the summary records, I had trouble figuring out how to make sense of them.\n\nFirst, the records were from two different phone companies, and in very different formats: administrative numbers were listed by cell phone number, and police numbers were listed by the name of the user. The city had also blacked out some of the police numbers and written in department names instead to hide potentially sensitive information.\n\nThose and other complications meant that I would have to incorporate several different approaches in cataloging the information. I decided to do it through an internal Web site.\n\nI've been increasingly choosing internal Web sites over Microsoft Excel or Access, because they give me more flexibility to create custom forms that can easily be accessed by anyone in the newsroom or our bureaus.\n\nI display the data on the Web sites using Microsoft's Active Server Pages (ASP) language. I have a Windows 2000 server that houses my intranet, and program my Web sites using Microsoft Visual Studio. (You can get started with ASP using a much simpler setup. We'll talk more about that later.)\n\nAfter playing around with a few different approaches, I decided to build separate entry pages for each cell phone account. I tweaked them so that names or phone numbers that had already been entered could be chosen through a drop-down menu. That saved a lot of data-entry time.\n\nIt took about a week for a news assistant to enter the data. While she worked, I developed increasingly grandiose plans to use the site for analyzing records from other government agencies, and built a few simple display features to allow reporters easy access to the data.\n\nOnce the Allentown data was entered, I found the top users in both accounts, and we requested detailed records for them. The city quickly gave us the bills for administrators' phones, but balked at providing police phone details, saying that investigations could be compromised. We continue negotiating for that data.\n\nI scanned in the detailed bills they did provide, and after cleaning up the information in Excel, imported the lot into SQL Server. Then, it was a piece of cake to display the most-called numbers.\n\nAll that was left was figuring out to whom they belonged.\n\nI turned to ASP again, and built a page that allows users to display the most-called numbers for each individual. But I added a twist - I built links to online reverse directories into the page, with the phone numbers embedded in the link, so that searches could be run on a click of the mouse.\n\nAnd you don't have to build a Web page to do the same thing. Most spreadsheet and database programs will do just fine.\n\nGo to your favorite reverse directory, run a search and see if the code for the search appears in the subsequent address.\n\nI like AnyWho, which displays a reverse search of my office number like this: (Area code and phone number in bold for emphasis.)\n\nhttp://www.anywho.com/gry/wp_rl?npa=610&telephone=8206770&btnsubmit.x=34&btnsubmit.y=5\n\nMany programs, such as Excel and Access, can be used to build links using that model. Just replace the area code and phone number with the new number, and you're ready to go.\n\nIn Excel, with the area code in column A and the rest of the number in column B, it would look something like this:\n\n\"http://www.anywho.com/gry/wp_rl?npa=\" & A2 & \"&telephone=\" & B2 & \"&btnsubmit.x=34&btnsubmit.y=5\"\n\nApply that to all the phone numbers, and you've got an easy-to-use research tool.\n\nTo cap off that research, I added a field to my page that allowed users to cut-and-paste the results of the searches. I was able to identify more than half of the top numbers in less than an hour using the site, which was much easier than looking each up by hand in our city directory.\n\nFor those interested in ASP, I highly suggest http://4guysfromrolla.com, which provides a bunch of information for newbies and experts alike. \"Active Server Pages 2.0 for Dummies,\" $17.49 at Amazon, also provides very simple, step-by-step instructions on building ASP pages.\n\nAnd you don't have to have complicated, expensive programs like SQL Server or Visual Studio to serve data or build pages - Access works just fine, and basic ASP (Not ASP.net, which is the newest version and has a steeper learning curve) can be written alongside HTML using any text editor or Web authoring program. Tutorials for creating ASP connections to Access and other database programs are available all over the Internet.\n\nAs for server space, check with your tech department to see whether you can piggyback on an existing setup. But if a server isn't available to you, Microsoft does offer a scaled-back server that will run on its desktop software. Search for \"Personal Web Server\" on Microsoft's Web site for more information.\n\nContact James E. Wilkerson by e-mail at james.wilkerson@mcall.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "author_title": "Tech tip contributor",
+      "affiliation": "The Morning Call",
+      "full_text": "Tech tip.. Cell phone lookup\nBy James E. Wilkerson, The (Allentown, Pa.) Morning Call\n\nA stack of paper records is a funny thing to computer-assisted reporting types - it can evoke feelings of longing, fear and loathing at the same time.\n\nYou look at it and think, \"Imagine what great stuff is in there,\" but recoil at the thought of getting all of the information on them onto your hard drive.\n\nAt least, that's how I felt when our city reporter dumped photocopied pages of phone records on my desk, after getting the billing records for all city-owned cell phones.\n\nWe hadn't looked closely at government phone records in a long time, so I was excited about what we might find. But as I started looking through the summary records, I had trouble figuring out how to make sense of them.\n\nFirst, the records were from two different phone companies, and in very different formats: administrative numbers were listed by cell phone number, and police numbers were listed by the name of the user. The city had also blacked out some of the police numbers and written in department names instead to hide potentially sensitive information.\n\nThose and other complications meant that I would have to incorporate several different approaches in cataloging the information. I decided to do it through an internal Web site.\n\nTHE MORNING CALL\nThe Morning Call's Mobile Phone-in-ator\n\nAllentown Police Department Cellphone Records\n\nAdd Nextel Data\nChoose name from pulldown menu:\nNot Listed\nIf name is not listed, please add one below, with the phone number and whatever other information is available:\nYou MUST enter a last name and first initial, at least.\nLast Name:\nFirst Name:\nBureau:\nAPD\nPhone Number: (000-000-0000)\nDate Range:\nOr, enter begin & end dates (mm/dd/yy)\nBegin Date:\nEnd Date:\nMinutes: (with decimals)\nCharge: (with decimals)\nSubmit\nDone\nLocal intranet\n\nI've been increasingly choosing internal Web sites over Microsoft Excel or Access, because they give me more flexibility to create custom forms that can easily be accessed by anyone in the newsroom or our bureaus.\n\nI display the data on the Web sites using Microsoft's Active Server Pages (ASP) language. I have a Windows 2000 server that houses my intranet, and program my Web sites using Microsoft Visual Studio. (You can get started with ASP using a much simpler setup. We'll talk more about that later.)\n\nAfter playing around with a few different approaches, I decided to build separate entry pages for each cell phone account. I tweaked them so that names or phone numbers that had already been entered could be chosen through a drop-down menu. That saved a lot of data-entry time.\n\nIt took about a week for a news assistant to enter the data. While she worked, I developed increasingly grandiose plans to use the site for analyzing records from other government agencies, and built a few simple display features to allow reporters easy access to the data.\n\nOnce the Allentown data was entered, I found the top users in both accounts, and we requested detailed records for them. The city quickly gave us the bills for administrators' phones, but balked at providing police phone details, saying that investigations could be compromised. We continue negotiating for that data.\n\nI scanned in the detailed bills they did provide, and after cleaning up the information in Excel, imported the lot into SQL Server. Then, it was a piece of cake to display the most-called numbers.\n\nAll that was left was figuring out to whom they belonged.\n\nI turned to ASP again, and built a page that allows users to display the most-called numbers for each individual. But I added a twist - I built links to online reverse directories into the page, with the phone numbers embedded in the link, so that searches could be run on a click of the mouse.\n\nTHE MORNING CALL\nThe Morning Call's Mobile Phone-in-ator\n\nClick on a service to reverse-search the number. Numbers in red are in-house.\n\nCheck Phone Phone User User User Number Period Times Minutes Search Search Place Called\nNumber (Name Bureau Administrator Called Called Called Called Google AnyWho Mobile\n(Phone Change\n6103938423 Wanner, Gus Comm Center City of Allentown 6104391555 1/07/2003; 11/01/2003- 53 95 Search Google AnyWho Search Mobile? Knopf Automotive Place Called\nChange\n6103938423 Gus Wanner, Comm Center City of Allentown 6105978162 11/01/2003 3/03/2003; 26 31 Search Google AnyWho Search Mobile? Place Called\nChange\n6103938423 Gus Wanner, Comm Center Allentown City of 6105543556 2/26/2003; 11/03/2003- 21 29 Search Google AnyWho Search Mobile? Tizandel, Fill: Comm Center (Place Called\nChange\n6103938423 Wanner, Gus Comm Center City of Allentown 6107971343 11/14/2003- 2/18/2003; 22 29 Search Google Search AnyWho Mobile? Called Place\n6103938423 Warner, Comm Center Allentown City of 6104338011 3/16/2003; 11/05/2003- 11 21 Search Google AnyWho Search Mobile? Called\nChange\nComm 11/11/2003.\n\nAnd you don't have to build a Web page to do the same thing. Most spreadsheet and database programs will do just fine.\n\nGo to your favorite reverse directory, run a search and see if the code for the search appears in the subsequent address.\n\nI like AnyWho, which displays a reverse search of my office number like this: (Area code and phone number in bold for emphasis.)\n\nhttp://www.anywho.com/gry/wp_rl?npa=610&telephone=8206770&btnsubmit.x=34&btnsubmit.y=5\n\nMany programs, such as Excel and Access, can be used to build links using that model. Just replace the area code and phone number with the new number, and you're ready to go.\n\nIn Excel, with the area code in column A and the rest of the number in column B, it would look something like this:\n\n\"http://www.anywho.com/gry/wp_rl?npa=\" & A2 & \"&telephone=\" & B2 & \"&btnsubmit.x=34&btnsubmit.y=5\"\n\nApply that to all the phone numbers, and you've got an easy-to-use research tool.\n\nTo cap off that research, I added a field to my page that allowed users to cut-and-paste the results of the searches. I was able to identify more than half of the top numbers in less than an hour using the site, which was much easier than looking each up by hand in our city directory.\n\nFor those interested in ASP, I highly suggest http://4guysfromrolla.com, which provides a bunch of information for newbies and experts alike. \"Active Server Pages 2.0 for Dummies,\" $17.49 at Amazon, also provides very simple, step-by-step instructions on building ASP pages.\n\nAnd you don't have to have complicated, expensive programs like SQL Server or Visual Studio to serve data or build pages - Access works just fine, and basic ASP (Not ASP.net, which is the newest version and has a steeper learning curve) can be written alongside HTML using any text editor or Web authoring program. Tutorials for creating ASP connections to Access and other database programs are available all over the Internet.\n\nAs for server space, check with your tech department to see whether you can piggyback on an existing setup. But if a server isn't available to you, Microsoft does offer a scaled-back server that will run on its desktop software. Search for \"Personal Web Server\" on Microsoft's Web site for more information.\n\nContact James E. Wilkerson by e-mail at james.wilkerson@mcall.com",
+      "summary": "A journalist describes building an internal website database to organize and analyze cell phone records from city government, overcoming formatting challenges from multiple phone companies and creating a custom tool for reporters to access the data.",
+      "keywords": [
+        "database",
+        "journalism",
+        "technology"
+      ],
+      "topics": [
+        "Technology",
+        "Investigative Methods",
+        "Government & Politics"
+      ],
+      "technologies": [
+        "Excel",
+        "Access",
+        "ASP",
+        "Windows 2000",
+        "Visual Studio",
+        "SQL Server",
+        "Internet",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-10-02",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
     {
+      "id": "2004-january-february-cluster-analysis-finds-whats-nearby",
       "headline": "Cluster analysis finds what's nearby",
       "kicker": "CAR TOOL",
       "author_name": "Holly Hacker",
       "author_title": "",
       "affiliation": "IRE and NICAR",
       "full_text": "Cluster analysis finds what's nearby\n\nBy Holly Hacker, IRE and NICAR\n\nA health reporter might examine a town near a chemical plant where several residents have contracted cancer. A crime reporter might search for patterns in car thefts. A demographics reporter might look into new pockets of Latino neighborhoods in the region.\n\nIn any of these cases, journalists could use a geographic information system to map features - cancer cases, crimes, Census blocks - to better understand and explain the story. With help from a GIS the crime reporter might write, \"Most cars were stolen within a half-mile of City Hall.\"\n\nThat's a good story, but it leaves questions unanswered. Do those thefts form a distinct, meaningful pattern? Or could they have happened where they did by chance?\n\nA statistical tool called cluster analysis could fill in those information gaps. In the most general terms, cluster analysis is a way of placing people, places or events into groups. In geographic terms, then, cluster analysis searches for patterns in space.\n\nClusterSeer, a software program from Michigan-based TerraSeer Inc. (www.terraseer.com), finds spatial patterns in data and determines their significance.\n\nClusterSeer helped Newsday make sense of cancer clusters on Long Island for a series in 2002 (read \"Tattered Hopes\" online at www.newsday.com/ny-canceronlongisland0728.htmlstory).\n\nClusters in time, space\n\nFor that series, researchers at TerraSeer used the software and performed the analysis. Journalists who want to do their own cluster research need to be ready to learn some sophisticated statistics - and have a boss willing to shell out $2,100 for the software.\n\nClusterSeer uses statistics to find and evaluate clusters in space, time or both. It was originally created with grants from the National Cancer Institute to study disease clusters. That's still a primary use, though not the only one. The same type of analysis could be done with demographic, crime or business data, to name a few areas.\n\nIt is a stand-alone program, but it accepts files from GIS, text and database sources. It also saves projects, exports images and loads data to supplement other maps.\n\nWhile a GIS presents geographic data, ClusterSeer interprets it, said Nicholas Jacquez, TerraSeer's president and chief executive officer. Map crimes, liquor stores or other events in a GIS, and likely they will be concentrated in some areas. But, Jacquez said, \"Unless you test it statistically, all you're looking at is a coincidence in space.\"\n\nIn cluster analysis, the items of a given group should be as similar as possible to each other, and as different as possible from items in other groups.\n\nThe criteria for grouping items vary. One could group drugs by their chemical properties, or consumers by their income and shopping habits. Used with GIS, cluster analysis involves classifying features based on distances, so points or other features close to each other end up in the same cluster. It also allows items to be categorized by their distance to a source of risk, such as cancer cases in relation to a nuclear power plant.\n\nA look at cancer\n\nFor the Newsday report, TerraSeer researchers studied for free the distribution of breast, lung and colorectal cancers in Long Island and Queens between 1993 and 1997. New York state has identified a few possible clusters including one in Suffolk County.\n\nNewsday environmental reporter Dan Fagin wrote that the state Health Department's methods \"are so ineffective that they have very little chance of distinguishing a true cluster from a statistical fluke, and almost no chance at all of ever identifying a cluster's real cause.\"\n\nFagin said he wanted to show readers that there are better methods for studying cancer clusters. Checking with sources led him to Geoffrey Jacquez, the chairman and chief scientist of TerraSeer (and Nicholas' brother).\n\n\"The more I talked to him the more I thought, well, this is a relationship that could actually work,\" Fagin said. \"He was all about not only understanding the science, but also applying it.\"\n\nUsing state Health Department data, Geoffrey Jacquez and fellow scientist Dunrie Greiling found nine clusters. In a story, Fagin described them as \"groupings from three to 50 ZIP codes where rates of one of those cancers, in men or women, were so consistently high between 1993 and 1997 that they were almost certainly not caused by chance\" (read the story about the analysis at www.newsday.com/news/health/ny-licanc132821454aug13.story).\n\nGeoffrey Jacquez and Greiling also tried to pinpoint possible causes of the cancer clusters. They obtained data on air pollution sources from the National Air Toxics Assessment, gathered by the U.S. Environmental Protection Agency. They used another TerraSeer product, BoundarySeer, to compare the boundaries of the cancer clusters with the location of pollution sources. The result: a strong correlation between air pollution sources and lung cancer, but not breast or colorectal cancer.\n\nNot proof\n\nFagin stressed that the analysis did not prove that air pollution causes lung cancer. But it did lay the groundwork for future research. Fagin said the analysis done in ClusterSeer had sound scientific basis, unlike politically motivated studies by public agencies.\n\nThe Newsday series won the 2003 Science Journalism Award from the American Association for the Advancement of Science, and the Science in Society Award from the National Association of Science Writers.\n\nFagin said he wanted to show that valid research could be done on cancer clusters. But he doesn't recommend that journalists simply jump into this kind of research themselves.\n\n\"Definitely, people should use these amazing tools. But they should be very careful setting themselves up as an armchair epidemiologist,\" he said. Fagin said he prefers to collaborate, as he did with Geoffrey Jacquez and Greiling, on such complicated issues.\n\n\"I would never feel comfortable doing that on my own, without working with a qualified professional.\"\n\nIndeed, the user guides for ClusterSeer can be intimidating to statistical novices. Chapters tackle techniques such as Diggle's Method, Kulldorff's Scan and Getis-Ord Local G. Many journalists, meanwhile, continue to grapple with basics like percent change.\n\nThen again, other journalists use ArcView or SPSS without understanding the math behind a Kernel density function or Pearson's product-moment correlation. They just need to know how to use those tools. So, while it helps to have a basic understanding of spatial autocorrelation (the degree to which neighboring areas are alike) one needs not know all the mathematical calculations behind it. Plus, ClusterSeer has an online help feature that says if, for instance, you're searching for disease patterns on a local level, you should use the local Moran test (a measure of spatial autocorrelation).\n\nOn a related note, journalists need to recognize what the software can't do. Just because cancer cases are clustered near an oil refinery, that does not prove cause. In addition, cancer can take years to develop and require prolonged exposure to carcinogens. People can move or change jobs in that time, making spatial relationships harder to find. Without such awareness, a journalist using fancy statistical software could come to faulty conclusions.\n\nAnother issue is, even with the statistical knowledge, whether newsrooms will invest $2,100 for a commercial license - especially if they already have invested in a GIS. The two clearly have different purposes. A GIS presents and analyzes geographic data, while ClusterSeer detects and analyzes patterns in time and space. More advanced analysis in a GIS often requires add-on programs that can run into the thousands of dollars. So either way, news organizations that want to do more than make pretty maps may have to invest serious dollars.\n\nContact Holly Hacker by e-mail at holly@ire.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "Cluster analysis is a statistical tool that helps journalists identify meaningful geographic patterns in data like crime, disease, or demographics by determining whether concentrations are significant or coincidental. The software ClusterSeer uses sophisticated statistics to find and evaluate clusters across space and time, complementing GIS mapping to tell more complete stories.",
+      "keywords": [
+        "clustering",
+        "geographic",
+        "patterns"
+      ],
+      "topics": [
+        "Investigative Methods",
+        "Technology",
+        "Health & Environment"
+      ],
+      "technologies": [
+        "GIS",
+        "ClusterSeer"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -336,16 +376,31 @@
       }
     },
     {
+      "id": "2004-january-february-programming-a-zip-with-php",
       "headline": "Programming a zip with PHP",
       "kicker": "OPEN SOURCE",
       "author_name": "Aron Pilhofer",
       "author_title": "",
       "affiliation": "The Center for Public Integrity",
       "full_text": "I love Perl. It's powerful, free and incredibly flexible - truly the Swiss Army knife of programming languages. But frankly, Perl is a pain to learn.\n\nI've tried many times, but I've never quite gotten over the hump. I'll be clipping along just fine when I run into something like this:\n\n$-=/^\\.*?\\$$/1\n\nCrystal clear, right? Not to the beginner, and that's the problem with Perl. It's a quirky language loaded with shortcuts, abbreviations, special characters and more exceptions than rules.\n\nIt's not that you can't write clean, readable code in Perl; it's that so few developers actually do. Perl programmers seem to value brevity over readability. And for those of us who learn programming by taking examples and deconstructing them, that's a problem.\n\nMore often than not, I find myself falling back to another language I've learned to love because it makes complex tasks so simple: PHP.\n\nIt's a programming language that offers all but a handful of the features of Perl without the steep learning curve. The reason is that PHP was designed from the ground up to be clear and concise, with as little ambiguity as possible.\n\nMore than any language I am familiar with PHP exemplifies a tenet of the open source community: simple tasks should be simple to accomplish, and complex tasks should be only as complicated as needed.\n\nWhy scripting?\n\nPlay around with data long enough, and eventually you'll run into a problem you can't solve with structured query language (SQL) alone.\n\nMaybe you've got a directory full of inconsistently formatted text documents you'd like to clean up. Or possibly you have data stored in a series of spreadsheets and dBASE files you want to import into a single file. Perhaps you'd like to mine a number of Web sites and pull data from them into a single location.\n\nAll are tasks easily accomplished in PHP.\n\nRecently I decided to automate the tedious process of pulling weekly updates to a federal agency database down from the Internet, importing it into an Microsoft SQL Server database, cleaning and parsing several inconsistently ordered name fields, then finally coding the data based on our internal scheme.\n\nI certainly could have written a Data Transformation Services (DTS) package in SQL Server to handle some of the process, but my work would have been limited to that particular server and that specific platform. And all that work would be lost if we switched to another database back-end or, as many corporations are doing, to a non-Microsoft platform.\n\nThat's the advantage to languages like PHP (and Perl, for that matter): you can write a program once and run it anywhere.\n\nWhy PHP?\n\nPHP was originally designed to make programming the Web easier, and in that capacity it excels.\n\nThat's one reason its popularity has skyrocketed. In just the past five years or so, PHP has come from relative obscurity to be one of the most popular scripting languages in the world. It has done so because it is simple, powerful and totally free.\n\nLike Perl, Java and Microsoft's C#, PHP's operators and control structures are derived largely from the C programming language. Anyone familiar with C or its derived languages (such as C++) would have no trouble picking up the basics of PHP. (In fact, most of the basic language structures - control loops, operators, variables - are virtually identical to Perl's.)\n\nThe difference comes in the way PHP handles functions. Unlike most newer languages, they are all built into the base language rather than residing in separate libraries and included into applications where needed.\n\nAnd while that structure is a bit of a throwback, it does make programming in PHP a whole lot less confusing. Most languages today require at least some level of understanding of object-oriented programming, which is in my opinion extremely confusing for beginners.\n\nPHP does not require applications to be written this way though it does allow it. Developers are given the option of writing in the Perl, C#, Java style, with objects and classes, or they may code in the more intuitive (at least initially) C style, called procedural programming.\n\nFor me, it was not until I started using PHP that I began to see the advantages of object-oriented programming, and why it is so popular. But it was a gentle ramp-up, rather than an abrupt shove.\n\nPerhaps PHP's greatest asset for newer programmers is the fact that it is purposely more verbose than most languages in its naming of functions. Even if you run into a particular function or operator you are unfamiliar with, PHP almost always gives a clue about what it is and how it's used.\n\nFunctions related to manipulating external files, for example, all begin with the letter \"f.\" To open a file you would use the fopen() function. To read a file into memory, use fread(). To write to a file, use -you guessed it- fwrite().\n\nPHP's native functions that communicate with a SQL Server database server all begin with \"mssql,\" so it isn't hard to figure out what the function mssql_connect() does, or mssql_fetch_row() for that matter.\n\nTake the following example:\n\n$url=\"http://www.claptrap.org/fec.html\"; $fec = fopen ($url, \"r\"); while ($line = @fgets ($fec, 1024) )\n\nEven if you've never seen a line of PHP code in your life before now you can probably guess what's going on here. This code opens a Web site, and reads it line-by-line into a variable.\n\nWhat's missing?\n\nPHP has nothing yet that matches CPAN, the Comprehensive Perl Archive Network. CPAN is an enormous collection of useful code available for free download. Just about anything you can think of is in CPAN. There are, for example, more than 200 classes, or sets of subroutines, dealing with calendar functions.\n\nJust because something is written for Perl doesn't mean you are totally out of luck; it is not hard to write a short Perl script to use a particular CPAN module, and then call that script from PHP. But doing so does have some limitations and will tend to slow things down.\n\nPHP does have something like CPAN, but nowhere near as comprehensive. The PHP Extension and Application Repository, or PEAR, now contains some 240 packages - a fraction of what's available in CPAN. But every year, the PEAR archive is growing broader and deeper. Another resource is www.phpclasses.org, which has an even more impressive collection of user-donated classes.\n\nPHP surpasses Perl in area: in some of the more popular database classes called ADODB. (Available at: http://php.weblogs.com/ADODB.) It is a single class that allows developers to write one application that will, with a change of just one line, work with dozens of databases - from SQL Server, to Microsoft Access, to Postgres, to Oracle. It is written to mimic Microsoft's ADO format, so anyone familiar with ASP or VB should have no problem figuring it out.\n\nConclusion\n\nPHP is a simple yet powerful scripting language that can be used to easily automate many of the mundane tasks CAR folks do day to day. If you are interested in learning more, a place to start might be a tutorial, www.oscar.org/oscar/tutorials/php/advanced%20scripting%201-0.pdf, I wrote to import and parse a Federal Elections Commission Web page, or the PHP home page (www.php.net).\n\nIf you are looking for a scripting language that maximizes your productivity with a minimal amount of initial effort, PHP is by far your best choice.\n\nContact Aron Pilhofer by e-mail at apilhofer@publicintegrity.org",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "An article comparing Perl and PHP programming languages, arguing that while Perl is powerful, PHP is easier to learn and more readable due to its clear design focused on simplicity and practicality for web development and data processing tasks.",
+      "keywords": [
+        "programming",
+        "PHP",
+        "Perl"
+      ],
+      "topics": [
+        "Technology",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "PHP",
+        "Perl",
+        "SQL",
+        "dBase",
+        "SQL Server",
+        "Data Transformation Services"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -353,16 +408,27 @@
       }
     },
     {
+      "id": "2004-january-february-upcoming-workshops",
       "headline": "Upcoming Workshops",
       "kicker": "",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "Advanced Statistics Workshop\n\nFeb. 13-15 Arizona State University Pulitzer Prize-winning journalists Steve Doig, interim director of the Walter Cronkite School of Journalism at Arizona State University, and Sarah Cohen, database editor of The Washington Post, will team to teach this workshop. This session is aimed at strengthening the skills of reporters who want to move beyond basic computer-assisted reporting and use statistical analysis in their work. Reporters should know spreadsheet and database manager applications and have experience in computer-assisted reporting.\n\nFellowships\n\nA limited number of minority and small-news organization fellowships are available for IRE and NICAR workshops. Visit www.ire.org/training/fellowships.html for more information and an application.\n\nBetter Watchdog Workshops\n\nInvestigative Reporting on the Beat\n\nInvestigative Reporters and Editors Inc. and the Society of Professional Journalists, with funding from the Sigma Delta Chi Foundation, have joined forces to offer a series of workshops focused on doing investigative reporting while covering a beat.\n\nThe workshops, specifically for journalists at small- to medium-sized news organizations and those in bureaus of larger organizations, will emphasize the use of freedom-of-information laws and address juggling a beat while producing investigative and enterprise pieces.\n\n\"You'll learn enough in the first 15 minutes to keep you busy for a month.\" Kevin McGrath The Wichita Eagle\n\nWorkshops are scheduled for: Feb. 7-8 - Fullerton, Calif. Feb. 21-22 - Austin, Texas\n\nContact Darnell Little by e-mail at dlittle@tribune.com\n\nFor more information, visit www.ire.org/training/betterwatchdog\n\nTo request a workshop for your area, send an e-mail to watchdog@ire.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This newsletter announces upcoming journalism training workshops, including an Advanced Statistics Workshop at Arizona State University led by Pulitzer Prize-winners Steve Doig and Sarah Cohen, and a series of Better Watchdog Workshops focused on investigative reporting for small and medium-sized news organizations. Fellowships are available for minority and small-news organization participants.",
+      "keywords": [
+        "workshop",
+        "journalism",
+        "investigative"
+      ],
+      "topics": [
+        "Journalism & Newsroom",
+        "Investigative Methods",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "spreadsheet"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",

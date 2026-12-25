@@ -30,7 +30,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -116,16 +116,26 @@
       }
     },
     {
+      "id": "1999-may-for-more-flood-resources-see-ire-resource-center-tipsheet-186",
       "headline": "FOR MORE FLOOD RESOURCES SEE IRE RESOURCE CENTER TIPSHEET #186",
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE",
       "full_text": "FOR MORE FLOOD RESOURCES SEE IRE RESOURCE CENTER TIPSHEET #186. It's the St. Louis Post-Dispatch's \"Bibliography of Flood Sources\" listing government and non-government sources used to report the failure of national flood programs. Contact IRE's Resource Center at (573)882-3364 to get it.\n\nCheck out the Federal Emergency Management Agency's Web site - FEMA.GOV - for info on flood safety, flood insurance, flood laws and regulations",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article provides resources for reporting on floods, including IRE tipsheet #186 on flood sources and FEMA.gov as a reference for flood safety, insurance, laws, and regulations.",
+      "keywords": [
+        "floods",
+        "resources",
+        "FEMA"
+      ],
+      "topics": [
+        "Public Safety",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -192,15 +202,24 @@
       }
     },
     {
+      "id": "1999-may-see-the-requirements-mandated-by-title-ix",
       "headline": "SEE THE REQUIREMENTS MANDATED BY TITLE IX",
       "kicker": "",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "See the requirements mandated by Title IX of the 1972 Education Amendments: ed.gov/offices/ocr/interath. In 1997, the Kansas City Star published a six-part piece on the NCAA that included stories and data on Title IX compliance. You can view it online or order reprints of the entire series at kcstar.com/ncaa. The University of Iowa conducted a Gender Equity in Sports Project on Title IX enforcement. Data for the project can be found at bailiwick.lib.uiowa.edu/ge. The Brown Daily Herald chronicled Brown University's struggles with Title IX enforcement. To learn more, go to netspace.org/herald/library/titleix/homepage.html. Check out Tipsheet #854 from the IRE Resource Center on investigating college sports from the 1998 IRE National",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "This article provides resources and references for investigating Title IX compliance in collegiate athletics, including government regulations, news archives, university research projects, and investigative journalism tipsheets that document enforcement challenges and gender equity issues in college sports.",
+      "keywords": [
+        "Title IX",
+        "athletics",
+        "compliance"
+      ],
+      "topics": [
+        "Education",
+        "Investigative Methods",
+        "Data & Databases"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -269,16 +288,27 @@
       }
     },
     {
+      "id": "1999-may-indexing-ease",
       "headline": "Indexing ease",
       "kicker": "ON THE INTERNET",
       "author_name": "Neill A. Borowski",
       "author_title": "",
       "affiliation": "The Philadelphia Inquirer",
       "full_text": "Problem: Your business news department has assembled its annual compilation of executive salaries. Joe Bux at XYZ Corp. makes $1.4 million a year. Gwen Kash at ABC Inc. makes $2.3 million a year. And so on. But how do you compare one executive's salary to others?\n\nProblem: Once again you're publishing that long and wide list of school test scores. You've heeded the warnings of CAR experts and will not resort to ranking the test scores. How do you give readers a quick look at where their school stands?\n\nProblem: The real estate section is ready with its annual look at median home prices by municipality. Ranking the prices would put too much emphasis on the price statistic. But how can readers compare?\n\nSolution: In each of these cases, the simple index, a first cousin of percentages, would be the handiest tool. The index is the ideal way to compare all statistics at a glance.\n\nComparing Salaries\n\nConsider our executive salary situation above. How can we tell how much one executive is paid relative to another?\n\nAn easy approach would be to find the median salary for all of the executives in your survey. The median will be the yardstick with which you'll measure all other salaries. Let's say the median comes out to be $1.6 million a year. In your index, $1.6 million = 100. So, what do the individual salaries equal in the index?\n\nDivide the individual salary by the median salary and multiply by 100. In Joe Bux's case, $1.4/$1.6 = 0.875 X 100 = 87.5 or, rounded, 88. In Gwen Kash's case, $2.3/$1.6 = 1.438X 100 = 143.8 or, rounded, 144. It's a simple calculation in your spreadsheet or database manager. Copy the formula for each of the records, and you have an index.\n\nThe \"natural sort\" for this type of list would be alphabetical by company. This makes the index even more valuable to the reader. You're not ranking by salary. But, at a glance, the reader will see that Kash's salary is far more than the median for the region. In fact, 44 percent more than the median. Your column label in the newspaper or a footnote would tell the reader that the regional median salary for executives is equal to 100.\n\nYou could take it a step further and make the analysis more meaningful by adding another dimension. It always makes sense to ask yourself 'Relative to what?' when you do your analysis. In the indexing analysis above, the answer is \"Relative to the regional median salary.\" But this doesn't take into account the size of the company. If XYZ had annual sales of $500 million a year and ABC had annual sales of $7 billion a year, the comparison of Bux's and Kash's salaries could be viewed as unfair.\n\nNow take the executive salaries as a percentage of total sales, find the regional median and then index.\n\nIn Bux's case, 1.4/500 = 0.0028 (in other words, his salary equals 0.28 percent of sales). In Kash's case, 2.3/7000= 0.000329 (or 0.03 percent of sales). These are both tiny numbers, and all of those zeroes after the decimal point would drive the readers crazy.\n\nHowever, now we find that the regional median ratio of salary to sales is 0.0004. This would be the median after calculating a column of salary-to-sales ratios for all executives. Now we want to derive our index.\n\nIn Bux's case, 0.0028/0.0004 = 100 = 700.\n\nIn Kash's case, 0.000329/0.0004 0.82X 100 = 82.\n\nThe relationship between the Bux and Kash indexes - 700 versus 82 - tells quite a different story than simply indexing their salaries to the median for the region. We've added the element of the ratio to the size of the firm. Of course, these numbers are for illustration purposes. If you make the same calculation with your list of executive salaries, the differences might not be as striking. Or maybe they'll be even more striking.\n\nComparing Test Scores\n\nComparative test scores also could be handled with a simple index. You probably want to publish your list sorted by county first and then alphabetically by the name of the school district. How else might you show how a particular school stacked up against the others without resorting to a misleading ranking?\n\nMost states furnish a statewide average test score. Use this as your base (=100), and derive an index for each of the school test scores. If the state average were 1200 and Sharp School students scored 1275, the index number would be 1275/1200 = 1.0625X 100 = 106.25, or 106. At a glance, Sharp parents know their students exceeded the state average. They also can compare Sharp's index number with other schools. The comparative index still is a ranking. But it is a bit smoother than saying that Sharp School ranked 132nd out of 800 schools. A way to further smooth the ranking and still maintain some comparative value is to break the schools into quartiles. The quartiles put each school into either the top 25 percent of all schools, the second 25 percent and so on. Separating schools into groups of similar schools could provide a more complete picture of how schools compare. One factor to break schools into groups would be income. The only proxy for income most of us have is the reported percentages of students eligible for free or reduced-price lunch. First, break each school into an income subgroup. We have used income quintiles, breaking each school into one of five subgroups based on the percentage of free lunch. Then, within each quintile we break the school scores into quartiles. This comparison can be an eye-opener. Some wealthier schools that believe they're performing well because they're in the top quartile among all schools discover they're in the bottom quartile when compared to similar schools.\n\nComparing Home Prices\n\nIn the last situation above, comparing median home sale prices, we simply divide each municipality's median home price into the median home price for the market and multiply by 100 to derive the index number. The market median would equal 100. Other indexes can be derived for other variables in the same table, including the percentage change in the number of homes sold. This is found by taking the municipality's percentage change divided by the market percentage change times 100, with the median market percentage change equaling 100.\n\nPossible Pitfalls: Giving Variables Proper Weighting\n\nIndexes are common in business and economics. The Consumer Price Index as well as the Dow Jones and other stock-market indicators all are indexes. The simple indexes described above can come in handy. However, caution should be exercised when trying to formulate a complex index. Not every variable should carry an equal weight. And determining the weighting is not an easy task. Some newspapers have tried to derive their own complex indexes, using several variables. They might want to measure the homeownership cost of a number of municipalities or rate school districts by incorporating several indicators. However, they often simply add up each of the variables to come up with the index number.\n\nThe CPI relies on the Consumer Expenditure Survey to select the variable and guide the weighting (for example, what percentage of a \"typical\" family's budget is devoted to cable television each month). Last year, the Bureau of Labor Statistics went a step further and built a special estimator into the index to help account for substitution effects in consumer budgets, something that the CPI didn't measure well in the past. One substitution example is selecting between ice cream and frozen yogurt based upon which is on sale.\n\nWeighting in other complex indexes is based on factor analysis, a statistical exercise that attempts to determine how a number of factors, or variables, influence an outcome. Factor and regression analyses are used by economists to come up with econometric models, which are forms of complex index.\n\nSo, jump with both feet into the world of simple indexing, but be wary of venturing into the complex index without sufficient research.\n\nNeill Borowski can be reached by e-mail address is inborowski@phillynews.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This journalism guide explains how to use simple indexing as a tool to compare statistics like executive salaries, school test scores, and real estate prices without resorting to ranking. It demonstrates how to calculate an index by dividing individual values by a median baseline (set to 100) and multiply by 100, allowing readers to quickly understand relative comparisons.",
+      "keywords": [
+        "indexing",
+        "statistics",
+        "comparison"
+      ],
+      "topics": [
+        "Investigative Methods",
+        "Data & Databases",
+        "Business & Economy"
+      ],
+      "technologies": [
+        "spreadsheet"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -286,16 +316,27 @@
       }
     },
     {
+      "id": "1999-may-fields-and-forms",
       "headline": "Fields and forms",
       "kicker": "HANDOUT OF THE MONTH",
       "author_name": "George Landau",
       "author_title": "",
       "affiliation": "NewsEngin",
       "full_text": "Lotus Notes and the Domino server provide one of the most versatile platforms available for designing and deploying database applications that work both from a proprietary client (Notes) and from a Web browser.\n\nThe separation of design elements from data makes it easy to modify the design of a database without having to lose or transform any of the data.\n\nMy favorite guide to Notes development is itself a Notes database - the online documentation that comes with Notes. Because the user help is in a Notes database, you can view it in a number of ways.\n\nYou can also create a full-text index to quickly find the entries on any topic. Just open the help menu and choose \"Tell me about Database Design and Management Concepts\" to get started. Here you'll find a detailed presentation of the key concepts, which I'll also introduce here:\n\nDatabases: Every Notes application uses at least one database, which is a container for actual data along with design elements that control how users see and interact with the data. Databases can also contain agents, which are self-contained little programs that manipulate data in whatever way you can imagine.\n\nDatabase design versus documents: A single database file typically contains all aspects of an application, which means both the design and the actual data. Lotus refers to database records as \"documents.\" Design elements such as views, forms and agents are visible to users with at least \"Designer\" access rights to the database; everyone else typically can use these elements but can't see how they're put together.\n\nThe separation of design elements from data (documents) makes it easy to modify the design of a database without having to lose or transform any of the data. And because a master copy of design elements can be kept in an external template, it's easy to experiment with new designs while retaining the ability to revert to prior designs if necessary.\n\nForms: A form in Notes defines the interface through which a user can read and edit individual documents. You can put fields, field labels, descriptive text and pictures on forms. When a user creates or edits a document with a form, the document ends up with that form's fields. You can have any number of forms containing various fields; you might design the application so that certain users see Form A while everyone else sees Form B. A document can have fields that aren't displayed on a form. One of the cool things about Notes is that you can create a new field on a form without having to modify all of your existing data (unlike relational database systems, where you have to alter one or more tables to add a field).\n\nViews: Views are a tabular listing of the documents in a database. You can define the \"selection formula\" for a view to limit which documents it includes. You can insert columns to display the various fields from the underlying data, and you can control sorting of the documents by editing properties of the columns. It might be useful to think of views as predefined queries that show users a particular set of data. Users can further restrict what's listed in views by performing full-text searches.\n\nField types: For the most part, data types in Notes are similar to those in other database software. You can specify text, numeric and date fields. There's also something called a \"rich text\" field, which can contain an unlimited amount of formatted text, images and file attachments. The only downside to rich text fields is that you can't display them in views.\n\nMulti-value fields: With the exception of rich-text fields, any field can be marked by the designer to allow \"multi-values.\" This is like an array or list. You could have a field called \"Categories\" that contains one or more category names. Multi-values can be a little confusing at first, but they're extremely powerful and easy to use once you get used to them. You can use them to display a single document in more than one place in a view, and you can use them to store data that has more than one valid choice. When you write formulas that reference data in multi-value fields, Notes can evaluate the expressions as if the data contained each of the values separately. For example, if a multi-value text field called \"jobs\" contained \"reporter,\" \"photographer\" and \"editor,\" any of the following three expressions would be true: jobs = \"reporter\" or jobs = \"photographer\" or jobs = \"editor.\"\n\nAgents and actions: Agents are little programs or code snippets that can act on documents with or without user intervention. Agents can be triggered manually from the Notes menu or from buttons on the \"Action Bar\" near the top of the screen. In addition to storing code in an agent and running it from an action bar or menu, you can attach bits of code directly to the action. If you plan on reusing the code in more than one part of your application, you're better off writing an agent. Agents can also run automatically on the Domino server triggered by a schedule or by the presence of modified documents in a database. Agents can be scripted using \"simple actions\" (a limited, wizard-like toolkit for basic tasks like setting field values or sending mail), the Notes formula language (a macro language descended from the 1-2-3 spreadsheet), LotusScript (a dialect of Visual Basic that supports Notes objects) or Java.\n\nGeorge Landau can be reached at (314) 865-4204 or by e-mail at george@newsengin.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "The article explains Lotus Notes and Domino server as versatile platforms for database application development, describing key design concepts including databases, forms, views, and the separation of design elements from data that allows easy modifications without data loss.",
+      "keywords": [
+        "Notes",
+        "database",
+        "design"
+      ],
+      "topics": [
+        "Technology",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "Lotus Notes",
+        "Domino"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -303,16 +344,27 @@
       }
     },
     {
+      "id": "1999-may-boating-crashes",
       "headline": "Boating crashes",
       "kicker": "FIRST VENTURES",
       "author_name": "Laura Zuckerman",
       "author_title": "",
       "affiliation": "Daytona Beach News-Journal",
       "full_text": "I had downloaded 1997 data from the U.S. Coast Guard and was leisurely winding my way toward a package on recreational-boat crashes when I learned that Florida was within weeks of releasing a report on boat crashes based on 1998 figures.\n\nThe law enforcement division within the state's Department of Environmental Protection, in politicized fashion, wanted the release of the data to coincide with the March opening of the 1999 Florida legislature. Knowing that we wanted to go to press with the most current numbers, I decided to sacrifice my ongoing analysis of Coast Guard data in exchange for a daily, 20-25 inch story.\n\nNice idea, but the state agency wasn't ready for action. DEP officials raised several objections - some more legitimate than others - to my request for electronic information. First, they hadn't finished entering the data. Second, they received regular calls from other newspapers lobbying for the same information. Third, it would steal the thunder from their water-safety presentation to the legislators.\n\nThe information was preliminary, so I told the agency that I would emphasize that fact in the story and in any graphics we chose to run.\n\nI was aware we were taking some risks, but, hey, we're journalists, right? We wouldn't shy away from a spot news story, such as covering an accident at the scene, because we didn't have all the information we needed by press time.\n\nTwo timetables\n\nI began negotiating for data the week of Feb. 8. The spokeswoman for DEP tried to persuade me to accept just a few pieces of 1998 data, including the number of boat crashes and boat-related fatalities in our county. Excluded were statewide figures, safety information and crashes by waterway.\n\nI knew we couldn't compare apples to apples nationwide for 1998 but could for past years, based on the Coast Guard data. Nevertheless, I wanted a relatively complete picture of Florida and our coverage area. After several additional discussions with DEP personnel, I faxed them an EFOIA so they would have in writing the scope of my request and why it was necessary to release the information.\n\nDEP insisted it would take ages for the data-processing center to compile the electronic information. I told them it would take a matter of minutes to copy the database and download it. Clearly, we were both exaggerating, but the point came across: I was impatient to get the figures flowing, and they were just as anxious to slow the process. I didn't want to wait hungrily until the state decided to feed me (and all the other news outlets) information.\n\nSuffice it to say, it was a week of highs and lows, of certain victories and near misses, including negotiating the price from several hundred dollars to less than $100. By the close of Friday, I had nothing. Finally, after additional legwork by the bureau editor, a fellow reporter and the operations editor, the data was e-mailed Feb. 16.\n\nI imported the data into Access that afternoon and spent most of the night analyzing it and piecing it together with information I'd already gleaned from the Coast Guard. By 1 a.m. Feb. 17, the story was finished.\n\nBig sport, few referees\n\nThe national data already had revealed that Florida was No. 1 for recreational-boat crashes, even though it ranked third in the number of registered boats.\n\nWhat I learned from the state data was that crashes and fatalities were on the rise, with more in our county from 1997 to 1998 and a slight climb statewide.\n\nMore interesting, from a public-safety perspective, was that most people who died in recreational-boat crashes drowned and most of the people who drowned weren't wearing life jackets, which are required in Florida only for some watercraft and some ages. Interviews I had conducted suggested it was politically unpopular to propose legislation that would mandate so-called personal flotation devices, even though marine officers said many drowning deaths could have been prevented.\n\nLegislators I contacted didn't want to talk about life vests, but they wanted to talk about everything else related to recreational-boat crashes. Boating is big in Florida; the laws that govern the water are weak by degree.\n\nI also broke the data down by waterway, which showed, perhaps not surprisingly, that the Atlantic Ocean and the Gulf of Mexico led the list of boat crashes last year.\n\nWe ran the story as a Sunday piece. We had the pleasure of hearing it picked up by other print and broadcast media. I had the disappointment of learning, however, when the state released a report weeks later, that my computer-assisted stories are only as good as my data. The state had mistakenly included several fatalities in the recreational data that should have been dumped into the data on commercial vessels. This caused the number of fatalities we reported for 1998 to be slightly high.\n\nSeveral times during the boat-crash venture, I experienced computer triumphs, though I had no idea how I had achieved them. I was equally unsure why other things didn't work with Access, my primary tool, or Excel, a secondary option. I was interested to read in February a story in Newsweek about the struggle by Microsoft's main \"Windows guy,\" who was videotaped, as part of the government's anti-trust suit, struggling to install programs and access the Internet on an IBM machine. According to the story by Steven Levy, the Windows guru stumbled, fell, picked himself up, dusted himself and eventually achieved his goal. I had a similar experience working with the boat-crash data. Computer-assisted reporting is a kind of electronic alchemy with which, through the magic of computers, we try to transmute collections of numbers into relevant, meaningful stories.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "A journalist negotiates with the Florida Department of Environmental Protection to obtain preliminary 1998 recreational boat crash data for a timely news story, overcoming bureaucratic delays and resistance to release the electronic information before the state legislature convenes.",
+      "keywords": [
+        "data",
+        "negotiation",
+        "journalism"
+      ],
+      "topics": [
+        "Public Safety",
+        "Data & Databases",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -320,16 +372,27 @@
       }
     },
     {
+      "id": "1999-may-boat-data",
       "headline": "Boat Data",
       "kicker": "FROM THE DATABASE LIBRARY",
       "author_name": "Dawn Fallik",
       "author_title": "NICAR Staff",
       "affiliation": "NICAR",
       "full_text": "More than 800 people died in more than 8,000 boating accidents in 1997. Many were drunk, most weren't sporting life jackets, and others couldn't swim. Such details about your state's boating accidents are available in the Recreational Boating Database at NICAR for comparison with accidents occurring throughout the nation.\n\nThe database dates back to 1969, which means three decades of boating trends. One trend shows that accidents in personal watercraft, such as jet skis, canoes and kayaks, have skyrocketed in the last five years. As a result, some states now require mandatory training.\n\nThe database consists of four relational tables:\n\nPRIME, which includes the accidents' basic information (date, time, specific location, cause, the water conditions and whether alcohol was involved) when they involve more than $500 in damage and/or an injury requiring more than first aid.\n\nDEAD, which includes information on fatalities, such as the victims' age, cause of death, whether they wore a life jacket and their previous boating experience. This table does not include names and addresses, but fatality reports listing such details are available from state agencies.\n\nINJURY, which includes information similar to that in the \"dead\" table, only for those injured in an accident.\n\nVESSEL, which includes the type of boat involved in the accident and its operator's experience and blood-alcohol content. NICAR recently won a FOIA battle with the U.S. Coast Guard to have the boat registration and hull identification number included. Now reporters can find boat owners by using the separate boat registration database, also available at NICAR.\n\nThe U.S. Coast Guard won't update its national database with 1998 accidents until September. But most state coast-guard agencies have their 1998 databases completed. NICAR can help reporters negotiate through roadblocks thrown up by state agencies, as we did with Boot Camp graduate Laura Zuckerman.\n\nTHE NICAR STAFF HAS CLEANED UP THE BOATING ACCIDENTS DATABASE AND PROVIDED NOTES POINTING OUT SEVERAL DISCREPANCIES, INCLUDING SOME ACCIDENTS THAT ARE IN ONE TABLE BUT DON'T LINK TO ANY OTHER TABLE. DEPENDING ON THE SIZE OF YOUR ORGANIZATION, NICAR OFFERS BOAT-ACCIDENT DATA FOR $60 TO $80 AND THE BOATING REGISTRATION DATA FOR $60 TO $100.\n\nDawn Fallik can be reached by e-mail at dawn@nicar.org",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "The article describes NICAR's Recreational Boating Database, which contains three decades of boating accident data with four relational tables documenting casualties, injuries, vessel information, and accident details. The database reveals increasing personal watercraft accidents and is available to journalists for analysis of boating trends and safety factors across states.",
+      "keywords": [
+        "boating",
+        "database",
+        "accidents"
+      ],
+      "topics": [
+        "Public Safety",
+        "Data & Databases",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Recreational Boating Database"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -337,16 +400,27 @@
       }
     },
     {
+      "id": "1999-may-bits-bytes-and-barks",
       "headline": "Bits, Bytes and Barks",
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE and NICAR",
       "full_text": "Bits, Bytes and Barks\n\nNICAR data update\n\nUpdates of the following data sets are now available through NICAR's Data Library:\n\nThe Occupational Safety and Health Administration's enforcement inspection activity data (1972-1998) details inspection reports on accidents, hazardous substance injuries, workplace violations and fines.\nThe 1998 Alcohol Tobacco and Firearms' Firearms Licensee database provides information on licensed gun and explosives dealers.\nThe Center for Disease Control's AIDS Surveillance database (1982-1997) contains cases reported to state and local health departments. To order, call NICAR at (573) 884-7332.\n\nCampaign Finance Workshop\n\nStaff members from IRE's Campaign Finance Information Center will be training journalists on techniques for investigating political contributions at a workshop July 23-25, 1999 in Chicago. For updates on the workshop see wwww.campaignfinance.org/training.html.\n\nIRE Regional Conference\n\nWest-coast subscribers may be interested in the IRE Regional Conference coming up in Los Angeles on September 9-12, 1999. For updates on that conference and information on other IRE and NICAR conferences, see www.ire.org/resources/conferences.\n\nBoston Tipsheets\n\nFor those who could not make it to the National Computer-Assisted Reporting Conference held in Boston this past March, the IRE Resource Center has archived all 90-plus tipsheets from the seminars.\n\nSearch our database at www.ire.org/resourcecenter to see what's offered and to order copies of the tipsheets. You can get a complete set for $175 (that's $285 for nonmembers).\n\nUpcoming Boot Camps\n\nCAR Boot Camps are weeklong, on-campus seminars held at the Missouri School of Journalism in Columbia about five times per year. They start on a Sunday afternoon and continue to Friday afternoon.\n\nBoot Camps give journalists a jumpstart in computer-assisted reporting techniques. They learn how to acquire electronic information, use spreadsheets and databases to analyze the information and to translate that information into high-impact stories.\n\nIn addition, NICAR provides follow-up help when participants return to their news organizations.\n\nFor more information, call IRE and NICAR at (573) 882-2042 or visit the IRE Web site at www.ire.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "IRE and NICAR announce updated data sets including OSHA enforcement records and ATF firearms dealer information, along with upcoming training opportunities including a campaign finance workshop, regional conference, and computer-assisted reporting boot camps for journalists.",
+      "keywords": [
+        "journalism",
+        "training",
+        "data"
+      ],
+      "topics": [
+        "Journalism & Newsroom",
+        "Investigative Methods",
+        "Technology"
+      ],
+      "technologies": [
+        "spreadsheet"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",

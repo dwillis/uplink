@@ -4,15 +4,23 @@
   "month": "May/June",
   "articles": [
     {
+      "id": "2002-mayjune-data-additions",
       "headline": "Data additions",
       "kicker": "Bits & Bytes",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE and NICAR",
       "full_text": "The IRE and NICAR Database Library completed two additions of its government database collection: the Department of Transportation's database of truck inspections and data files from the Census Bureau's Federal Assistance Award Data System (FAADS).\n\nThe truck inspections database includes seven relational tables, covering millions of inspections and violations across the United States. The library offers the data nationwide or by state.\n\nThe FAADS files include tables for each fiscal year, covering grants and other financial assistance, including the recipient and location, plus a description of the program. FAADS files, too, are offered both nationwide or by state.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "IRE and NICAR Database Library expanded its government database collection with two new additions: a Department of Transportation truck inspections database covering millions of inspections and violations, and Census Bureau Federal Assistance Award Data System files providing grants and financial assistance data by fiscal year.",
+      "keywords": [
+        "database",
+        "government",
+        "data"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Investigative Methods"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -21,20 +29,27 @@
       }
     },
     {
+      "id": "2002-mayjune-data-updates",
       "headline": "Data updates",
       "kicker": "Bits & Bytes",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE and NICAR",
       "full_text": "Data updates:\n\nThe IRE and NICAR Database Library recently updated the following databases:\n\nBoating accidents\n\nThe U.S. Recreational Boat Accident Database includes 7,740 accidents in 2000, obtained in April from the U.S. Coast Guard. The database consists of four relational tables containing data on each accident. Details for each accident include when and where the accident occurred, its causes and details of deaths or injuries. Those purchasing the database from the Database Library will also receive data files covering 1969 through 1999.\n\nAIDS\n\nThe AIDS Public Information Data Set contains information about AIDS cases reported to state and local health departments since 1981. These agencies share this information with the Centers for Disease Control. The data set includes each AIDS patient and summary information by state, metropolitan area, mode of exposure to HIV, sex, race/ethnicity, age, vital status and case definition category.\n\nSDR\n\nService Difficulty Reports consist of maintenance incidents collected by the Federal Aviation Administration for the purpose of tracking repair problems with private, commercial and military aircraft and aircraft components. The data is reported by tail number and aircraft serial number, so it is possible to trace the maintenance history of a particular airplane with this database.\n\nContact information\n\nTo find out more about these or other databases, visit the Web page www.ire.org/datalibrary/ or call 573-884-7711. To suggest articles for Uplink, send your e-mail to uplink@nicar.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "The IRE and NICAR Database Library updated three key databases: a U.S. Recreational Boat Accident Database with 7,740 accidents from 2000, an AIDS Public Information Data Set tracking cases since 1981, and Federal Aviation Administration Service Difficulty Reports for aircraft maintenance incidents. These databases are available for purchase with historical data and detailed information accessible by various parameters.",
+      "keywords": [
+        "databases",
+        "accidents",
+        "aircraft"
+      ],
+      "topics": [
+        "Data & Databases"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -60,7 +75,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -146,16 +161,26 @@
       }
     },
     {
+      "id": "2002-mayjune-for-more-information",
       "headline": "For more information",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE",
       "full_text": "The IRE Journal May-June 2002 edition offers detailed articles about consumer affairs reporting.\n\nResources\n\nTipsheets and stories from the IRE Resource Center can assist journalists working on similar stories.\n\nStory #9182 Inside Edition (New York) shows how the swimming pool industry's own minimum standards do not prevent paralyzing injuries when an adult dives from a diving board into a backyard swimming pool\n\nTipsheet #1122\n\nThis tipsheet, by Arnold Diaz of ABC News 20/20, lists sources and Internet addresses for consumer groups, medical sites, journalists' tools, and consumer law and government agencies.\n\nTo order, call 573-882-3364 or go to www.ire.org/resourcecenter and search with the keywords \"consumer affairs.\"",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "The IRE Journal May-June 2002 edition features articles on consumer affairs reporting, including a story about swimming pool safety standards and diving board injuries, plus a tipsheet with resources for consumer reporting.",
+      "keywords": [
+        "consumer",
+        "reporting",
+        "safety"
+      ],
+      "topics": [
+        "Journalism & Newsroom"
+      ],
+      "technologies": [
+        "Internet",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -163,15 +188,22 @@
       }
     },
     {
+      "id": "2002-mayjune-ordering-data",
       "headline": "Ordering data",
       "kicker": "",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "Ordering data\n\nThe U.S. Consumer Product Safety Commission (CPSC) databases are available from:\n\nU.S. Consumer Product Safety Commission Clearinghouse, Room 504\nWashington, D.C. 20207\nTelephone: 301-504-0424\nFax: 301-504-0025",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "The U.S. Consumer Product Safety Commission provides access to databases through their Washington D.C. clearinghouse office, offering data requests via phone and fax contact methods.",
+      "keywords": [
+        "CPSC",
+        "databases",
+        "safety"
+      ],
+      "topics": [
+        "Data & Databases"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -209,16 +241,26 @@
       }
     },
     {
+      "id": "2002-mayjune-stories",
       "headline": "Stories",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE",
       "full_text": "The stories mentioned in this edition of Uplink will soon be available from the IRE Resource Center. Search the story database at www.ire.org/resourcecenter for order numbers. Call 573-882-3364 to order these and other investigative stories.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This notice informs readers that stories from the Uplink edition will be available through the IRE Resource Center, with instructions on how to search the database and order investigative stories.",
+      "keywords": [
+        "IRE",
+        "stories",
+        "Resource"
+      ],
+      "topics": [
+        "Journalism & Newsroom"
+      ],
+      "technologies": [
+        "Internet",
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -226,16 +268,25 @@
       }
     },
     {
+      "id": "2002-mayjune-databases",
       "headline": "Databases",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE and NICAR",
       "full_text": "To view the list of databases available at the IRE and NICAR Data Library, view the Web site www.ire.org/datalibrary From this page, you can also download an order form. The library's telephone number is 573-884-7711.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "The article provides information about accessing the IRE and NICAR Data Library, including how to view available databases on their website, download an order form, and contact them by phone.",
+      "keywords": [
+        "database",
+        "library",
+        "IRE"
+      ],
+      "topics": [
+        "Data & Databases"
+      ],
+      "technologies": [
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -269,16 +320,27 @@
       }
     },
     {
+      "id": "2002-mayjune-cautionary-notes-about-sf3-data",
       "headline": "Cautionary notes about SF3 data",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "Cautionary notes about SF3 data\n\n1. This data comes from the census long form, which about one household in six fills out. If the school enrollment question isn't answered despite the best efforts of census-takers, the Census Bureau will use rules it has tested to fill in the database on known characteristics of the household and its neighborhood. To see what percentage of any area you're studying has this imputed data for this question, see table P110.\n2. Because this data comes from a survey, each number has a little cloud of uncertainty around it, just like an opinion poll. We usually call these \"error margins.\" The smaller the geographical area you're studying, the bigger the cloud is relative to the totals. Make sure you're not overstating what the data says by understanding that error margin. Use the SF3 documentation to compute the applicable margin, or get help from a local statistics professor.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "Census SF3 school enrollment data comes from surveys with built-in imputation and statistical error margins that increase for smaller geographic areas, requiring careful interpretation to avoid overstating results.",
+      "keywords": [
+        "census",
+        "imputation",
+        "uncertainty"
+      ],
+      "topics": [
+        "Demographics & Census",
+        "Data & Databases",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "SF3"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -292,12 +354,12 @@
       "author_name": "Tom Torok",
       "author_title": "Computer-Assisted Reporting Developer",
       "affiliation": "The New York Times",
-      "full_text": "The New York Times taxed traditional reporting tools to the limit shortly after the first plane slammed into the World Trade Center.\n\nWithin 24 hours, more than 600 files of story notes accumulated in the newsroom's Atex computer system metro queue. There were more related files in the foreign, national and business queues. Searching for any snippet of information became increasingly difficult and slow as torrents of information poured in.\n\nSome reporters tried other means of organization. One started a spreadsheet to track suspects that soon grew to monstrous proportions. The spreadsheet was difficult to read and almost impossible to print. Attempts to share the spreadsheet over the network compounded the unwieldiness.\n\nA terrorism team was assembled and editors had trouble tracking more than 80 reporters and their assignments, phone numbers and e-mail addresses.\n\nI didn't know it at the time, but I had an intranet ready for a story of the magnitude of Sept. 11.\n\nManaging the information\n\nA web application to search the accumulating notes was ready the next morning.\n\nA virtual online newsroom began to take shape by the second afternoon, with applications that allowed lightning-fast searches of accumulated notes, suspects, reporters, phone numbers- anything that involved Sept. 11. Reporters and editors could add or update information whenever they wanted, from wherever they wanted.\n\nThe intranet within an intranet wasn't always the perfect tool - no such tool exists for what had happened - but it did help significantly in managing information.\n\nIn all, about 20 pages were created to deal with the coverage. But with the exception of one of those 20 pages, I either already had similar pages that could be modified to suit the task or had a program ready to write the code needed.\n\nEvery \"borrowed\" Web page needed tinkering - some needed extensive rewrites - but anything I had on hand was better than starting from scratch. And what I had on hand was a virtual newsroom waiting for a project.\n\nMany of the pages were written for coverage of the 2000 national party conventions, where they were never used. The Sept. 11 pages were better received than the convention pages. In the first two months, the newsroom was calling up those related pages between 2,200 and 2,600 times a day.\n\nPages for preparation\n\nRather than enumerate which pages the Times used for Sept. 11 coverage, let's concentrate on pages that you should have ready for the next breaking story or project, be it big or small. To start, you want to prepare four pages to display information:\n\n1. A news-brief or announcements page on which information important to the project can be posted.\n2. A whereabouts page that will allow anyone involved in the project to find reporters, editors and assignments quickly.\n3. A text-search page to search collected text or HTML documents related to the project.\n4. An events page to track events related the project, such as press conferences or meetings.\n\nBefore you create a monster, ask yourself some questions about these pages.\n\nWho will keep them current? Who can add breaking information? Who can delete information? Who can edit embarrassing typos? If all answers point to you, you're heading for trouble before you start.\n\nTake a look around the newsroom. A good look. Is there anyone who can edit a Web page while you're sleeping, on vacation or on deadline? Probably not.\n\nAs important as you are to your newsroom's computer-assisted reporting efforts, you are not indispensable. In fact, you will become a bottleneck if your intranet cannot be brought up to date without you. Talented writers and news gatherers surround you. Why not marshal their talents to help? Probably all but two people in your newsroom can type into a Web input box. (The other two can't do anything with computers. Accept that and get on with life.)\n\nTo bring more hands into the process, try following a few guidelines that will help keep your intranet current:\n\nGuideline 1. Do not post anything on your intranet unless there is some mechanism (or persons in addition to yourself) in place to keep the information current.\nGuideline 2. Whenever possible, construct information pages so they are fully and easily editable by any persons you choose at anytime they choose.\nWe're taking it as a given that no one else in your newsroom knows HTML, so we've got to add a few more guidelines to make 1 and 2 practical:\nGuideline 3. Use databases to drive virtually all of your content that is not archived text.\nGuideline 4. Use interactive templates to display the contents of the databases.\n\nWith these guidelines in mind, you'll need one more page in your basic package to allow selected users to upload new text files for your text search page. You'll also need at least three more pages to make the announcements, whereabouts and events pages fully editable on the Web. The interactive templates for the latter tasks are complicated, tedious to build and difficult to debug. In that light, consider another guideline:\n\nGuideline 5. Use one or more programs to create the code to display database content and/or to make database content fully editable on the Web.\n\nSuch programs would be useful in creating your four basic pages and the pages that are used to edit them. (A quick way to allow others to upload text via the Web is a program called SA-FileUp which you can sample at www.softartisans.com). Code-writing programs also are invaluable for making interactive forms for databases that you are creating on the fly, as we did at the Times for victims, suspects, detainees and chronologies.\n\nChoosing the software\n\nThere are a variety of excellent ways to serve up the pages and the data. Software and hardware have evolved to the point where communications between Web pages and databases are so robust that even pages with multiple complicated queries will work every time.\n\nIf at all possible, I would avoid using a desktop application, such as Microsoft Access or FoxPro, as database servers. They'll work in low-volume situations, but they will not match the performance and ease of administration of a dedicated database server, such as Microsoft SQL Server, Oracle or MySQL (which is free).\n\nMany professionals at high-volume Web sites prefer Web servers that operate in Unix/Linux-like environments, but most newsrooms are using either Cold Fusion or Microsoft Internet Information Server (or both) for their intranets because of relative ease of use in a PC environment. Vastly improved versions of FileMaker Pro also are gaining popularity in both PC and Macintosh environments.\n\nCold Fusion and FileMaker Pro have the shortest learning curves. Cold Fusion has been used to create excellent interactive sites at The Seattle Times, the St. Paul Pioneer Press and elsewhere. Server versions start at about $1,300. FileMaker starts at about $1,000 for server versions.\n\nIf you have Windows 2000 Professional, you have enough free software to start a small intranet (10 concurrent users) with text-searching capabilities.\n\nThe learning curve can be quite steep to use Active Server Pages, the programmable pages used with Microsoft's Web server. Some journalists with little or no programming skills have had success creating interactive pages with Microsoft's FrontPage, which is packaged with premium versions of Microsoft Office.\n\nI've written Web-based applications that will create Active Server Pages for database searching and database editing (updates, deletes, additions as well as searches). I've also modified Microsoft's sample text-searching pages so they can be quickly deployed in your newsroom. (These are available at: www.nicar.org/techtips.html.)\n\nWhichever platform you choose to host your intranet, you should immediately create a package of the pages recommended here and then, make two copies. While making the copies, take extensive notes in a text document that details which changes are needed to create new packages. That way, you'll be ready for two new projects immediately and you will be able to deal with any new projects that follow.\n\nTom Torok can be reached by email at tomtorok@nytimes.com",
-      "summary": "Tom Torok describes how The New York Times used an intranet to manage information after September 11 and provides guidelines for building newsroom tools that allow for decentralized updates.",
+      "full_text": "The New York Times taxed traditional reporting tools to the limit shortly after the first plane slammed into the World Trade Center.\n\nWithin 24 hours, more than 600 files of story notes accumulated in the newsroom's Atex computer system metro queue. There were more related files in the foreign, national and business queues. Searching for any snippet of information became increasingly difficult and slow as torrents of information poured in.\n\nSome reporters tried other means of organization. One started a spreadsheet to track suspects that soon grew to monstrous proportions. The spreadsheet was difficult to read and almost impossible to print. Attempts to share the spreadsheet over the network compounded the unwieldiness.\n\nA terrorism team was assembled and editors had trouble tracking more than 80 reporters and their assignments, phone numbers and e-mail addresses.\n\nI didn't know it at the time, but I had an intranet ready for a story of the magnitude of Sept. 11.\n\nManaging the information\n\nA web application to search the accumulating notes was ready the next morning.\n\nA virtual online newsroom began to take shape by the second afternoon, with applications that allowed lightning-fast searches of accumulated notes, suspects, reporters, phone numbers\u2014anything that involved Sept. 11. Reporters and editors could add or update information whenever they wanted, from wherever they wanted.\n\nThe intranet within an intranet wasn't always the perfect tool - no such tool exists for what had happened - but it did help significantly in managing information.\n\nIn all, about 20 pages were created to deal with the coverage. But with the exception of one of those 20 pages, I either already had similar pages that could be modified to suit the task or had a program ready to write the code needed.\n\nThe New York Times Terrorism Coverage\n\nTIMES PAST NYT NAVIGATOR EWERDOM HOME THINGS ON WEB WE DISPAPER CO. NYTGO INSITE\n\n587 Crash Area\n\nAtex Plane Queues Deadlines Events Find Things Home AP Terror Victims Your Profile New Profile\n\nSearch Old Terrorism Briefs: Submit Home Edit Terrorism Team Briefs Add File to Archive Search Archive I Team-member Whereabouts Add Member from Staff Bulletin Board Post to Bulletin Board Chronologies I Detainees List Hijackers, Suspects and Key Figures Search Hijackers, Suspects and Key Figures Monday, April 15\n\nNewsroom Staff Metro Sources Useful Data Cost Center Lookup NYT Terror Victims BizDay Contacts Build Victims\n\nThe [British] Ministry of Defence has placed a step-by-step guide on how to build an atomic bomb in the Public Record Office for anybody to see, The [London] Daily Telegraph It has also released a file describing various ways in which such a bomb could be smuggled into the country. There are complete cross-sections, precise measurements and full details of the materials used for all the components of the first British bomb, including the two key parts: the plutonium core and the initiator that sets off the chain reaction causing the blast. The plans, seen by The Telegraph and available to anybody of any nationality, are contained in files released over the past five years. They would enable a terrorist to make an atomic bomb without difficulty, according to an engineer.\n\nEvery \"borrowed\" Web page needed tinkering - some needed extensive rewrites - but anything I had on hand was better than starting from scratch. And what I had on hand was a virtual newsroom waiting for a project.\n\nMany of the pages were written for coverage of the 2000 national party conventions, where they were never used. The Sept. 11 pages were better received than the convention pages. In the first two months, the newsroom was calling up those related pages between 2,200 and 2,600 times a day.\n\nPages for preparation\n\nRather than enumerate which pages the Times used for Sept. 11 coverage, let's concentrate on pages that you should have ready for the next breaking story or project, be it big or small. To start, you want to prepare four pages to display information:\n\n1. A news-brief or announcements page on which information important to the project can be posted.\n2. A whereabouts page that will allow anyone involved in the project to find reporters, editors and assignments quickly.\n3. A text-search page to search collected text or HTML documents related to the project.\n4. An events page to track events related the project, such as press conferences or meetings.\n\nBefore you create a monster, ask yourself some questions about these pages.\n\nWho will keep them current? Who can add breaking information? Who can delete information? Who can edit embarrassing typos? If all answers point to you, you're heading for trouble before you start.\n\nTake a look around the newsroom. A good look. Is there anyone who can edit a Web page while you're sleeping, on vacation or on deadline? Probably not.\n\nAs important as you are to your newsroom's computer-assisted reporting efforts, you are not indispensable. In fact, you will become a bottleneck if your intranet cannot be brought up to date without you. Talented writers and news gatherers surround you. Why not marshal their talents to help? Probably all but two people in your newsroom can type into a Web input box. (The other two can't do anything with computers. Accept that and get on with life.)\n\nCode-writing programs also are invaluable for making interactive forms for databases\n\nTo bring more hands into the process, try following a few guidelines that will help keep your intranet current:\n\nGuideline 1. Do not post anything on your intranet unless there is some mechanism (or persons in addition to yourself) in place to keep the information current.\nGuideline 2. Whenever possible, construct information pages so they are fully and easily editable by any persons you choose at anytime they choose.\nWe're taking it as a given that no one else in your newsroom knows HTML, so we've got to add a few more guidelines to make 1 and 2 practical:\nGuideline 3. Use databases to drive virtually all of your content that is not archived text.\nGuideline 4. Use interactive templates to display the contents of the databases.\n\nWith these guidelines in mind, you'll need one more page in your basic package to allow selected users to upload new text files for your text search page. You'll also need at least three more pages to make the announcements, whereabouts and events pages fully editable on the Web. The interactive templates for the latter tasks are complicated, tedious to build and difficult to debug. In that light, consider another guideline:\n\nGuideline 5. Use one or more programs to create the code to display database content and/or to make database content fully editable on the Web.\n\nSuch programs would be useful in creating your four basic pages and the pages that are used to edit them. (A quick way to allow others to upload text via the Web is a program called SA-FileUp which you can sample at www.softartisans.com). Code-writing programs also are invaluable for making interactive forms for databases that you are creating on the fly, as we did at the Times for victims, suspects, detainees and chronologies.\n\nChoosing the software\n\nThere are a variety of excellent ways to serve up the pages and the data. Software and hardware have evolved to the point where communications between Web pages and databases are so robust that even pages with multiple complicated queries will work every time.\n\nIf at all possible, I would avoid using a desktop application, such as Microsoft Access or FoxPro, as database servers. They'll work in low-volume situations, but they will not match the performance and ease of administration of a dedicated database server, such as Microsoft SQL Server, Oracle or MySQL (which is free).\n\nMany professionals at high-volume Web sites prefer Web servers that operate in Unix/Linux-like environments, but most newsrooms are using either Cold Fusion or Microsoft Internet Information Server (or both) for their intranets because of relative ease of use in a PC environment. Vastly improved versions of FileMaker Pro also are gaining popularity in both PC and Macintosh environments.\n\nCold Fusion and FileMaker Pro have the shortest learning curves. Cold Fusion has been used to create excellent interactive sites at The Seattle Times, the St. Paul Pioneer Press and elsewhere. Server versions start at about $1,300. FileMaker starts at about $1,000 for server versions.\n\nIf you have Windows 2000 Professional, you have enough free software to start a small intranet (10 concurrent users) with text-searching capabilities.\n\nThe learning curve can be quite steep to use Active Server Pages, the programmable pages used with Microsoft's Web server. Some journalists with little or no programming skills have had success creating interactive pages with Microsoft's FrontPage, which is packaged with premium versions of Microsoft Office.\n\nI've written Web-based applications that will create Active Server Pages for database searching and database editing (updates, deletes, additions as well as searches). I've also modified Microsoft's sample text-searching pages so they can be quickly deployed in your newsroom. (These are available at: www.nicar.org/techtips.html.)\n\nWhichever platform you choose to host your intranet, you should immediately create a package of the pages recommended here and then, make two copies. While making the copies, take extensive notes in a text document that details which changes are needed to create new packages. That way, you'll be ready for two new projects immediately and you will be able to deal with any new projects that follow.\n\nTom Torok can be reached by email at tomtorok@nytimes.com",
+      "summary": "The New York Times rapidly developed web-based intranet tools to manage the overwhelming flow of information and coordination challenges following the September 11 attacks, creating a virtual newsroom that enabled editors and reporters to search, share, and update information in real-time.",
       "keywords": [
+        "September",
         "intranet",
-        "breaking news",
-        "management"
+        "newsroom"
       ],
       "topics": [
         "Journalism & Newsroom",
@@ -305,9 +367,153 @@
         "Investigative Methods"
       ],
       "technologies": [
+        "Intranet",
+        "Web application",
         "Atex",
-        "World Wide Web",
-        "HTML",
+        "spreadsheet"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": true
+      }
+    },
+    {
+      "id": "2002-mayjune-measuring-your-local-economy",
+      "headline": "Measuring your local economy",
+      "kicker": "SPOTLIGHT: NICAR IN PHILADELPHIA",
+      "author_name": "John Byczkowski",
+      "author_title": "Staff Writer",
+      "affiliation": "The Cincinnati Enquirer",
+      "full_text": "Measuring your local economy\n\nBy John Byczkowski, The Cincinnati Enquirer\n\nYour editor asks, \"How's the local economy?\" What your editor probably means is \"Is the local economy expanding, standing still or contracting? Is business in a mood to expand? Are consumers in a mood to spend?\"\n\nYou'll find that there's actually a fair amount of data out there about local economic activity. The challenge is whittling it down to a manageable number of key indicators that you can obtain reliably, and then track regularly.\n\nThese nine indicators should be obtainable on a monthly basis for just about anywhere in the country:\n\nEmployment - total non-agricultural wage and salary, manufacturing, new unemployment claims\n\nConstruction - new home starts (number of starts, rather than dollar value), nonresidential construction (dollar value of building permits)\n\nSpending - retail sales\n\nProduction - average weekly hours, manufacturing, industrial electricity sales\n\nGetting the data\n\nEmployment data: The pace of job growth is probably the best economic-health indicator, not to mention consumer confidence. Consumers don't spend if they don't feel secure in their jobs. Start at www.bls.gov/data/home.htm. This is the gateway to the huge stores of data at the Bureau of Labor Statistics, U.S. Department of Labor. You'll be able to get data - in some cases down to the county level - stretching back as far as the 1940s. Focus on this section: \"State and Area Employment, Hours, and Earnings.\" You'll find numbers on total employment, manufacturing employment and average work week. That will help you get the historical databases set up, but new data - as it's issued - will come from your state's agency that collects labor market information. Ask for a schedule of release dates and ask what other data are collected. Talk to an expert before you use data older than 1990.\n\nThe pace of job growth is probably the best economic-health indicator, not to mention consumer confidence.\n\nNew unemployment claims: One of the few \"leading\" indicators you'll get on a local level. Check with your state's employment agency and ask about unemployment compensation data. Many states can provide this data weekly. It's unlikely that the data will be totaled for your Metropolitan Statistical Area, so you may have to add it up yourself.\nThe data typically report how many people file claims at particular offices, but keep in mind also that many states are switching to telephone reporting systems, so try to find data on the people who file claims by phone in your area.\nNew home starts: Strong activity means jobs for builders and reflects consumers' willingness to make long-term financial commitments. Check with your local homebuilders association. A state agency might also provide this.\n\nCommercial (nonresidential) construction: Activity here means jobs for construction workers and reflects the willingness of business to invest and expand. The F.W. Dodge division of the McGraw-Hill Construction Information Group is the main source of data on construction activity. The division issues press releases monthly with construction totals for nonresidential construction. That includes manufacturing, commercial, education and medical buildings.\nOne caveat: The totals in the press releases are preliminary and you don't get the final number until the next year. The revisions can be as much as 50 percent, but this is the best available data. Contact F.W. Dodge PR at 212-904-2439, or Bob Murray, VP economic affairs, 781-860-6623.\nRetail sales: The U.S. Commerce Department used to provide these figures but stopped doing that around 1996. If you have a local sales tax, you might be able to get those collections from your state's taxation department or local government.\nIndustrial electricity sales. This reflects the level of manufacturing activity in your area. Ask your local electrical utility if they'd provide this for you. My local utility folks used to provide me with the figure in kilowatt hours, but today they provide an index so they don't have to disclose Kwh. They can also break this down by type of industry.\n\nUsing the data\n\nChart it. You'll understand it better if you visualize it.\nRun comparisons. Keep in mind almost all the data you get will not be seasonally adjusted. That means you can't really compare February's numbers to January's; you have to compare them to February a year ago.\n\nCalculate change both as percentage change and nominal change. Data will be clearer to the reader. When writing, you say the economy created 10,000 new jobs rather than say the number of jobs grew 2 percent.\n\nCalculate year-to-year change. Run a 12-month moving average and chart it against the main data line. This will smooth out seasonal changes and allow you to see trends.\nCalculate a year-to-date total and change from a year earlier. This is helpful with indicators that are cumulative, such as construction or unemployment claims. Be mindful of revisions in the data. Labor data is revised every March for the previous two years. As mentioned above, the construction data can be substantially revised.\n\nAnalysis of the data\n\nAnalysis is tough for a lot of reasons. If you're collecting data for March, you'll have some in April but you won't have all of it until the end of May. Also, it's sometimes tough to know exactly what these indicators are indicating.\n\nAll this makes it difficult, for instance, to build a local economic index. Think your readers will be interested in June to see your March index?\n\nInstead, the data is a conversation starter. The best you can do is eyeball it, get a sense of where things are going and who's most affected and begin your reporting.\n\nJohn Byczkowski can be reached by e-mail at johnb@enquirer.com",
+      "summary": "This article provides a practical guide for journalists to track local economic health through nine key monthly indicators including employment, construction, spending, and production metrics, with detailed instructions on how to obtain reliable data from government sources like the Bureau of Labor Statistics.",
+      "keywords": [
+        "economy",
+        "indicators",
+        "employment"
+      ],
+      "topics": [
+        "Business & Economy",
+        "Data & Databases",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Internet",
+        "World Wide Web"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-10-02",
+        "verified": true
+      }
+    },
+    {
+      "id": "2002-mayjune-other-data-measuring-local-economy",
+      "headline": "Other data measuring local economy",
+      "kicker": "readme.txt",
+      "author_name": "",
+      "author_title": "",
+      "affiliation": "",
+      "full_text": "Other data measuring local economy\n\n1. The unemployment rate While it's less important than the rate at which the number of jobs is growing (or not growing), the unemployment rate is still worth knowing. Keep in mind you local rate may not be seasonally adjusted, which means it's no comparable to the national rate A national unadjusted rate is available at http:/ stats.bls.gov.\n2. Browse Census Quickfacts http://quickfacts.census.gov qfd/ for state and county business information.\n3. The Economic Census: Every five years the Census Bureau does an economic census, and it gives a great picture o business in your area. Trouble is the last one was 1997. The next one will be done this December, and the data will be released starting in 2004.\n4. Read the Beige Book. It's a the Federal Reserve Web site\n5. Bureau of Economic Analysis: www.bea.doc.gov. There's a \"State and Local Area Data\" section, and check for more data under \"Publications.\"\n6. Commercial real estate: Somebody in your area is tracking commercial and industrial properties, watching vacancy rates and rents. Most surveys of this type are done quarterly.\n7. Notices of big layoffs: Your state should be able to provide these to you. Are big layoffs increasing in your area?\n8. Manpower survey: A quarterly survey of company hiring plans. Contact Manpower in Milwaukee at 414-961-1000.\n9. Economic Cycle Research Institute: 212-557-7788 and talk to Anirvan Banerji, director of research (ext. 11), or Julienne Kim, publications manager (ext. 10). Alternatively, go to www.businesscycle.com. This used to be part of Columbia University and pioneered leading indicators.\n\nwww.federalreserve.gov under \"Monetary Policy.\" You'll get story ideas about current economic conditions in your region.",
+      "summary": "This article provides journalists with nine key data sources and resources for tracking and reporting on local economic conditions, including unemployment rates, census data, federal reserve reports, and commercial real estate surveys.",
+      "keywords": [
+        "economy",
+        "data",
+        "unemployment"
+      ],
+      "topics": [
+        "Business & Economy",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "Internet",
+        "World Wide Web"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-10-02",
+        "verified": true
+      }
+    },
+    {
+      "id": "2002-mayjune-plotting-race-by-population",
+      "headline": "Plotting race by population",
+      "kicker": "MAPPING IT OUT",
+      "author_name": "",
+      "author_title": "",
+      "affiliation": "",
+      "full_text": "Census 2000 provided journalists a once-in-a-decade opportunity to explore racial population patterns in their communities. Using geographic information systems (GIS) and census data, journalists across the country mapped the population patterns of blacks and whites, looking for segregation and migration. As you can see from the examples on these pages, journalists took different approaches in their mapping, but all found interesting stories.\n\n'Cost of Segregation'\n\nGordon Trowbridge of The Detroit News created two dot-density maps of the Detroit metropolitan area to explore segregation between blacks and whites in 2000 for a special report, \"The Cost of Segregation.\" (See the report at http://pc99.detnews.com/specialreports/index.hbs) Trowbridge used ArcView to plot each race on the separate maps, with one dot representing 100 people inside a census tract. (See Map 1 for white and Map 2 for black). The juxtaposition of these two maps - later dressed up for print - clearly showed readers the high segregation in the city of Detroit. Trowbridge says that the maps were useful internally in helping editors understand the severity of segregation.\n\nTrends in 'tipping'\n\nJeff Hansen of the Birmingham (Ala.) News, used ArcView data to examine \"tipping\" - shifts of 20 percent or more in the percentage of black or white population. Hansen's map (Map 3) here shows the city of Birmingham as a black outline and the tipped city block groups as white. The block groups outside the city that tipped are shown as gray. Digging deeper into the data, Hansen found that about one in 11 people in Alabama live in an area that saw a steep racial change during the 1990s. The mapping also led Hansen to two interesting trends: First, middle-class black families moving out of older, smaller homes, to larger, new homes on the city's east side. Second, surges in white population in former rural black areas where subdivisions had since sprouted.\n\nTracking racial shifts\n\nTim Henderson, a database editor at the Miami Herald, looked at black population shifts a little differently. He used ArcView to map the places in Dade and Broward counties where blacks had left during the 1990s and where they went. (See Map 4) After some trial and error, Henderson settled on these definitions for shading the map: Places that had been at least 20 percent black in 1990 and lost 10 percent or more of its population during the decade was shaded as \"left.\" Places where the population increased by 10 percentage points during the decade were shaded as \"went.\" The resulting ArcView layout, Henderson says, shows that blacks tended to move out of the older, inner-city neighborhoods of northwest Miami and neighboring Liberty City and into the more suburban areas in northern Miami-Dade County and southern Broward County.",
+      "summary": "Journalists used Census 2000 data and geographic information systems to map racial population patterns, segregation, and migration trends in their communities, with examples from Detroit, Birmingham, and Miami newspapers revealing significant demographic shifts.",
+      "keywords": [
+        "Census",
+        "mapping",
+        "segregation"
+      ],
+      "topics": [
+        "Demographics & Census",
+        "Investigative Methods",
+        "Technology"
+      ],
+      "technologies": [
+        "GIS",
+        "ArcView"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-10-02",
+        "verified": true
+      }
+    },
+    {
+      "id": "2002-mayjune-gunning-for-safety",
+      "headline": "Gunning for safety",
+      "kicker": "POLICE SHOOTINGS",
+      "author_name": "Brian D. Crecente and Sarah Huntley",
+      "author_title": "reporters",
+      "affiliation": "Rocky Mountain News",
+      "full_text": "When the Denver Police Department landed on The Washington Post's national 10 worst list for police shooting fatality rates, department officials were outraged.\n\nThey said the numbers weren't a fair comparison and painted a picture of the department that wasn't true.\n\nA three-month investigation by the Rocky Mountain News found, that while the fatality rates could indeed be construed as misleading, the department's system for tracking police-involved shootings is a secretive and outdated process that is protected by police unions, the department's top brass and city hall.\n\nThe search for data started at the Denver's District Attorney's Office.\n\nThe legwork\n\nThe district attorney reviews all police shootings that result in significant injury or death to determine whether the officer should be charged with a crime. After making a determination about whether to prosecute, the district attorney's office issues a lengthy and detailed decision letter.\n\nWhen the letter is released, so are the investigative files. The files, which include police reports, written statements and videotaped accounts given by officers and witnesses, were a data gold mine.\n\nWe requested all of the decision letters going back to 1990 and then spent the next month poring over the letters, making notes and highlighting relevant information.\n\nWe decided early on to let the data dictate what stories we would be writing, so we created a basic Access database and frequently modifying it to meet our emerging needs.\n\nTailoring a database\n\nThe first database we created had fields for the basics about the incident, the person who was shot and details on up to six officers.\n\nAfter reading a half-dozen reports, we decided to add a few yes/no checkboxes to the database. We wanted to know how many of those shot were on drugs or drunk when the shooting happened and how many showed signs of possible mental illness. We created other checkboxes to denote when an officer had a gun pointed or fired at him and if the officer or a civilian felt the person shot threatened them.\n\nAll of this data, while open to interpretation, came directly from the decision letters. The only exception to that rule was a yes/no box created to show if we thought the shooting was questionable. We used that to help highlight the cases that we needed to go back and re-read and eventually pull the entire case files for.\n\nAs we went through the data, we also decided to create fields for a description of the civilian's weapon and later a generic description for the weapon. So, in time, an unloaded pearl-handled 22-caliber Rohm revolver became a gun.\n\nWe did the same thing for the events leading up to the shooting. Each incident had a brief description of an incident and then a matching field that used a generic version to help us categorize the cases.\n\nThere was some data we entered but never used.\n\nWe included the number of times a person was shot, but after reading through 86 letters decided the information wasn't accurate enough to include. The same held true for the location of the injuries.\n\nQuality control\n\nBy the time the database was complete we had a file that was as wide as it was long, with 86 records each with 76 different fields.\n\nOnce the database was created, we decided to run it by the police department to make sure we had all of the incidents that happened over the past decade.\n\nThe problem was that the department's policy, which leaned heavily on state law, restricts meaningful access to officer discipline.\n\nThe department finally agreed to check our data by comparing our list of every officer we felt was involved in a shooting with their internal affairs records.\n\nOver the next few weeks, we were able to find a handful of missing cases and finally completed an accurate list of officers involved in shootings that the police and we agreed upon.\n\nAt first, department officials provided us only with a numerical breakdown of officers disciplined in connection with shootings, refusing to give us the actual names of the officers or specifics about the cases.\n\nAs we continued to probe, however, we learned that the department had created a spreadsheet of cases reviewed by the Firearms Discharge Review Board, an internal group made up of the department's top officials.\n\nWe had already done extensive research on the discharge review board and determined it would play a major part in our stories. The board is supposed to review every police shooting, including those that do not result in any injuries, and come to a conclusion about whether an officer followed departmental policy. Our study had found that the board rarely conducted any additional independent investigation.\n\nThe department faxed over a complete list of every officer involved in a shooting, whether the officer was disciplined and the discipline received. The list didn't include names of officers, but did have the dates the incident happened and a brief description of each incident.\n\nAfter a little cajoling, officials agreed to e-mail the list over as an Excel file. We converted it to an Access database and then cross-referenced the data using the date.\n\nFinally we went through each case individually and double-checked that the descriptions matched.\n\nWith the help of staff writer Peggy Lowe, we published seven articles in a two-day series.\n\nThe results are in\n\nOur analysis found:\n\nFrom 1990 to 2000, Denver police shot 91 people, killing 35. The city has paid nearly $3.7 million to settle lawsuits and claims filed by the injured and the families of the dead.\n\nOf the 126 officers who shot people, five were disciplined. The most serious punishment was a three-day suspension plus a one-day fine. In four of the cases, the officers were penalized not for shooting a person, but for shooting at a car.\n\nMore than a third of the people shot were mentally ill, high on drugs or alcohol or acting irrationally in the moments before officers fired. Only seven survived. Denver police are planning to implement a new crisis intervention program in hopes of lowering these types of shootings in the future.\n\nThe Denver Police Department does not have a comprehensive, computerized method for tracking officers or identifying possible problems. A deputy chief said the current system is a \"hodgepodge\" that relies upon institutional memory and occasional reporting.\n\nThe city's only citizen watchdog group, the Public Safety Review Commission, has failed to bring meaningful oversight to police shootings. The group's advocates say the accountability process is stymied by politics, a lack of funding for full-time investigators and a growing caseload.\n\nCommunity response\n\nWe worked with our online team to put a searchable form of the database up on our Web site and to publish a map that showed the location of every shooting and details of each.\n\nPutting the database online required stripping out some information, renaming fields to better explain what they were supposed to represent and deciding how best to allow readers to search the voluminous information.\n\nThe stories received mixed feedback, with some saying it was time someone took a closer look at law enforcement conduct and others accusing us of pounding on police officers. Interestingly, many of the critics mentioned Sept. 11, as if to suggest that scrutiny of law enforcement was no longer appropriate after the World Trade Center attacks.\n\nThe police department had already started looking into other models for civilian involvement, including the creation of a disciplinary review board that would include two non-police officers. That work continues.",
+      "summary": "The Rocky Mountain News conducted a three-month investigation into the Denver Police Department's police-involved shooting data, revealing that while the department's fatality rate comparison may be misleading, the real issue is a secretive and outdated tracking system protected by police unions and city officials. The investigation detailed their methodology of analyzing 86 decision letters from the district attorney's office dating back to 1990, creating and refining a database to extract and categorize information about incidents, victims, officers, and contextual factors.",
+      "keywords": [
+        "police",
+        "shootings",
+        "investigation"
+      ],
+      "topics": [
+        "Investigative Methods",
+        "Public Safety",
+        "Crime & Justice"
+      ],
+      "technologies": [
+        "Access"
+      ],
+      "provenance": {
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-10-02",
+        "verified": true
+      }
+    },
+    {
+      "id": "2002-mayjune-building-databases-of-sources",
+      "headline": "Building databases of sources",
+      "kicker": "E-PANELS",
+      "author_name": "Jim Hopkins",
+      "author_title": "Entrepreneurs Reporter",
+      "affiliation": "USA Today",
+      "full_text": "It's 7:05 p.m. The deadline for your story about the tumbling stock market is an hour away. At the last minute, your editor wants quotes from \"real people\" - investors whose panic-stricken reaction will add color. Now what?\n\nYou could grab the telephone book and make random calls, hoping to find someone with an articulate, punchy quote.\n\nA better-prepared reporter would turn to a list of investors' names and phone numbers who've already agreed to be called in just such a situation. The list - let's call it a panel - might be scribbled out on paper or kept in a computer file.\n\nBut the best-prepared reporters will turn to what I call an \"e-panel\" - a searchable database of investors' names, phone numbers and other identifying information: Gender. Race. Age. Annual income. Occupation. Investment goals. And perhaps most important, e-mail addresses.\n\nNow technology makes it easier than ever for newspapers and other media to create these sorts of databases, then mine them for trends and other story ideas. Best of all, an e-panel can be built with minimal effort using software such as Excel, already available in many newsrooms.\n\nOf course, e-panels don't have to be limited to stock market investors. Imagine you had a database of teen-agers to ask questions about music, fashion or peer pressure. Other topics: consumers, sports fans, TV viewers, frequent travelers. The sky's the limit.\n\nE-panel on deadline\n\nAs USA Today's entrepreneurs reporter, I couldn't do my job without our Small Business Panel. It comprises 2,100 U.S. companies, with e-mail addresses, phone numbers, annual revenue, location, number of employees and other identifying information - all stored in an Excel spreadsheet.\n\nThe panel was indispensable on Sept. 11, when we were writing stories about the terrorist attacks. I work in our San Francisco bureau. At 8:14 a.m. Pacific time that day, I sent 150 e-mails to companies asking how the tragedy affected them. Within minutes, the first of nearly 50 replies poured into my laptop. They were rich with quotes that I immediately fired off to our lead reporter on the East Coast.\n\nBusiness consultant Anna Bernstein e-mailed from Manhattan: \"If you go out on the street, it's strangely quiet. Business people all over the sidewalks at noon and no one speaking.\" Without our Small Business Panel, I would have spent hours of cold calling to find someone like Bernstein at ground zero. And anyway, phone circuits were tied up; e-mail was the only way I could communicate.\n\nAnother example: For a story about access to venture capital, I needed a half-dozen specific kinds of businesses - very young companies started by women. In the past, I would have called trade groups and other sources for a couple of days. Instead, I searched our Small Business Panel database for all women-led companies open three years or less. That produced a list of 128 firms. I copied their e-mail addresses into a single Microsoft Outlook e-mail form. Then I wrote one e-mail asking the firms if they fit my criteria. I included a deadline for replies, and wham! fired off 128 copies.\n\nThe entire process took less than 15 minutes. Within 24 hours, I had seven perfect replies. And as you can see, by storing the panel in a spreadsheet, I could quickly slice and dice the contents to find companies that were likely matches.\n\nGathering the data\n\nTechnology made it easy to build the Small Business Panel because we used USA Today's print edition and Web site to gather names. A note published in the Money section directed readers to a USA Today Web page with an electronic survey form. Readers filled in e-mail addresses, phone numbers and other information. Responses were saved in a text file that was then easily imported into Excel.\n\nMany newspapers may need to use a more traditional approach - asking readers to complete an in-paper survey form, then mailing it to the newsroom. Information from the forms can then be entered into an Excel or similar database by hand.\n\nTips on how to create your own e-panels:\n\nGet tech advice. Talk to the person who maintains your newspaper's Web site to see if they can build an online survey form.\nPlan ahead. Imagine the kind of stories you hope to draw from your e-panel then reflect that in your in-paper or online survey form. Example: I knew I would be searching the Small Business Panel for manufacturers or retailers, so our form asked people to specify their industry.\n\nJim Hopkins can be reached by e-mail at jhopkins@usatoday.com",
+      "summary": "Journalists can build searchable databases called \"e-panels\" to quickly access contact information and details about sources for timely quotes and stories. These Excel-based tools help reporters efficiently find specific types of interview subjects on deadline, as demonstrated by USA Today's successful use of a Small Business Panel during crisis reporting and investigative journalism.",
+      "keywords": [
+        "e-panels",
+        "databases",
+        "journalism"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Journalism & Newsroom",
+        "Business & Economy"
+      ],
+      "technologies": [
+        "Excel",
+        "Microsoft Outlook",
         "spreadsheet"
       ],
       "provenance": {
@@ -317,101 +523,28 @@
       }
     },
     {
-      "headline": "Measuring your local economy",
-      "kicker": "SPOTLIGHT: NICAR IN PHILADELPHIA",
-      "author_name": "John Byczkowski",
-      "author_title": "",
-      "affiliation": "The Cincinnati Enquirer",
-      "full_text": "Measuring your local economy\n\nBy John Byczkowski, The Cincinnati Enquirer\n\nYour editor asks, \"How's the local economy?\" What your editor probably means is \"Is the local economy expanding, standing still or contracting? Is business in a mood to expand? Are consumers in a mood to spend?\"\n\nYou'll find that there's actually a fair amount of data out there about local economic activity. The challenge is whittling it down to a manageable number of key indicators that you can obtain reliably, and then track regularly.\n\nThese nine indicators should be obtainable on a monthly basis for just about anywhere in the country:\n\nEmployment - total non-agricultural wage and salary, manufacturing, new unemployment claims\n\nConstruction - new home starts (number of starts, rather than dollar value), nonresidential construction (dollar value of building permits)\n\nSpending - retail sales\n\nProduction - average weekly hours, manufacturing, industrial electricity sales\n\nGetting the data\n\nEmployment data: The pace of job growth is probably the best economic-health indicator, not to mention consumer confidence. Consumers don't spend if they don't feel secure in their jobs. Start at www.bls.gov/data/home.htm. This is the gateway to the huge stores of data at the Bureau of Labor Statistics, U.S. Department of Labor. You'll be able to get data - in some cases down to the county level - stretching back as far as the 1940s. Focus on this section: \"State and Area Employment, Hours, and Earnings.\" You'll find numbers on total employment, manufacturing employment and average work week. That will help you get the historical databases set up, but new data - as it's issued - will come from your state's agency that collects labor market information. Ask for a schedule of release dates and ask what other data are collected. Talk to an expert before you use data older than 1990.\n\nThe pace of job growth is probably the best economic-health indicator, not to mention consumer confidence.\n\nNew unemployment claims: One of the few \"leading\" indicators you'll get on a local level. Check with your state's employment agency and ask about unemployment compensation data. Many states can provide this data weekly. It's unlikely that the data will be totaled for your Metropolitan Statistical Area, so you may have to add it up yourself.\nThe data typically report how many people file claims at particular offices, but keep in mind also that many states are switching to telephone reporting systems, so try to find data on the people who file claims by phone in your area.\nNew home starts: Strong activity means jobs for builders and reflects consumers' willingness to make long-term financial commitments. Check with your local homebuilders association. A state agency might also provide this.\n\nCommercial (nonresidential) construction: Activity here means jobs for construction workers and reflects the willingness of business to invest and expand. The F.W. Dodge division of the McGraw-Hill Construction Information Group is the main source of data on construction activity. The division issues press releases monthly with construction totals for nonresidential construction. That includes manufacturing, commercial, education and medical buildings.\nOne caveat: The totals in the press releases are preliminary and you don't get the final number until the next year. The revisions can be as much as 50 percent, but this is the best available data. Contact F.W. Dodge PR at 212-904-2439, or Bob Murray, VP economic affairs, 781-860-6623.\nRetail sales: The U.S. Commerce Department used to provide these figures but stopped doing that around 1996. If you have a local sales tax, you might be able to get those collections from your state's taxation department or local government.\nIndustrial electricity sales. This reflects the level of manufacturing activity in your area. Ask your local electrical utility if they'd provide this for you. My local utility folks used to provide me with the figure in kilowatt hours, but today they provide an index so they don't have to disclose Kwh. They can also break this down by type of industry.\n\nUsing the data\n\nChart it. You'll understand it better if you visualize it.\nRun comparisons. Keep in mind almost all the data you get will not be seasonally adjusted. That means you can't really compare February's numbers to January's; you have to compare them to February a year ago.\n\nCalculate change both as percentage change and nominal change. Data will be clearer to the reader. When writing, you say the economy created 10,000 new jobs rather than say the number of jobs grew 2 percent.\n\nCalculate year-to-year change. Run a 12-month moving average and chart it against the main data line. This will smooth out seasonal changes and allow you to see trends.\nCalculate a year-to-date total and change from a year earlier. This is helpful with indicators that are cumulative, such as construction or unemployment claims. Be mindful of revisions in the data. Labor data is revised every March for the previous two years. As mentioned above, the construction data can be substantially revised.\n\nAnalysis of the data\n\nAnalysis is tough for a lot of reasons. If you're collecting data for March, you'll have some in April but you won't have all of it until the end of May. Also, it's sometimes tough to know exactly what these indicators are indicating.\n\nAll this makes it difficult, for instance, to build a local economic index. Think your readers will be interested in June to see your March index?\n\nInstead, the data is a conversation starter. The best you can do is eyeball it, get a sense of where things are going and who's most affected and begin your reporting.\n\nJohn Byczkowski can be reached by e-mail at johnb@enquirer.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
-      "provenance": {
-        "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-10-02",
-        "verified": true
-      }
-    },
-    {
-      "headline": "Other data measuring local economy",
-      "kicker": "readme.txt",
-      "author_name": "",
-      "author_title": "",
-      "affiliation": "",
-      "full_text": "Other data measuring local economy\n\n1. The unemployment rate While it's less important than the rate at which the number of jobs is growing (or not growing), the unemployment rate is still worth knowing. Keep in mind you local rate may not be seasonally adjusted, which means it's no comparable to the national rate A national unadjusted rate is available at http:/ stats.bls.gov.\n2. Browse Census Quickfacts http://quickfacts.census.gov qfd/ for state and county business information.\n3. The Economic Census: Every five years the Census Bureau does an economic census, and it gives a great picture o business in your area. Trouble is the last one was 1997. The next one will be done this December, and the data will be released starting in 2004.\n4. Read the Beige Book. It's a the Federal Reserve Web site\n5. Bureau of Economic Analysis: www.bea.doc.gov. There's a \"State and Local Area Data\" section, and check for more data under \"Publications.\"\n6. Commercial real estate: Somebody in your area is tracking commercial and industrial properties, watching vacancy rates and rents. Most surveys of this type are done quarterly.\n7. Notices of big layoffs: Your state should be able to provide these to you. Are big layoffs increasing in your area?\n8. Manpower survey: A quarterly survey of company hiring plans. Contact Manpower in Milwaukee at 414-961-1000.\n9. Economic Cycle Research Institute: 212-557-7788 and talk to Anirvan Banerji, director of research (ext. 11), or Julienne Kim, publications manager (ext. 10). Alternatively, go to www.businesscycle.com. This used to be part of Columbia University and pioneered leading indicators.\n\nwww.federalreserve.gov under \"Monetary Policy.\" You'll get story ideas about current economic conditions in your region.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
-      "provenance": {
-        "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-10-02",
-        "verified": true
-      }
-    },
-    {
-      "headline": "Plotting race by population",
-      "kicker": "MAPPING IT OUT",
-      "author_name": "",
-      "author_title": "",
-      "affiliation": "",
-      "full_text": "Census 2000 provided journalists a once-in-a-decade opportunity to explore racial population patterns in their communities. Using geographic information systems (GIS) and census data, journalists across the country mapped the population patterns of blacks and whites, looking for segregation and migration. As you can see from the examples on these pages, journalists took different approaches in their mapping, but all found interesting stories.\n\n'Cost of Segregation'\n\nGordon Trowbridge of The Detroit News created two dot-density maps of the Detroit metropolitan area to explore segregation between blacks and whites in 2000 for a special report, \"The Cost of Segregation.\" (See the report at http://pc99.detnews.com/specialreports/index.hbs) Trowbridge used ArcView to plot each race on the separate maps, with one dot representing 100 people inside a census tract. (See Map 1 for white and Map 2 for black). The juxtaposition of these two maps - later dressed up for print - clearly showed readers the high segregation in the city of Detroit. Trowbridge says that the maps were useful internally in helping editors understand the severity of segregation.\n\nTrends in 'tipping'\n\nJeff Hansen of the Birmingham (Ala.) News, used ArcView data to examine \"tipping\" - shifts of 20 percent or more in the percentage of black or white population. Hansen's map (Map 3) here shows the city of Birmingham as a black outline and the tipped city block groups as white. The block groups outside the city that tipped are shown as gray. Digging deeper into the data, Hansen found that about one in 11 people in Alabama live in an area that saw a steep racial change during the 1990s. The mapping also led Hansen to two interesting trends: First, middle-class black families moving out of older, smaller homes, to larger, new homes on the city's east side. Second, surges in white population in former rural black areas where subdivisions had since sprouted.\n\nTracking racial shifts\n\nTim Henderson, a database editor at the Miami Herald, looked at black population shifts a little differently. He used ArcView to map the places in Dade and Broward counties where blacks had left during the 1990s and where they went. (See Map 4) After some trial and error, Henderson settled on these definitions for shading the map: Places that had been at least 20 percent black in 1990 and lost 10 percent or more of its population during the decade was shaded as \"left.\" Places where the population increased by 10 percentage points during the decade were shaded as \"went.\" The resulting ArcView layout, Henderson says, shows that blacks tended to move out of the older, inner-city neighborhoods of northwest Miami and neighboring Liberty City and into the more suburban areas in northern Miami-Dade County and southern Broward County.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
-      "provenance": {
-        "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-10-02",
-        "verified": true
-      }
-    },
-    {
-      "headline": "Gunning for safety",
-      "kicker": "POLICE SHOOTINGS",
-      "author_name": "Brian D. Crecente and Sarah Huntley",
-      "author_title": "",
-      "affiliation": "Rocky Mountain News",
-      "full_text": "When the Denver Police Department landed on The Washington Post's national 10 worst list for police shooting fatality rates, department officials were outraged.\n\nThey said the numbers weren't a fair comparison and painted a picture of the department that wasn't true.\n\nA three-month investigation by the Rocky Mountain News found, that while the fatality rates could indeed be construed as misleading, the department's system for tracking police-involved shootings is a secretive and outdated process that is protected by police unions, the department's top brass and city hall.\n\nThe search for data started at the Denver's District Attorney's Office.\n\nThe legwork\n\nThe district attorney reviews all police shootings that result in significant injury or death to determine whether the officer should be charged with a crime. After making a determination about whether to prosecute, the district attorney's office issues a lengthy and detailed decision letter.\n\nWhen the letter is released, so are the investigative files. The files, which include police reports, written statements and videotaped accounts given by officers and witnesses, were a data gold mine.\n\nWe requested all of the decision letters going back to 1990 and then spent the next month poring over the letters, making notes and highlighting relevant information.\n\nWe decided early on to let the data dictate what stories we would be writing, so we created a basic Access database and frequently modifying it to meet our emerging needs.\n\nTailoring a database\n\nThe first database we created had fields for the basics about the incident, the person who was shot and details on up to six officers.\n\nAfter reading a half-dozen reports, we decided to add a few yes/no checkboxes to the database. We wanted to know how many of those shot were on drugs or drunk when the shooting happened and how many showed signs of possible mental illness. We created other checkboxes to denote when an officer had a gun pointed or fired at him and if the officer or a civilian felt the person shot threatened them.\n\nAll of this data, while open to interpretation, came directly from the decision letters. The only exception to that rule was a yes/no box created to show if we thought the shooting was questionable. We used that to help highlight the cases that we needed to go back and re-read and eventually pull the entire case files for.\n\nAs we went through the data, we also decided to create fields for a description of the civilian's weapon and later a generic description for the weapon. So, in time, an unloaded pearl-handled 22-caliber Rohm revolver became a gun.\n\nWe did the same thing for the events leading up to the shooting. Each incident had a brief description of an incident and then a matching field that used a generic version to help us categorize the cases.\n\nThere was some data we entered but never used.\n\nWe included the number of times a person was shot, but after reading through 86 letters decided the information wasn't accurate enough to include. The same held true for the location of the injuries.\n\nQuality control\n\nBy the time the database was complete we had a file that was as wide as it was long, with 86 records each with 76 different fields.\n\nOnce the database was created, we decided to run it by the police department to make sure we had all of the incidents that happened over the past decade.\n\nThe problem was that the department's policy, which leaned heavily on state law, restricts meaningful access to officer discipline.\n\nThe department finally agreed to check our data by comparing our list of every officer we felt was involved in a shooting with their internal affairs records.\n\nOver the next few weeks, we were able to find a handful of missing cases and finally completed an accurate list of officers involved in shootings that the police and we agreed upon.\n\nAt first, department officials provided us only with a numerical breakdown of officers disciplined in connection with shootings, refusing to give us the actual names of the officers or specifics about the cases.\n\nAs we continued to probe, however, we learned that the department had created a spreadsheet of cases reviewed by the Firearms Discharge Review Board, an internal group made up of the department's top officials.\n\nWe had already done extensive research on the discharge review board and determined it would play a major part in our stories. The board is supposed to review every police shooting, including those that do not result in any injuries, and come to a conclusion about whether an officer followed departmental policy. Our study had found that the board rarely conducted any additional independent investigation.\n\nThe department faxed over a complete list of every officer involved in a shooting, whether the officer was disciplined and the discipline received. The list didn't include names of officers, but did have the dates the incident happened and a brief description of each incident.\n\nAfter a little cajoling, officials agreed to e-mail the list over as an Excel file. We converted it to an Access database and then cross-referenced the data using the date.\n\nFinally we went through each case individually and double-checked that the descriptions matched.\n\nWith the help of staff writer Peggy Lowe, we published seven articles in a two-day series.\n\nThe results are in\n\nOur analysis found:\n\nFrom 1990 to 2000, Denver police shot 91 people, killing 35. The city has paid nearly $3.7 million to settle lawsuits and claims filed by the injured and the families of the dead.\n\nOf the 126 officers who shot people, five were disciplined. The most serious punishment was a three-day suspension plus a one-day fine. In four of the cases, the officers were penalized not for shooting a person, but for shooting at a car.\n\nMore than a third of the people shot were mentally ill, high on drugs or alcohol or acting irrationally in the moments before officers fired. Only seven survived. Denver police are planning to implement a new crisis intervention program in hopes of lowering these types of shootings in the future.\n\nThe Denver Police Department does not have a comprehensive, computerized method for tracking officers or identifying possible problems. A deputy chief said the current system is a \"hodgepodge\" that relies upon institutional memory and occasional reporting.\n\nThe city's only citizen watchdog group, the Public Safety Review Commission, has failed to bring meaningful oversight to police shootings. The group's advocates say the accountability process is stymied by politics, a lack of funding for full-time investigators and a growing caseload.\n\nCommunity response\n\nWe worked with our online team to put a searchable form of the database up on our Web site and to publish a map that showed the location of every shooting and details of each.\n\nPutting the database online required stripping out some information, renaming fields to better explain what they were supposed to represent and deciding how best to allow readers to search the voluminous information.\n\nThe stories received mixed feedback, with some saying it was time someone took a closer look at law enforcement conduct and others accusing us of pounding on police officers. Interestingly, many of the critics mentioned Sept. 11, as if to suggest that scrutiny of law enforcement was no longer appropriate after the World Trade Center attacks.\n\nThe police department had already started looking into other models for civilian involvement, including the creation of a disciplinary review board that would include two non-police officers. That work continues.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
-      "provenance": {
-        "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-10-02",
-        "verified": true
-      }
-    },
-    {
-      "headline": "Building databases of sources",
-      "kicker": "E-PANELS",
-      "author_name": "Jim Hopkins",
-      "author_title": "",
-      "affiliation": "USA Today",
-      "full_text": "It's 7:05 p.m. The deadline for your story about the tumbling stock market is an hour away. At the last minute, your editor wants quotes from \"real people\" - investors whose panic-stricken reaction will add color. Now what?\n\nYou could grab the telephone book and make random calls, hoping to find someone with an articulate, punchy quote.\n\nA better-prepared reporter would turn to a list of investors' names and phone numbers who've already agreed to be called in just such a situation. The list - let's call it a panel - might be scribbled out on paper or kept in a computer file.\n\nBut the best-prepared reporters will turn to what I call an \"e-panel\" - a searchable database of investors' names, phone numbers and other identifying information: Gender. Race. Age. Annual income. Occupation. Investment goals. And perhaps most important, e-mail addresses.\n\nNow technology makes it easier than ever for newspapers and other media to create these sorts of databases, then mine them for trends and other story ideas. Best of all, an e-panel can be built with minimal effort using software such as Excel, already available in many newsrooms.\n\nOf course, e-panels don't have to be limited to stock market investors. Imagine you had a database of teen-agers to ask questions about music, fashion or peer pressure. Other topics: consumers, sports fans, TV viewers, frequent travelers. The sky's the limit.\n\nE-panel on deadline\n\nAs USA Today's entrepreneurs reporter, I couldn't do my job without our Small Business Panel. It comprises 2,100 U.S. companies, with e-mail addresses, phone numbers, annual revenue, location, number of employees and other identifying information - all stored in an Excel spreadsheet.\n\nThe panel was indispensable on Sept. 11, when we were writing stories about the terrorist attacks. I work in our San Francisco bureau. At 8:14 a.m. Pacific time that day, I sent 150 e-mails to companies asking how the tragedy affected them. Within minutes, the first of nearly 50 replies poured into my laptop. They were rich with quotes that I immediately fired off to our lead reporter on the East Coast.\n\nBusiness consultant Anna Bernstein e-mailed from Manhattan: \"If you go out on the street, it's strangely quiet. Business people all over the sidewalks at noon and no one speaking.\" Without our Small Business Panel, I would have spent hours of cold calling to find someone like Bernstein at ground zero. And anyway, phone circuits were tied up; e-mail was the only way I could communicate.\n\nAnother example: For a story about access to venture capital, I needed a half-dozen specific kinds of businesses - very young companies started by women. In the past, I would have called trade groups and other sources for a couple of days. Instead, I searched our Small Business Panel database for all women-led companies open three years or less. That produced a list of 128 firms. I copied their e-mail addresses into a single Microsoft Outlook e-mail form. Then I wrote one e-mail asking the firms if they fit my criteria. I included a deadline for replies, and wham! fired off 128 copies.\n\nThe entire process took less than 15 minutes. Within 24 hours, I had seven perfect replies. And as you can see, by storing the panel in a spreadsheet, I could quickly slice and dice the contents to find companies that were likely matches.\n\nGathering the data\n\nTechnology made it easy to build the Small Business Panel because we used USA Today's print edition and Web site to gather names. A note published in the Money section directed readers to a USA Today Web page with an electronic survey form. Readers filled in e-mail addresses, phone numbers and other information. Responses were saved in a text file that was then easily imported into Excel.\n\nMany newspapers may need to use a more traditional approach - asking readers to complete an in-paper survey form, then mailing it to the newsroom. Information from the forms can then be entered into an Excel or similar database by hand.\n\nTips on how to create your own e-panels:\n\nGet tech advice. Talk to the person who maintains your newspaper's Web site to see if they can build an online survey form.\nPlan ahead. Imagine the kind of stories you hope to draw from your e-panel then reflect that in your in-paper or online survey form. Example: I knew I would be searching the Small Business Panel for manufacturers or retailers, so our form asked people to specify their industry.\n\nJim Hopkins can be reached by e-mail at jhopkins@usatoday.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
-      "provenance": {
-        "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-10-02",
-        "verified": true
-      }
-    },
-    {
+      "id": "2002-mayjune-tracking-campaign-donors-through-city-hall",
       "headline": "Tracking campaign donors through City Hall",
       "kicker": "SPOTLIGHT: NICAR IN PHILADELPHIA",
       "author_name": "Bob Warner",
       "author_title": "",
       "affiliation": "Philadelphia Daily News",
       "full_text": "If you're a reporter covering city hall or state government, maintaining databases on political contributors is essential. In most places, you can't really understand what's happening in local government or politics without knowing who is financing the campaigns.\n\nReforms at the federal level might push even more political money into state and local coffers, so you've got to develop a strategy to track it. Here are a few suggestions.\n\nIn city hall or your county seat, spend some time in whatever office is responsible for maintaining campaign finance data. Try to get to know the people who file away all the reports - it's a thankless job, and the people who do it well are probably just as shocked as you at the amount of money now influencing the political process. No matter how good your databases are, you'll occasionally need help from real humans tracking down paper records. Prepare a list of all the public officials you're interested in and take a fast look at their most recent reports. Make sure they're up to date, and figure out which ones are already using computers to prepare their paper filings.\n\nIf your employer will pay for it, you can hire someone to input data into your own databases. If not, you've got two choices: start typing yourself, or call the pols, asking them to share the donor data that they've already fed into their own computers. At first blush, this may go against your grain. Nobody wants to ask favors from the people they cover. But that's the wrong way to look at it. This is no personal favor. Your public officials are asking city contractors and other people to give them hundreds or thousands of dollars. All you're asking them to do is facilitate public disclosure of their fund-raising. Surely they have no objection to that, do they? If they do, ask them to explain it. Very few will be willing to say for the record that they want to obscure the names of their contributors.\n\nIn Pennsylvania, the major candidates for governor, mayor and other major offices are now usually cooperative and provide the news media, voluntarily, with diskettes or e-mail attachments identifying their contributors and campaign expenses. When they're disclosing $10 million worth of donations at 4:55 on a weekday afternoon, you'll have a hard time writing the next day's story unless the candidate provides a digital report.\n\nFind a way to get lists of contributors into your newspaper. Every time we do it, we get story tips from people who suddenly understand why they got beat on that last contract awarded by City Hall. Don't be shy about calling people to find out why they donate. Sometimes they'll be remarkably candid.\n\nBe creative about campaign finance stories and charts. Write about the biggest donations from people outside the city or state, who won't be able to vote for the candidate they're sending money to. Write about the people who are giving to three or four candidates in the same campaign. Pay attention to contributions from out-of-state PACs - frequently they'll be raising money under rules that are different from those that prevail in your own state; for instance, some can take money from corporations. When you write about various campaign issues, include a box with relevant campaign finance data - lists of union contributions to go with a story on organized labor, for instance, or lists of real estate and developer contributions to go with a story on suburban sprawl. Use a mapping program to show which areas of your city or state are making the heaviest political donations or how financial support for different candidates breaks down geographically.\n\nPay attention to campaign expenditures as well as contributions. Some of your best stories may involve transfers of money between different political organizations, or the use of campaign funds for personal expenses or other questionable purposes. And don't forget about in-kind contributions - frequently, they'll help identify a candidate's fundraisers, a particularly influential group.\n\nBob Warner can be reached by e-mail at warnerb@phillynews.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "Journalists covering local government should develop strategies to track campaign finance contributions by building databases, cultivating relationships with filing officials, and requesting donor data from candidates to understand who is financing political campaigns and decisions in city hall.",
+      "keywords": [
+        "campaign",
+        "finance",
+        "contributors"
+      ],
+      "topics": [
+        "Government & Politics",
+        "Investigative Methods",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "floppy disk",
+        "Email"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -419,15 +552,22 @@
       }
     },
     {
+      "id": "2002-mayjune-ideas-welcome",
       "headline": "Ideas welcome",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "IRE and NICAR",
       "full_text": "Have you or one of your colleagues recently published stories using CAR, either one of particular note or someone's first CAR story after attending an IRE and NICAR Boot Camp? If you have a story idea, we'd like to hear from you. Just e-mail your ideas to uplink@nicar.org.\n\nTech tips\n\nHave you found a technical solution that saves you time? Offer it as an Uplink Tech Tip, a story of 500-1,000 words showing a technique that you'd be willing to share. Please e-mail suggestions to uplink@nicar.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "NICAR is seeking submissions from journalists who have published CAR stories or developed tech solutions, inviting them to contribute to Uplink through story ideas and tech tips.",
+      "keywords": [
+        "NICAR",
+        "journalism",
+        "submissions"
+      ],
+      "topics": [
+        "Journalism & Newsroom"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -436,16 +576,31 @@
       }
     },
     {
+      "id": "2002-mayjune-looking-for-the-perfect-fuzzy-match",
       "headline": "Looking for the perfect - fuzzy - match",
       "kicker": "Tech tips",
       "author_name": "Ron Nixon",
       "author_title": "",
       "affiliation": "IRE and NICAR",
       "full_text": "Matching information from two datasets is seldom an easy task, especially if they lack a matching pair of unique identifying fields. So often we're forced to join tables on several fields (name, address, date of birth, etc.) to find matches. This, however, does not find misspellings and other problems created by poor data entry.\n\nOver the years various government agencies, medical professionals and genealogists have developed several name-matching algorithms that journalists can use. These algorithms allow you to make matches where the spelling is slightly off, something that is hard to do with traditional database joins. They can also be used to check for duplicates, even when the names are off slightly, and searching a database when you don't quite know the spelling.\n\nSoundex can help\n\nOne of the earliest matching algorithms developed was the Soundex function. It was developed by the Census Bureau in the late 1800s to find names that sounded alike phonetically. Soundex is a built-in function in FoxPro, SQL Server and many other software packages, but not Access.\n\nTo add the function to Access, you can download an Access 2000 database file that includes - in the \"Modules\" section - the Visual Basic for Applications scripts for Soundex and more at www.nicar.org/techtips.htm\n\nSoundex gets rid of all the vowels in a surname, assigns numbers to the remaining letters and changes it into an alphanumeric string. Using these codes, reporters can match names that are similar phonetically. Take, for example, the Soundex code for Nixon: N250.\n\nThis query in Access using SQL would match all names that had the same Soundex code:\n\nSelect a.name, b.name, otherfield From table a, table b Where Soundex(a.name) =Soundex(b.name)\n\nOf course, you'll get some matches that aren't really the same. Using a database of surnames, I found that there were 63 Soundex matches for Nixon, many of which bore no resemblance to Nixon. And misspellings of the name might not match since the code could be different.\n\nSoundex has other weakness. Since it is based on English pronunciation, many European names may not translate correctly to a Soundex string. For example, some French surnames will not translate according to pronunciation. Take the names Beau and Beaux. Both are pronounced the same, yet they would have different Soundex codes (B000 and B200, respectively).\n\nThese limitations in Soundex led the New York State Identification and Intelligence System in 1970 to create a new algorithm named after the agency - NYSIIS. Many intelligence agencies today continue to use NYSIIS in one form or another.\n\nDownloading NYSIIS\n\nNYSIIS is not native to FoxPro, Access, SQL Server or any of the other software products commonly used by CAR mavens. There is FoxPro code for the algorithm, however, downloadable from www.civilsolutions.com.au/publications/dedup.htm. Place the downloaded program in your FoxPro default folder. An example of testing NYSIIS:\n\nset procedure to nysiis\nstore \"Nixon\" to name\n? nysiis(name)\nstore \"Nickson\" to name\n? nysiis(name)\n\nNYSIIS works well with Spanish and southern European names. It supposedly has difficulty with Japanese and French derivative names.\n\nUnlike Soundex, NYSIIS maintains vowels, but changes them all to As. It also returns a purely alphabetic code. So under NYSIIS, Nixon becomes NAXAN. Whereas Nixon and Nickson would have matched under the Soundex algorithm, they would be different under NYSIIS. Nickson would be NACSAN. Using a FoxPro SQL query to match the names in two different databases with NYSIIS:\n\nSelect a.name, b.name, From table a, table b; Where NYSIIS(name) =NYSIIS(name)\n\nThis would give you matches, based on stricter criteria than Soundex. NYSIIS resulted in only four phonetic matches for Nixon, with only one bad match. No doubt you'll miss some matches because of the more strict rules in NYSIIS; however, it will save you the trouble of trying to weed through hundreds of wrong matches.\n\nWatching Metaphone\n\nIn 1990, Lawrence Phillips, a computer programmer, sought to improve on Soundex and created Metaphone.\n\nWhile similar to Soundex in many ways - it strips out vowels - Metaphone attempts to follow the commonplace rules of English. As an example, Soundex equates \"g\" and \"j\" no matter how they are used and also assigns \"c,\" \"q,\" \"z\" and \"k\" to the same number.\n\nMetaphone reduces the alphabet to 16 constant sounds and gives a phoneticized spelling of a name. Under Metaphone, Nixon becomes NKSN and would match Nickson, which would also have the same code NKSN. Metaphone, because of the way it is constructed, limits matches more than Soundex. Metaphone, used on the database of surnames mentioned above, found seven phonetic matches for Nixon, with five being good matches.\n\nMatt Waite at the St. Petersburg Times used the algorithm and received good results, unlike when he used Soundex and got hundreds of wrong matches.\n\n\"I took 650,000 records from one agency's check register, and 500 records from another licensing agency and POOF! I get 5,127 matches, and they were good matches. Misspellings, strange spellings, abbreviations, they're all there,\" he said.\n\nMetaphone is included in the Access database file mentioned earlier, but is not part of other widely used database manager programs.\n\nPhillips has since improved on the Metaphone algorithm with a new one called Double Metaphone, which reduces the alphabet to 12 constant sounds, and gives an even stricter match. Soundex, too, has been improved. Soundex2 debuted not long ago and corrects some of the problems with the original version.\n\nRon Nixon can be reached by e-mail at ron@ire.org",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article explains name-matching algorithms like Soundex and NYSIIS that journalists can use to match data across datasets despite spelling variations and poor data entry. These algorithms help find duplicates and fuzzy matches by converting names into standardized codes.",
+      "keywords": [
+        "matching",
+        "algorithms",
+        "databases"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Investigative Methods",
+        "Technology"
+      ],
+      "technologies": [
+        "FoxPro",
+        "SQL Server",
+        "Access",
+        "Visual Basic",
+        "SQL"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -453,16 +608,25 @@
       }
     },
     {
+      "id": "2002-mayjune-web-addresses",
       "headline": "Web addresses",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "Web addresses\n\nFor the use and rules of these algorithms see:\n\nSoundex: www.nara.gov genealogy/soundex/soundex.html\n\nNYSIIS: www.civilsolutions.com.au/publications/dedup.htm\n\nMetaphone: www.webbtide.com.au/metaphone.html",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "References for three phonetic matching algorithms (Soundex, NYSIIS, and Metaphone) with links to documentation on their use and rules for genealogical and data deduplication purposes.",
+      "keywords": [
+        "algorithms",
+        "phonetic",
+        "genealogy"
+      ],
+      "topics": [
+        "Technology"
+      ],
+      "technologies": [
+        "World Wide Web"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -470,16 +634,27 @@
       }
     },
     {
+      "id": "2002-mayjune-looking-at-campaign-expenditures",
       "headline": "Looking at campaign expenditures",
       "kicker": "CAMPAIGN FINANCE",
       "author_name": "Ted Sherman",
       "author_title": "",
       "affiliation": "The Star-Ledger",
       "full_text": "\"Follow the Money\" is the mantra of campaign finance reporting.\n\nSometimes, though, the most interesting trail is not who gave - but where the money went.\n\nThe focus of campaign finance analysis usually looks at how much special interest groups are able to funnel into any given election. Each year, we build databases for statewide campaigns such as the gubernatorial race, the political action committees of the state's legislative leadership, as well as the U.S. Senate campaigns. The aim is to document the bundling of contributions from powerful law firms, developers, lobbyists and others looking to parlay contribution limits into a much louder voice.\n\nHow the campaigns actually spend the money, though, is not always so carefully analyzed. Campaign finance reporters will look at total expenditures and break down major spending such as media buys and consulting expenses. The trouble is that expenditure reports are not available as electronic records for Senate or statewide campaigns, and it costs money to get them inputted for database analysis. It can be money well spent.\n\nIn this year's race for mayor in Newark, N.J. - a classic battle between an entrenched political organization and a well-financed, self-styled reformer - an initial look at campaign finance reports suggested the disbursements would be fertile ground for further examination.\n\nThe incumbent, Mayor Sharpe James, had raised $1.3 million going into the May campaign. Yet his expenditure reports showed he had spent just about all of it before even declaring he was a candidate for office. Eyeballing the paper records available from the state Election Law Enforcement Commission raised other questions. With more than a dozen reports and four years of data to examine in the current election cycle (more than 3,000 records overall), we opted to pay someone to type it into a database.\n\nGrouping the expenses\n\nWe use a simple technique to examine bundling and to group election data. We create a separate column that shows ties among contributors or expenses. For example, we will carry over the employer records to that column, and then edit it to include spouses, children, or related companies, so that grouping shows the full extent of bundling. For expenditures, we will classify payments into subcategories such as entertainment, fundraising, salaries and consulting.\n\nAfter getting all of James' contributions and expenditures into an Access database, we documented where the mayor got his money - and it came from those who work for him. Nearly 30 percent of the money to the mayor came from 678 contributors on the Newark city payroll including clerks, administrators and members of the police and fire departments.\n\n\"Employees come because they want to come,\" he said of his fund-raisers. \"They come because they do the Electric Slide. They come because they know they're going to have fun, because I'm a fun person.\"\n\nBut those same reports revealed that the mayor spared little expense on those and other events. After cleaning up and grouping that data, we found he had spent $290,558 on catering over the past four years, $73,015 on entertainment, $8,241 on the design and printing of invitations, and $7,280 on centerpieces. He spent $10,624 in airfare from Los Angeles one year for the entertainment for one birthday fund-raiser.\n\nThe story basically showed how the mayor had spent little on actual campaign expenses, but instead utilized the trappings of old-style, ward politics - like Thanksgiving turkeys, summer picnics, and city jobs - to solidify his political base.\n\nThe first time we employed this kind of intensive expenditure analysis was during the 2000 campaign of Jon Corzine, who spent more than $62 million in his successful run for U.S. Senate in New Jersey. Again, the story was prompted by the level of spending.\n\nAs in the case of Sharpe James, we had every contribution - as well as every expenditure - input into a database, so that we could aggregate even the seemingly smallest expenses. There, we found that Corzine was not only spending money (mostly his own) on consultants and a media blitz, but was spreading thousands of dollars in contributions to local politicians, to county committees, churches and ethnic groups. He donated $10,000 to the Hunterdon County Democratic Committee - a county with just 8,916 Democrats, where Republicans outnumber Democrats more than 2 to 1.\n\nCorzine's campaign finance reports revealed he contributed to a local politician who was not up for re-election, but has a core constituency of Trenton voters he needed to win. In the two weeks before the election, our expenditure database was able to spell out how Corzine spent more than $2.8 million on canvassing, field organizing and other get-out-the-vote activities.\n\nUncovering stealth giving\n\nExpenditure reports can also be a roadmap to stealth giving. Some county committee reports we examined, for example, showed huge contributions to other county committees. Why would any county raise money and give it to someone else's candidates? We learned later it was a case of conduit financing. Some vendors don't want the powers-that-be in one county to know they are giving to both sides. So they give it to another county committee, which later writes out the check.\n\nSuch reporting can lead to other questions as well. In one New Jersey city, the mayor raised eyebrows after his campaign disbursements showed he had taken $25,000 from the coffers of the city's Democratic organization to contribute to the campaign for president of the Dominican Republic.\n\nIn addition to helping pinpoint unusual spending in a well-funded campaign full of disbursements, analyzing expenditure reports by computer can also map spending over the timeline of a campaign, and allows the grouping of hundreds of seemingly small payments, like salaries, postage and telephone expenses.\n\nLike so many CAR projects, though, the biggest hurdle is getting the data. To follow the money, you've got to be able to count it.\n\nTed Sherman can be reached by e-mail at tsherman@starledger.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article examines campaign spending patterns in Newark's mayoral race, revealing that Mayor Sharpe James spent most of his $1.3 million in campaign funds before officially declaring candidacy, with nearly 30 percent coming from city employees. The reporter explains how campaign finance databases can track not just who gives money but crucially where it goes, using data analysis techniques to identify spending patterns and bundling of contributions.",
+      "keywords": [
+        "spending",
+        "campaign",
+        "Newark"
+      ],
+      "topics": [
+        "Government & Politics",
+        "Data & Databases",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -487,15 +662,24 @@
       }
     },
     {
+      "id": "2002-mayjune-searching-for-stories",
       "headline": "Searching for stories",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
+      "affiliation": "NICAR",
       "full_text": "Searching for stories\n\nAre you exploring the political landscape with computer-assisted reporting? For the July-August Uplink, focusing on campaign finance, we'd like to hear about your stories. Please send details such as data and software used, to uplink@nicar.org If you want to share paper copies of your stories instead, send them to Jeff Porter or David Herzog, 138 Neff Annex, Missouri School of Journalism, Columbia, O65211.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "NICAR's Uplink newsletter is soliciting stories from journalists using computer-assisted reporting to cover the political landscape and campaign finance for the July-August issue, with submission instructions provided.",
+      "keywords": [
+        "campaign",
+        "journalism",
+        "reporting"
+      ],
+      "topics": [
+        "Journalism & Newsroom",
+        "Government & Politics",
+        "Investigative Methods"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -504,15 +688,22 @@
       }
     },
     {
+      "id": "2002-mayjune-for-more-information-2",
       "headline": "For more information",
       "kicker": "readme.txt",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "For more information\n\nFor more details about the Rocky Mountain News series, see the May-June edition of The IRE Journal. Also, the Journal March-April 2002 edition includes an article about The Washington Post series on police shootings in Prince George's County in Maryland.\n\nWeb addresses\n\nThe complete police shootings project, including the Rocky Mountain News' searchable database, is available at http://cfapp.rockymountinsnews.com/deadlyforce\n\nCopies of recent decision letters can be found at the Denver District Attorney's Office, are available at www.denverda.org/tml_website/denver_da/police_shooting.html",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "This article provides reference information and web addresses for journalism investigations into police shootings, including a Rocky Mountain News series and a Washington Post series on police shootings in Prince George's County, Maryland.",
+      "keywords": [
+        "police",
+        "shootings",
+        "investigations"
+      ],
+      "topics": [
+        "Investigative Methods"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -521,16 +712,35 @@
       }
     },
     {
+      "id": "2002-mayjune-from-the-lists",
       "headline": "From the Lists",
       "kicker": "",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "From the Lists\n\nListserv messages you may have missed between members of NICAR-L, Census-L and IREplus-L. To learn about joining these mailing lists and searching their archives visit www.ire.org/membership/listserv.html.\n\nPer 100,000 calculation\n\nQ. I have a total population of 8.9 million - of that population, 325 died from a certain cause. How can I get that to reflect a per 1,000 deaths number so I can compare it to a different population and a different death count?\n\nA. You probably want deaths per 100,000, not per 1,000. Divide 8.9 million by 100,000 which will give you 89. Then divide 325 by 89, which means 3.7 deaths per 100,000. If you did it by 1,000, the answer would be 0.037 deaths per 1,000, which seems pretty meaningless.\n\nResults with Excel\n\nQ. I'm trying to put together an Excel worksheet that shows which candidate carried each precinct. The layout would be Precinct, Candidate, Candidate, Candidate, Candidate, Winner with the winner being determined by who gets the most votes.\n\nA. Try putting this formula in: =INDEX(B$1:F$1,MATCH(MAX(B2:F2), B2:F2,0)) presuming your headers are on row 1, and you have candidates in columns b through f, with precinct results starting on row 2. You'll probably want to do a count on the occurrences of Max(b2:f2) just to be sure there isn't a tie.\n\nParadox problem\n\nQ. I'm trying to import some data into Paradox 8.0. It's delimited text. I get a \"table is full\" error that stops the import. The table is only about 131 megabytes. Paradox is supposed to have a two gigabyte upper limit. Any idea what the problem is?\n\nA. This error message generally appears when you have probably hit the limit on the number of blocks that a Paradox table can contain (65,535 blocks). In order to store additional records in the file, you'll need to increase the table's block size to allow each block to hold more records. See http://community.borland.com/article/0.1410,10318,00.html\n\nArcView attributes\n\nQ. If I want to show only some of the attributes for my table, how can I eliminate the ones I don't want from the HTML Mapper output?\n\nA. In your source view, go into table properties and uncheck the fields you want to disappear. They won't appear in the output.\n\nChanging names via FTP\n\nQ. We got raw election returns via FTP. The returns were sent incrementally over the evening as \"results.asc\" The problem is we had to grab the file quickly and rename it lest the next file overwrite the old file. Is there some kind of script we could run to re-name each file a unique name? We're running FTP software by Ipswitch on Windows 2000.\n\nA. We used Magic File Renamer, a cheap little piece of shareware, to rename all the Census FTP files. It is slick and easy and it's $15. Here's the site: http://doodu.tripod.com/ If you are using WS_FTP you can go into Options->Session (cont'd) and then click the check box \"Receive Unique (PC assigns name)\".\n\nSelect in SQL Server\n\nQ. I use SQL Server for most of my data analysis, and love it because it's quite a bit faster than other programs I've used. However, one little thing really gets on my nerves, and I'm hoping one of you has a solution. When I'm working with data in diagram pane, which is similar to Access' view of tables and joins, I often use SELECT INTO to create new tables based on the joins in two or more current tables. You can easily select the fields you want to use, but every time you do, the SQL that is generated includes an AS, like such:\n\nSELECT info9899$. ID AS Exprl, info98995.CYACTIVE AS Expr2, etc, etc, etc.\n\nThis happens whether you choose two fields with the same name or not. It's a pain, because I've got to edit out all of those \"AS Expr\" before I run the query. Anyone know how to turn that off, or have a better way to approach this type of problem?\n\nA. When a query is generated, by default, it starts with \"select\" After a select all any field you select will duplicate the name. Hence, SQL inserts Expr1 etc. Solution: Remove the asterisk. If you don't have another field selected, SQL will give you an error message. Tell it to buzz off. Also, in the grid, if you already have a series of Expr's generated, simply click on the alias column. All aliases will be highlighted, then hit the delete key.\n\nHighlighting polygons\n\nQ. I'm using ArcView and have a parcel map shapefile that's polygons, but I can't highlight a polygon I've selected - with either the pointer tool or the select features tool. It does turn the record in the attribute table yellow but not the polygon on the view.\n\nA. If you go into legend editor and fill the polygons with some color, they will display as yellow when selected.\n\nSplitting columns\n\nQ. I have a worksheet with 24,000 rows and one column. I want to split the one column into three columns and separate the data by semi-colons - where is that function?\n\nHere's what I have One column that reads: John Doe; 10 Short Street; Lafayette, La. 70506\n\nI want to make that three columns that read: John Doe 10 Short Street Lafayette, La. 70506\n\nA. Highlight the column containing the information and go to Data, Text to Columns. Choose \"delimited\" and put in the semi-colon as the delimiter.\n\nCleaning up spreadsheets\n\nQ. I've got an Excel spreadsheet that thinks it's bigger than it really is. There are about 400 rows of data, but the sheet thinks it has 65,000. This makes saving, copying and everything else take a long time. I know Access has a \"repair and compact\" function for databases. Is there something similar for Excel?\n\nA. Go to cell A401 (assuming that's the first blank below your data), then hold down the Shift key, hit the End key, and then the Down arrow. That should select all the rows. Then delete the selected, empty rows.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "A compilation of listserv Q&A exchanges from journalism data analysts covering practical techniques for statistical calculations, Excel formulas for election analysis, database troubleshooting in Paradox, GIS attribute management in ArcView, and file renaming solutions for FTP transfers.",
+      "keywords": [
+        "databases",
+        "statistics",
+        "journalism"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Investigative Methods",
+        "Technology"
+      ],
+      "technologies": [
+        "Listserv",
+        "Excel",
+        "Paradox",
+        "ArcView",
+        "FTP",
+        "SQL Server",
+        "Access",
+        "Magic File Renamer",
+        "WS_FTP"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",

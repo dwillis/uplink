@@ -265,7 +265,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -336,23 +336,23 @@
       "kicker": "",
       "author_name": "",
       "author_title": "",
-      "affiliation": "",
-      "full_text": "Interested in seeing how others are using computer-assisted reporting to cover news about the elections? Check out these recent stories that appeared on IRE's Extra! Extra! (www.ire.org/extraextra).\n\nChris Davis and Matthew Doig of the Sarasota Herald Tribune examined Florida voter data and found that a quirk in the state's drive to clear convicted felons from the voter rolls would spare Hispanics, who tend to support Republicans, in greater numbers than other races.\n\nMark Greenblatt of WBBH-Fort Myers, Fla., built and analyzed a database of the voting records of 34 local politicians and found that a handful voted less than half the time since 1990.",
-      "summary": "Computer-assisted reporting is being used by journalists to investigate election-related issues, including analysis of Florida's voter purge practices and local politicians' voting records.",
+      "affiliation": "The (Newark, N.J.) Star Ledger",
+      "full_text": "Interested in seeing how others are using computer-assisted reporting to cover news about real estate? Check out this and other recent stories that appeared on IRE's Extra! Extra! (www.ire.org/extraextra).\n\nRobert Gebeloff and Maura McDermott of The (Newark, N.J.) Star Ledger examined tax assessment data for three northern New Jersey counties and found that residential property tax bills are off as much as $1,000 because of tax rolls that towns haven't fully updated in many years.\n\nreadme.txt\n\nInterested in seeing how others are using computer-assisted reporting to cover news about the elections? Check out these recent stories that appeared on IRE's Extra! Extra! (www.ire.org/extraextra).\n\nChris Davis and Matthew Doig of the Sarasota Herald Tribune examined Florida voter data and found that a quirk in the state's drive to clear convicted felons from the voter rolls would spare Hispanics, who tend to support Republicans, in greater numbers than other races.\n\nMark Greenblatt of WBBH-Fort Myers, Fla., built and analyzed a database of the voting records of 34 local politicians and found that a handful voted less than half the time since 1990.\n\nreadme.txt\n\nFor more details about this investigation, see the July-August IRE Journal. The IRE Beat Book \"Covering Aviation Safety: An Investigator's Guide\" provides guidance for journalists interested in probing airplane safety. For more information and ordering instructions, see www.ire.org/store/books/aviationbook.htm.",
+      "summary": "Journalists at The Star Ledger used computer-assisted reporting to analyze tax assessment data across three northern New Jersey counties, discovering residential property tax bills are inaccurate by up to $1,000 due to outdated town tax rolls.",
       "keywords": [
-        "database",
-        "elections",
-        "analysis"
+        "taxes",
+        "investigation",
+        "reporting"
       ],
       "topics": [
+        "Business & Economy",
         "Investigative Methods",
-        "Government & Politics",
-        "Demographics & Census"
+        "Data & Databases"
       ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -387,27 +387,28 @@
       "headline": "Vigilant program tracks Web changes",
       "kicker": "CAR TOOL",
       "author_name": "Sarah Cohen",
-      "author_title": "",
+      "author_title": "Staff writer",
       "affiliation": "The Washington Post",
-      "full_text": "As any journalist who has to deal with presidential campaign finance raw data can tell you, the 20th of each month this year poses a competitive nightmare. Candidates must report their monthly contributions and expenditures to the Federal Election Commission by midnight of that day. But some report a day or so early, and others miss the deadline by a few minutes.\n\nThis means that journalists might have a day to analyze and report the results or may still be waiting, at deadline, for the data. Knowing when the data is available is crucial and getting the filings as soon as they are posted on the Web becomes a competitive obsession.\n\nEnter Website Watcher. The utility is available for purchase and download at www.aignes.com. A single-use commercial license costs $99. There are several similar tools on the market. I chose Website Watcher because it was the first one I found that had a few features I needed.\n\nBasic use of the program is simple: You type a Web address for the program to check and give it a name.\n\nYou can keep adding pages. For those you want to check routinely, add them to a HotSite. For those you just want to keep track of once in a while, you can just keep it manually.\n\nAfter you enter the sites, set them to \"Autowatch,\" choose how often they should be checked and you can walk away. You can set Website Watcher to alert you of changes by playing a sound, opening the page in a browser, e-mailing a copy of the page or even running a program.\n\nThere are a few features that make this program especially good for the kind of work we journalists do.\n\nThe most important feature is the ability to ignore changes that don't matter. For example, the FEC electronic filing system re-generates the page each time it's checked. This means that technically, the page always changes.\n\nThat little phrase, \"Generated Thu May 20 11:37:54 2004\", in the page would create a new version each time the page was checked. But Website Watcher can ignore all changes in dates, ignore a phrase or pattern of characters that you define, or to do the opposite: Only count it as a change when a certain pattern appears. Here is how I've told the program to ignore this little \"Generated\" phrase.\n\nI've told Website Watcher to ignore links and images, since I know they won't include a new filing. I've also told it to ignore internal coding. But I didn't want it to ignore \"all typical date strings\", because that might be included in a new filing. Instead, I gave it a pattern to look for by checking \"Ignore userdefined strings\", then typing in this pattern.\n\nThis expression means look for the word \"Generated\", then anything, then four digits in a row. If this is the only thing that changed in the page, then Website Watcher won't consider the page changed.\n\nAnother feature I like is that the program archives the most recent copy of the page. When there is a change, Website Watcher alerts you and then saves a new copy with the changes highlighted in yellow. In this case the phrase \"(As of March 31, 2004)\" has been highlighted and formatted as italic in my viewer.\n\nFor the Bush-Cheney fund-raisers, called Pioneers, it highlights new last names. It can also show you what has been deleted from a page at the end.\n\nThere are many more advanced features I haven't explored. Among them are options to e-mail copies of the changed page and run programs, such as a Perl script, when a change is identified.\n\nBut I have to go. Website Watcher just beeped to let me know that the Bush campaign filed an amendment to its April report.",
-      "summary": "Website Watcher is a monitoring tool that helps journalists track changes to websites, such as FEC campaign finance filings, by ignoring irrelevant updates like timestamps and alerting users only to substantive changes.",
+      "full_text": "As any journalist who has to deal with presidential campaign finance raw data can tell you, the 20th of each month this year poses a competitive nightmare. Candidates must report their monthly contributions and expenditures to the Federal Election Commission by midnight of that day. But some report a day or so early, and others miss the deadline by a few minutes.\n\nThis means that journalists might have a day to analyze and report the results or may still be waiting, at deadline, for the data. Knowing when the data is available is crucial and getting the filings as soon as they are posted on the Web becomes a competitive obsession.\n\nEnter Website Watcher. The utility is available for purchase and download at www.aignes.com. A single-use commercial license costs $99. There are several similar tools on the market. I chose Website Watcher because it was the first one I found that had a few features I needed.\n\nBasic use of the program is simple: You type a Web address for the program to check and give it a name. (See figure 1)\n\nGeneral Options Keywords AutoWatch Actions Advanced Note\n\nName Bush\n\nURL http://herndon2.sdrde.com/cgi-bin/dodev/forms/C00386987/\n\nAlternative Check URL (if empty, URL will be checked)\n\nHotSite Don't check\n\nFigure 1\n\nTotal   Name   URL   Method   Last change   Status\nBookmarks 13   Kurinich   http://heind...   2004-04-29 19:36:50\nAll Boo.. 13   Sharpton   http://hernd..   C   2004-04-23 19:16:58   2004-04-23 19:16:58   OK\nChanged 2   Brown   http://herndon2..   C   2004-04-27 17:05:34   2004-04-29 19:16:57   OK\nBush\nHotSites 12   13   Clark   http://herndon2   http://herndon2   2004-04-20 10:33:02   2004-04-20 10:33:02   2004-04-29 19:16:57   2004-04-29 19:16:57   OK   OK\nErrors 0   Dean   Edwards   http://herndon2   http://herndon2.   2004-04-26 17:19:12   2004-04-20 16:32:46   2004-04-29 19:16:57   2004-04-29 19:16:57   OK   OK\nTrash 0   Gephart   http://herndon2..   2004-04-20 15:32:32   2004-04-29 19:16:56   OK\nGraham FEC page   http://herndon2.   2004-04-06 13:56:32   2004-04-29 19:16:5   OK\nGWB pioneer pa.   http://www.geor...   2004-04-26 17:19:10   2004-04-29 19:16:58   OK\nKerry   http://herndon2.   2004-04-22 07:07:11   2004-04-29 19:16:58   OK\nLieberman   http://herndon2.   2004-04-20 15:32:2   2004-04-29 19:16:58   OK\nNader   http://herndon2.   2004-04-26 17:19:14   2004-04-29 19:16:56   OK\n\nFigure 2\n\nGenerated Thu May 20 11 37 54 2004\n\nFigure 3\n\nChecking method (http)\nFilter when checking websites for changes\n\nby content\nIgnore all links and images/banners\nby file date\nIgnore all HTML Tags\nby file size\nIgnore userdefined strings\nStrings\n\nWatch only userdefined strings\nSTRONG\nIgnore all numbers\nIgnore all typical date strings\n\nTest filter.\nCompare versions\n\nYou can keep adding pages. For those you want to check routinely, add them to a HotSite. For those you just want to keep track of once in a while, you can just keep it manually. (See figure 2)\n\nFigure 4\n\nAfter you enter the sites, set them to \"Autowatch,\" choose how often they should be checked and you can walk away. You can set Website Watcher to alert you of changes by playing a sound, opening the page in a browser, e-mailing a copy of the page or even running a program.\n\nThere are a few features that make this program especially good for the kind of work we journalists do.\n\nThe most important feature is the ability to ignore changes that don't matter. For example, the FEC electronic filing system re-generates the page each time it's checked. This means that technically, the page always changes. (See figure 3)\n\nThat little phrase, \"Generated Thu May 20 11:37:54 2004\", in the page would create a new version each time the page was checked. But Website Watcher can ignore all changes in dates, ignore a phrase or pattern of characters that you define, or to do the opposite: Only count it as a change when a certain pattern appears. Here is how I've told the program to ignore this little \"Generated\" phrase. (See figure 4)\n\nI've told Website Watcher to ignore links and images, since I know they won't include a new filing. I've also told it to ignore internal coding. But I didn't want it to ignore \"all typical date strings\", because that might be included in a new filing. Instead, I gave it a pattern to look for by checking \"Ignore userdefined strings\", then typing in this pattern. (See figure 5)\n\nThis expression means look for the word \"Generated\", then anything, then four digits in a row. If this is the only thing that changed in the page, then Website Watcher won't consider the page changed.\n\nAnother feature I like is that the program archives the most recent copy of the page. When there is a change, Website Watcher alerts you and then saves a new copy with the changes highlighted in yellow. In this case the phrase \"(As of March 31, 2004)\" has been highlighted and formatted as italic in my viewer. (See figure 6)\n\nFor the Bush-Cheney fund-raisers, called Pioneers, it highlights new last names. It can also show you what has been deleted from a page at the end.\n\nRegex macro.\n\nThere are many more advanced features I haven't explored. Among them are options to e-mail copies of the changed page and run programs, such as a Perl script, when a change is identified.\n\nBut I have to go. Website Watcher just beeped to let me know that the Bush campaign filed an amendment to its April report.",
+      "summary": "This article explains how journalists covering presidential campaign finance use Website Watcher, a web monitoring utility, to track Federal Election Commission filings that candidates must report monthly by the 20th of each month. The tool helps reporters stay competitive by automatically alerting them when FEC finance data is posted online.",
       "keywords": [
         "journalism",
         "monitoring",
-        "automation"
+        "finance"
       ],
       "topics": [
+        "Investigative Methods",
         "Government & Politics",
-        "Technology",
-        "Investigative Methods"
+        "Technology"
       ],
       "technologies": [
         "Website Watcher",
-        "Perl"
+        "World Wide Web",
+        "Internet"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -441,7 +442,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -450,28 +451,28 @@
       "kicker": "IRE AWARDS",
       "author_name": "Andrea Lorenz",
       "author_title": "Contributing Editor",
-      "affiliation": "IRE and NICAR",
-      "full_text": "Winners\n\nThe article won second place in the Associated Press Sports Editors investigative reporting category. (See Story No. 20338)\n\n\"Damaged Lives: Lead's Toxic Toll,\" Detroit Free Press, Emilia Askari, Tina Lam, Megan Christensen, Marsha Low, Hugh McDiarmid, Jr., Dan Shine, Shawn Windsor and Wendy Wendland-Bowyer\n\nA team of reporters investigated the contamination from lead smelters and leaded gasoline. They found government agencies neglecting to clean up lead in neighborhoods and test children for lead poisoning.\n\nThey used Access to analyze a Michigan Department of Community Health database for children tested for lead poisoning and mapping software to show the results of their soil tests. (See Story No. 20369)\n\n\"Shell Game,\" The Times-Picayune, Aaron Kuriloff and Jeffrey Meitrodt.\n\nThis series investigated $2 billion in court judgments against the state in favor of oyster farmers. The reporters found the awards to be either unjustified or excessive. Using tax and harvest records of oyster farms, court documents and sales data, they built tables in Excel to show results of a project initiated by the state to rebuild the coast. They found oyster beds were doing better - although oyster farmers claimed they were destroyed - than before the project.\n\nThe series won the Louisiana Press Association investigative award, and the Associated Press/Louisiana-Mississippi story of the year. (See Story No. 20608)\n\n\"Silent Alarm,\" The Kansas City Star, Karen Dillon and Mike McGraw\n\nThis series provided an in-depth look at the government's handling of the Hepatitis C virus. They used Microsoft Visual FoxPro and Excel to work with some of the data. Spreadsheets containing information about people alive today with the virus contracted through blood transfusions showed the estimated mortality of these patients. Other spreadsheets showed the number of Hepatitis C cases since the 1980s that could have been prevented by the government with a test. They also created a database of medical journal articles about the virus. \"Silent Alarm\" won first place in the Kansas Press Association award for investigative reporting. (See Story No. 20921)",
-      "summary": "Three award-winning investigative journalism projects are highlighted, including investigations into lead contamination in Detroit, oyster farm compensation in Louisiana, and government handling of Hepatitis C virus cases. The articles showcase how reporters used data analysis tools and databases to uncover government negligence and questionable spending.",
+      "affiliation": "IRE",
+      "full_text": "The May-June issue of Uplink highlighted the television, special category and other media winners and finalists of IRE's annual investigative reporting contest that used computer-assisted reporting. Here we feature the daily and weekly newspaper winners and finalists that used CAR.\n\nSee the May-June issue of The IRE Journal for a full list of winners.\n\nYou can order copies of these stories and related conference tipsheets from the IRE Resource Center. Contact the center at 573-882-3364 or rescntr@ire.org and provide the number.\n\nSome of the journalists who worked on these stories also recently spoke on panels at the IRE Annual Conference in Atlanta. You can order recordings of these panels from Sound Images Inc. Contact Sound Images at 888-649-1118 or service@soundimages.net.\n\nLargest newspapers or wire service\n\n(More than 500,000 circulation)\n\nFinalists\n\n\"Pharmaceutical Roulette,\" The Washington Post, Mary Pat Flaherty and Gilbert M. Gaul\n\nWhat started as a story about Medicare drug prices turned into a widespread investigation of problems in the drug distribution system. The Post reporters uncovered an extensive network of players including doctors with sketchy histories prescribing the drugs online, felonious middlemen obtaining drugs fraudulently on the cheap, and Fortune 500 companies buying questionable drugs at bargain prices from illegal wholesalers.\n\nThe reporters built databases of Internet pharmacy sales from a variety of sources and obtained physician prescribing data.\n\nThe stories also won Best of Show in the Maryland-Delaware-D.C. Press Association Awards and first place in Investigative Reporting, Division A: Dailies over 75,000. (See Story No. 20870. To hear Flaherty speak on the Pharmaceuticals: Prescriptions for investigations panel order recording number IRE04-043)\n\n\"Stealth Merger: Drug Companies and Government Medical Research,\" Los Angeles Times, David Willman\n\nWillman investigated drug companies paying consulting fees to National Institute of Health scientists - a practice authorized by the head of the research institute. More digging revealed the consulting deals were kept private, as employees were not required to divulge payments from other sources.\n\nThe Times obtained data (13,784 pages from the NIH alone) for this series from financial-disclosure statements and other information about public employees. The information was entered by hand to create two databases.\n\nThe series also won the Worth Bingham Prize for investigative journalism. (See Story No. 20867)\n\n\"Betrayal in the Ranks,\" The Denver Post, Amy Herdy and Miles Moffeit\n\nThis series uncovered military mismanagement of sexual assault and domestic violence cases. After battling the military, The Post obtained a database of domestic abuse and sexual assault cases from the U.S. Army's Criminal Investigation Command. Along with another database compiled from U.S. Air Force sexual assault records, the Post was able to profile more than 30 cases of abuse.\n\nThe series won a Denver Society of Professional Journalists award. (See Story Nos. 20697 and 20869)\n\nLarge Newspapers\n\n(250,000-500,000 circulation)\n\nCertificate\n\n\"Crumbling Schools,\" The Miami Herald, Debbie Cenziper and Jason Grotto\n\nIn this series of articles about the Miami school district's botched construction efforts, The Miami Herald found overpriced building projects, delayed jobs, safety hazards and sketchy business deals. The reporters used a database of construction projects, the district's accounting ledger, county and city safety data, as well as paper records to build their own databases. Microsoft FoxPro, Access, Excel, ESRI ArcView and SAS helped them analyze construction costs and delays, contracts, safety violations and population statistics. (See Story No. 20155. To hear Grotto and Cenziper speak on Exposing school system failures panel order recording number IRE04-068)\n\nFinalists\n\n\"U.S. Olympians had failed drug tests,\" The Orange County Register, Scott M. Reid, William Heisel and Tony Saavedra\n\nThe reporters found that more than 100 American athletes were allowed to compete in the Olympics despite failed drug tests. Less than 40 percent of the U.S. Anti-Doping Agency's tests were given without notice though it is recommended that at least 70 percent be a surprise.\n\nReporters sorted through 10,000 paper records from 9,700 drug tests of 4,600 athletes and entered the information into Excel and Access. They matched dates of drug tests with corresponding sporting events (found through LexisNexis, fan club sites and phone calls) to find whether the athletes attended these events.\n\nThe article won second place in the Associated Press Sports Editors investigative reporting category. (See Story No. 20338)\n\n\"Damaged Lives: Lead's Toxic Toll,\" Detroit Free Press, Emilia Askari, Tina Lam, Megan Christensen, Marsha Low, Hugh McDiarmid, Jr., Dan Shine, Shawn Windsor and Wendy Wendland-Bowyer\n\nA team of reporters investigated the contamination from lead smelters and leaded gasoline. They found government agencies neglecting to clean up lead in neighborhoods and test children for lead poisoning.\n\nThey used Access to analyze a Michigan Department of Community Health database for children tested for lead poisoning and mapping software to show the results of their soil tests. (See Story No. 20369)\n\n\"Shell Game,\" The Times-Picayune, Aaron Kuriloff and Jeffrey Meitrodt.\n\nThis series investigated $2 billion in court judgments against the state in favor of oyster farmers. The reporters found the awards to be either unjustified or excessive. Using tax and harvest records of oyster farms, court documents and sales data, they built tables in Excel to show results of a project initiated by the state to rebuild the coast. They found oyster beds were doing better - although oyster farmers claimed they were destroyed - than before the project.\n\nThe series won the Louisiana Press Association investigative award, and the Associated Press/Louisiana-Mississippi story of the year. (See Story No. 20608)\n\n\"Silent Alarm,\" The Kansas City Star, Karen Dillon and Mike McGraw\n\nThis series provided an in-depth look at the government's handling of the Hepatitis C virus. They used Microsoft Visual FoxPro and Excel to work with some of the data. Spreadsheets containing information about people alive today with the virus contracted through blood transfusions showed the estimated mortality of these patients. Other spreadsheets showed the number of Hepatitis C cases since the 1980s that could have been prevented by the government with a test. They also created a database of medical journal articles about the virus. \"Silent Alarm\" won first place in the Kansas Press Association award for investigative reporting. (See Story No. 20921)",
+      "summary": "The article showcases newspaper winners and finalists from IRE's annual investigative reporting contest that used computer-assisted reporting, featuring major investigations on pharmaceutical distribution, NIH consulting deals, and military sexual assault mismanagement.",
       "keywords": [
         "investigation",
-        "data",
-        "contamination"
+        "journalism",
+        "databases"
       ],
       "topics": [
-        "Investigative Methods",
-        "Data & Databases",
-        "Health & Environment"
+        "Journalism & Newsroom",
+        "Investigative Methods"
       ],
       "technologies": [
+        "FoxPro",
         "Access",
         "Excel",
-        "FoxPro",
-        "GIS"
+        "ArcView",
+        "SAS"
       ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     }

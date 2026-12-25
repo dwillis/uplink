@@ -8,27 +8,32 @@
       "headline": "Disaster on Deadline",
       "kicker": "Crash Test",
       "author_name": "Ford Fessenden",
-      "author_title": "",
+      "author_title": "Reporter",
       "affiliation": "Newsday",
-      "full_text": "The jumbo jet that crashed in a fireball and lay burning on the rolling surface of the Atlantic off Moriches on a July night last year quickly transformed Newsday's newsroom into a rolling thunder of organized pandemonium. Reporters were dispatched to various locations including beaches, docks, airports, and police stations. Newsday's coverage of TWA 800 owes a deep debt to the technology of computer-assisted reporting. Over the next few days and as the story stretched on into weeks and months, consulting the Internet, and querying safety databases became routine. The paper reported that the plane had no indications of trouble according to Federal Aviation Administration databases. TWA had an exemplary safety record. With a focus on the human tragedy, reporters compiled biographies of 100 victims for the paper shortly after the crash. Reporters used websites and databases to follow family stories and conspiracies surrounding the crash. Newsday's database team leveraged safety databases for leads. Computer-assisted reporting was a tool that transformed public understanding of aviation safety, showcasing hard, careful work by a staff of 55 reporters.",
-      "summary": "Newsday's newsroom mobilized quickly to cover the TWA Flight 800 crash. Reporters used computer-assisted reporting (CAR) to gather data from aviation databases, which helped give a fuller understanding of the plane's safety record. The coverage won a Pulitzer Prize for its depth and immediacy.",
+      "full_text": "The jumbo jet that crashed in a fireball and lay burning on the rolling surface of the Atlantic off Moriches on a July night last year quickly transformed Newsday's newsroom into a rolling thunder of organized pandemonium. Reporters who rushed to their desks as they heard the news were dispatched to beaches and docks and neighborhoods, to airports and police stations, to government and corporate offices and hometowns.\n\nAnd to their computer screens. Newsday's Pulitzer Prize winning coverage of TWA 800 owes a deep debt to the technology of computer-assisted reporting. Over the next few days and as the story stretched on into weeks and months, hourly consultation of the Internet, and daily querying of safety databases simply became routine, at the same level of reportorial second nature as dialing a source at the FBI.\n\nWe reported immediately that this plane had no indications of trouble, according to Federal Aviation Administration databases on service difficulties and accidents and incidents. We consulted our own database of international aviation accidents initiated after Avianca crashed a jet on a Long Island hillside in 1990 - to report that TWA had an exemplary safety record, sixth best in the world in our calculation, based on the average number of flights without an accident over 10 years.\n\nMeanwhile, Long Island editor Alex Martin was deploying reporters to chronicle the enormity of the human tragedy. With Newsday's library staff running inquiries on people-tracking services Autotrack and Infotek CDB, as well as Internet people finders (librarian Nancy Altman recommends Four1 at http://www.four11.com), reporters had enough leads to compile biographies of 100 victims for Saturday's paper, two days after the crash. \"I don't know how we would have done that story without those resources,\" said Martin.\n\nReporter Lauren Terrazzano kept up with families of victims through websites quickly set up to facilitate information exchange (http://members.aol.com/hseaman275/families.html). Reporter Jessica Kowal wrote about how the crash had become a new focus for conspiracy theories by following Usenet groups and websites that cropped up to talk about the mystery (e.g., http://www.corazon.com or http://www.aci.net/kalliste/phoshead.htm.)\n\nAs the competing explanations for this crash arose, Newsday's database team would query the safety databases for leads. How many times had a fuel pump in a 747 resulted in a problem, serious or otherwise? What about cargo door incidents? Missiles? How many accidents had gone unsolved? Again, the data would inform a shoe-leather effort by Long Island desk reporters that typically involved dozens of sources and aviation experts.\n\nWe got the FAA databases on service difficulty reports and accidents and incidents from NICAR, and queried them using Foxpro. We also used landings.com (http://wwwl.drive.net/evird.acgi$pass*1092068!h-www.landings.com/landings/pages/searchntsb.html) for its search engine that helped us look through old NTSB reports, which you could look up in synopsis form on NTSB's web page. The NTSB now seems to be about to incorporate its own search engine The National Aviation and Space Administration's Aviation Safety and Reporting System has a website (http://olias.arc.nasa.gov/asrs/), but the critical information comes from its anonymous incident-reporting database. You can buy it on CD from NASA with a pretty good front end. NICAR also sells a Dbase format version. Ultimately, TWA 800 was a showcase of old-fashioned journalistic values - hard, careful work by a staff of 55 reporters. As we have found in stories ranging from falling aircraft parts to shady Miami operators masquerading as foreign airlines, computer-assisted reporting has the ability to transform public understanding of aviation safety. With this story, it became routine, and helped us keep readers informed with a depth and immediacy that would have been difficult even a year or two ago.",
+      "summary": "Newsday's coverage of the TWA Flight 800 crash demonstrates how computer-assisted reporting and database technology enabled journalists to quickly gather victim information, track safety records, and investigate competing crash theories through FAA databases, people-tracking services, and online resources.",
       "keywords": [
-        "TWA 800",
-        "aviation",
-        "Pulitzer"
+        "crash",
+        "reporting",
+        "databases"
       ],
       "topics": [
         "Public Safety",
         "Investigative Methods",
-        "Journalism & Newsroom"
+        "Data & Databases"
       ],
       "technologies": [
-        "Internet"
+        "FoxPro",
+        "dBase",
+        "AutoTrack",
+        "Internet",
+        "Usenet",
+        "World Wide Web"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
-        "verified": true
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
+        "verified": false
       }
     },
     {
@@ -38,12 +43,12 @@
       "author_name": "Deborah Nelson",
       "author_title": "Reporter",
       "affiliation": "The Seattle Times",
-      "full_text": "Despite the low-tech nature of The Seattle Times' investigation into HUD's Indian housing program, electronic journalism played a crucial role in the work that won the 1997 Pulitzer Prize for Investigative Reporting. The investigation, reported by Eric Nalder, Alex Tizon, and Deborah Nelson, highlighted pervasive waste and mismanagement in low-income housing funds amidst Native American communities. The federal aid was misdirected towards affluent tribal members' homes instead of aiding the genuinely needy. Weak regulations allowed incidences like the construction of a 5,300-square-foot house for a tribal executive right under HUD\u2019s supervision. Examples across the U.S. demonstrated overlooked violations in the use of HUD funds. Correspondingly, e-mail served as a critical information source, revealing institutional failure and regulatory oversights. Furthermore, spreadsheets and a range of electronic resources aided in the manual tracking and analysis of funding data and granted quick access to crucial details for case studies. But the investigation entailed visiting communities where access to information through traditional reporting measures was restricted.",
-      "summary": "The Seattle Times investigation into HUD's Indian housing program uncovered corruption and mismanagement, showing that funds for low-income housing were being misused. The series prompted reforms and won a Pulitzer Prize for Investigative Reporting.",
+      "full_text": "It didn't take a computer analysis to tell us something was wrong with a federal program that let an affluent tribal leader build a 5,300 square-foot home with money for needy Native Americans. In fact, the nature of The Seattle Times' investigation into HUD's Indian housing program called for more shoe leather and paper shuffling than keyboard trolling. Nonetheless, electronic journalism played an integral - if mundane - role in the work that went into the series that won the 1997 Pulitzer Prize for Investigative Reporting.\n\nThe series, published in December, was reported by Eric Nalder, Alex Tizon and myself and was edited by metro editor David Boardman. It showed pervasive waste and mismanagement of low-income housing funds at a time when more than 100,000 Native Americans are on waiting lists for basic shelter.\n\nHUD fostered the problems with deregulation policies that created huge loopholes, curtailed oversight and discouraged enforcement. As a result, federal aid was flowing into nice homes for well-connected tribal members instead of the poor.\n\nWeak regulations and even weaker oversight allowed a Washington state tribe to construct the 5,300-square-foot home for the housing authority executive director right under the noses of HUD's Seattle staff. The house was the largest in a development that featured homes with three-car garages for tribal members who didn't qualify for assistance.\n\nAn Oklahoma housing authority gave HUD-financed homes away to staff, board directors and their families. A new loophole allowed housing authorities to sell HUD homes for any price they wanted and this one set the price at nothing. (They learned how to do it from a paid consultant just days after he left his job with HUD's Indian housing office.)\n\nIn Connecticut, HUD sat idly by while a casino-rich tribe used a low-income housing grant to subsidize $400,000 homes for families that federal auditors (in a follow-up investigation to our own) determined had incomes as high as $206,000.\n\nWe had to do much of our reporting on these and other examples by visiting Indian communities across the country and knocking on doors. Most tribal housing authorities aren't subject to FOIA, and deregulation has reduced by half the records HUD compiles on them.\n\nCAR tools\n\nWhile data analysis wasn't the centerpiece of our six-month investigation, we made almost daily use of a spreadsheet, the Internet and various electronic services to track down people and information. And e-mail, of all things, turned out to be a key source of information.\n\nThe head of HUD's tribal housing program was a prolific e-mail correspondent. We could get his answers to questions as they arose and his take on issues as they evolved, even though he was often on the road.\n\nBut he also conferred frequently with his regional offices through e-mail. So early on in the investigation, I began obtaining copies of these electronic memoranda through FOIA requests and they provided some very frank, eye-opening revelations.\n\nFor example, in one series of exchanges, HUD officials were clearly having trouble finding specific rules against big houses or Jacuzzis in the new, looser regulations. In another, they were trying to find ways to bend FHA rules to allow the tribal official who built the big house to get a large enough loan to buy it. (She eventually paid $215,000 for it with the help of an FHA loan - about $45,000 less than it cost the housing authority crew to build it.)\n\nHUD also provided several years of funding data via an e-mail attachment. This included how much each tribal housing authority received on what dates for how many units of housing. I put the information in an Excel spreadsheet and then added additional fields of information by hand - such as performance indicators to see if HUD was pouring more development money into housing authorities with bad track records. (More than $200 million in the past five years had been given to 42 tribes with serious management problems.)\n\nThe spreadsheet also gave us quick access to important details for our case studies. We found HUD had just awarded $2.7 million to a Minnesota tribal housing authority, even though it was controlled by a corrupt tribal leader and misspent most of a previous $4.4 million grant.\n\n\"They must have been sitting on their brains,\" one tribal member said of HUD's actions.\n\nOther miscellaneous electronic resources: We tracked phone numbers and addresses of potential sources and subjects before traveling to other states. We used the various electronic phone services available free on the Internet as well as fee-based services like CDB Infotek and Autotrak.\n\nAnd of course the Internet was handy for easy access to HUD policies, Congressional bills and other official documents. I could download HUD inspector general reports on troubled tribal housing authorities from the IGNET website (www.sbaonline.sba.gov/ignet/).\n\nBacking up isn't hard to do\n\nOne setback: This was such a dumb mistake, I hate to own up to it, except that maybe it will serve as yet another cautionary tale about lapses in tedious but essential housekeeping tasks.\n\nI wasn't backing my Word and Excel files. For reasons that escape me now, I had convinced myself that some good fairy in the network automatically backed them up nightly.\n\nI was wrong, of course.\n\nOne afternoon, I tried to retrieve a file and it wasn't there. In fact, all the files in my housing sub-directory had disappeared. When I went searching for the backup files and realized what had happened, I swore and then I cried.\n\nWe sent the hard drive to a company specializing in such crises. But they could only retrieve long files of gibberish mixed with disjointed phrases from my original files. It was as if their spot on the hard drive had exploded like a grenade, flinging the words, like shrapnel, in all directions.\n\nI had to reconstruct two months of work from boxes full of documents, notes and (thank God) printouts. Now I've become obsessive-compulsive about backing up files. I save on my hard drive, I save on floppies, I save to the network.\n\nThe House of Representatives has put copies of Inspector General reports online. You can access the reports by going to http://www.house.gov/IG1\n\nAnd I keep the old hard drive on my desk as a reminder. Maybe I'll hang it next to the Pulitzer.",
+      "summary": "The Seattle Times' Pulitzer Prize-winning 1997 investigation exposed widespread fraud and mismanagement in HUD's Indian housing program, where federal funds intended for low-income Native Americans were diverted to affluent tribal leaders for luxury homes. Electronic tools like spreadsheets, the Internet, and FOIA requests for emails played a supporting role in the shoe-leather reporting that uncovered systemic problems including lax oversight, deregulation loopholes, and government negligence.",
       "keywords": [
-        "HUD",
         "investigation",
-        "Pulitzer"
+        "HUD",
+        "fraud"
       ],
       "topics": [
         "Investigative Methods",
@@ -52,11 +57,13 @@
       ],
       "technologies": [
         "spreadsheet",
+        "Internet",
+        "Excel",
         "Email"
       ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -67,22 +74,24 @@
       "author_name": "John McQuaid",
       "author_title": "Reporter",
       "affiliation": "The Times-Picayune",
-      "full_text": "When The Times-Picayune assigned reporters to examine global fisheries, they discovered that the issues were interconnected due to the global marketplace. This interconnectedness formed the basis for the 'Oceans of Trouble' series, which won the Pulitzer Prize for Public Service. The reporters gathered data concerning catch, economics, and fish stocks, which highlighted a drastic decline in fishing success and economic stability for fishermen. Despite extensive regulatory attempts, the fisheries were already depleted, showcasing the government's lag in addressing overfishing. CAR enabled the team to unravel these economic and social connections, despite information gaps. The study presented a stark picture of failure in fisheries management. Furthermore, digital communication platforms like 'Fishfolk' provided valuable discourse and source tracking, proving key in both framing the series and finding interview leads. This endeavor underlined not just the dire state of global fisheries but also the profound consequences of inadequate data management and policy adherence.",
-      "summary": "An investigation into the global status of fisheries by The Times-Picayune exposed alarming trends and the effects of market pressures on fish populations. This led to the Pulitzer Prize for Public Service.",
+      "full_text": "CAR catches big fish\n\nBy John McQuaid\nThe Times-Picayune\n\nWhen The Times-Picayune assigned three reporters - me, Mark Schleifstein, and Bob Marshall to look into local and global problems in fisheries, we weren't sure what to make the confusing tableau before us. News pages carried reports of scattered problems in the Gulf of Mexico region, New England, Canada, the Pacific Northwest and elsewhere. But the troubles seemed happened in diverse locales, with different cultures and distinct populations of fish.\n\nWe soon found out that the problems were connected - mainly through emerging links of the global marketplace. Neither ecosystems, nor tradition-bound local markets and communities, could keep up with growing demand and development. CAR played an important role in helping us demonstrate the economic web that connects diverse locales and fisheries together, and showing alarming trends that both policymakers and the media had not detected or had ignored. Those conclusions formed the cornerstone of our eight-part series \"Oceans of Trouble: Are the World's Fisheries Doomed?\" that won the Pulitzer Prize for Public Service.\n\nHealthy fisheries depend on two things markets and sustainable fish populations. So I set out to gather as much data on catch, economics and fish stocks as I could. Most of it came from the National Marine Fisheries Service, the federal agency that oversees fishing in federal waters, but some came from state agencies as well. I got extensive historical data on catches and their total for all important fish species in the Gulf of Mexico, and data on the aggregate regional catches from every part of the United States. Using Excel, I normalized catch values with the Consumer Price Index and studied trends across the last four decades.\n\nThe numbers showed that fishing in the Gulf and elsewhere was in the midst of a catastrophe.\n\nAfter a dramatic expansion of fishing in the 1970s and 1980s, the data showed, fishing had taken a nosedive. The most important Gulf fish had plummeted in the amount of catch, in per-pound value, or both during the preceding decade. Further reporting showed that these trends were the result of overfishing, tough new regulations to control it and an influx of cheap imported fish. Nationally, the same pattern held. What's more, the numbers of boats plying the waters had steadily climbed and remained high- meaning there were many more fishermen, but a lot less fish and money in the business than there had been 20 years ago. Many fishermen were, in fact, leaving the business and the ones still in it were barely hanging on.\n\nBut we also ran into problems. Fisheries Service data was maddeningly sketchy. The government had virtually no information on the economic or social status of fishers in the United States - almost no census data, nothing on employment levels, nothing on incomes.\n\nThe only data that could directly point to economic conditions were records of fishing licenses and the numbers of boats - data that the agencies said were probably only a rough estimate of the real number of boats out there. The quality of data on specific fisheries wasn't much better.\n\nThe Fisheries Service has data on catches and how much money they generated. But in an era when fish populations are in danger, the agency hadn't done much of the necessary biological analysis to determine whether many fish were being overexploited.\n\nThese information gaps themselves became part of the story. They illustrated not just holes in the government's information-gathering, but underlying biases and systemic problems. Agencies have traditionally managed fisheries like a big biology experiment, paying no attention to the people doing the fishing. That was fine with fishermen. Fishing is an important, but highly irregular enterprise. Crews shift regularly, some fishermen only work part of the year, and most understandably shun contact with government officials. Now, with fisheries in trouble, the entire management system had on one level broken down, and agencies did not have the information they needed to work with fishing communities.\n\nThe system was failing in another, deeper way. Agencies usually did not focus on specific populations of fish before they started to disappear- because it can take years to gather enough data to give a good picture of what's going on underwater, and because they lacked the resources. As one scientist put it, this was a \"science of elegant post-mortems.\"\n\nOne other database trick helped demonstrate this point. Looking for a way to analyze whether the government's actions to protect fisheries were working, I got a list of all fishery management plans used by the Fisheries Service for the last 20 years, including hundreds of amendments and updates. Taking this as a raw indicator of regulatory activity, I used Excel to total the amendments by plan, by region, and by year. The results indicated that the government was consistently behind the curve, producing a mind-boggling complex pile of regulations to protect fisheries only after they were depleted.\n\nSchleifstein and I also subscribed to fisheries-related mailing lists that generated dozens of messages ranging from the useful to the ridiculously arcane each day. For example, the Fishfolk listserv administered by the Massachusetts Institute of Technology brings together social scientists, managers, biologists and fishermen in a freewheeling discussion. Because they offered a mosaic of expertise and opinion, the lists were useful for developing and refining some of the framing ideas of the series. They were also useful for more mundane tasks - tracking down sources, or answering technical questions. At one point, I was curious about the origin of the fishery science terms \"recruitment\" (what happens when fish reach a catchable age) and \"year class\" (all the fish born in a given year). So I posted the question to the lists. I got dozens of responses, including one from a curious scientist who went to a library and researched the question for me. The terms originated early in the century, apparently in the work of Russian scientists. I was a little disappointed that they didn't come from college football, as some had theorized.\n\nThe Fishfolk list also provided me with one additional benefit. Trish Clay, a Fisheries Service anthropologist, was one of its founders. I was impressed with her posts to the list, and arranged via e-mail to interview her. We're now engaged to be married in October.\n\nJohn McQuaid can be reached at (202) 383-7889, or send e-mail to John.McQuaid@pressroom.com",
+      "summary": "A Times-Picayune investigation team used data analysis and CAR techniques to uncover connections between global fisheries problems across diverse regions, revealing a widespread catastrophe in the fishing industry caused by overfishing, regulations, and cheap imports. Their findings formed the basis of a Pulitzer Prize-winning eight-part series on the collapse of world fisheries.",
       "keywords": [
         "fisheries",
-        "Pulitzer",
-        "investigation"
+        "data",
+        "journalism"
       ],
       "topics": [
-        "Investigative Methods",
         "Health & Environment",
+        "Investigative Methods",
         "Data & Databases"
       ],
-      "technologies": [],
+      "technologies": [
+        "Excel"
+      ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -134,36 +143,6 @@
         "Health & Environment"
       ],
       "technologies": [],
-      "provenance": {
-        "extracted_by": "anthropic/claude-sonnet-4-6",
-        "extracted_at": "2026-07-05",
-        "verified": true
-      }
-    },
-    {
-      "id": "1997-may-car-catches-big-fish",
-      "headline": "CAR catches big fish",
-      "kicker": "Hook, line & Pulitzer",
-      "author_name": "John McQuaid",
-      "author_title": "Reporter",
-      "affiliation": "The Times-Picayune",
-      "full_text": "scientist put it, this was a \"science of elegant post-mortems.\"\n\nOne other database trick helped demonstrate this point. Looking for a way to analyze whether the government's actions to protect fisheries were working, I got a list of all fishery management plans used by the Fisheries Service for the last 20 years, including hundreds of amendments and updates. Taking this as a raw indicator of regulatory activity, I used Excel to total the amendments by plan, by region, and by year. The results indicated that the government was consistently behind the curve, producing a mind-boggling complex pile of regulations to protect fisheries only after they were depleted.\n\nSchleifstein and I also subscribed to fisheries-related mailing lists that generated dozens of messages ranging from the useful to the ridiculously arcane each day. For example, the Fishfolk listserv administered by the Massachusetts Institute of Technology brings together social scientists, managers, biologists and fishermen in a freewheeling discussion. Because they offered a mosaic of expertise and opinion, the lists were useful for developing and refining some of the framing ideas of the series. They were also useful for more mundane tasks\u2014tracking down sources, or answering technical questions. At one point, I was curious about the origin of the fishery science terms \"recruitment\" (what happens when fish reach a catchable age) and \"year class\" (all the fish born in a given year). So I posted the question to the lists. I got dozens of responses, including one from a curious scientist who went to a library and researched the question for me. The terms originated early in the century, apparently in the work of Russian scientists. I was a little disappointed that they didn't come from college football, as some had theorized. The Fishfolk list also provided me with one additional benefit. Trish Clay, a Fisheries Service anthropologist, was one of its founders. I was impressed with her posts to the list, and arranged via e-mail to interview her. We're now engaged to be married in October.",
-      "summary": "A journalist describes using databases, mailing lists, and online communities to research fisheries management, discovering that regulatory efforts consistently lagged behind fish depletion while also meeting his future spouse through professional networking.",
-      "keywords": [
-        "fisheries",
-        "research",
-        "databases"
-      ],
-      "topics": [
-        "Investigative Methods",
-        "Data & Databases",
-        "Health & Environment"
-      ],
-      "technologies": [
-        "Excel",
-        "Internet",
-        "Listserv"
-      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",

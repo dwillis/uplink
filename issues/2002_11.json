@@ -92,13 +92,13 @@
       "headline": "Data boosts crime stories",
       "kicker": "",
       "author_name": "Megan Christensen",
-      "author_title": "",
+      "author_title": "Contributing Editor",
       "affiliation": "IRE and NICAR",
-      "full_text": "For the resourceful journalist using computer-assisted reporting, there are as many great criminal justice stories waiting to be written as there are Law & Order reruns on cable. Stories about local and national crime trends often begin with the FBI's Uniform Crime Reports. The data is compiled from voluntary reports submitted by city, county, state and national law enforcement agencies. Roughly 95 percent of all police agencies report their data, which outlines crime totals and details homicides. The database also contains information about law enforcement agencies and officers, and demographics of people arrested for major crimes. A useful companion is the National Crime Victimization Survey, a Department of Justice report based on a household survey designed to estimate the incidence of crimes such as theft, robbery, assault and burglary. Journalists can use the data to estimate crimes that may not have been reported to law enforcement.",
-      "summary": "Reporters have leveraged computer-assisted reporting and data analysis, using resources such as the FBI's Uniform Crime Reports, to enhance their coverage of national and local crime trends.",
+      "full_text": "For the resourceful journalist using computer-assisted reporting, there are as many great criminal justice stories waiting to be written as there are Law & Order reruns on cable.\n\nStories about local and national crime trends often begin with the FBI's Uniform Crime Reports. The data is compiled from voluntary reports submitted by city, county, state and national law enforcement agencies. Roughly 95 percent of all police agencies report their data, which outlines crime totals and details homicides. The database also contains information about law enforcement agencies and officers, and demographics of people arrested for major crimes.\n\nA useful companion is the National Crime Victimization Survey, a Department of Justice report based on a household survey designed to estimate the incidence of crimes such as theft, robbery, assault and burglary. Journalists can use the data to estimate crimes that may not have been reported to law enforcement. Be aware that the crime reporting categories differ. Kurt Silver compares the uses of FBI data and the NCVS in \"Understanding Crime Statistics,\" available from the IRE Resource Center.\n\nReporters have also used CAR to follow suspects through the courts. Journalists at The Chicago Reporter created a database of judicial appeals to help track a police unit's homicide convictions. A neighborhood coalition claimed the police regularly relied on faulty eyewitnesses. The database was used to write the 2000 series called \"Seeking Justice.\"\n\nElectronic court records give reporters the power to evaluate outcomes in the justice system. Although most court documents are open unless a judge says otherwise, some state and federal courts have resisted providing full electronic access to data. The (Wilmington, Del.) News-Journal asked for 10 years of felony and misdemeanor data in 1997 to investigate repeat offenders. The paper won limited data after dropping identifying details from the request and promising not to use the data to find individuals. The paper still had to sue to get information on repeat offender status. A recent court ruling upheld that request but denied access to records for arrests that did not end in convictions.\n\nSome state records laws address electronic court records explicitly. See how your access law treats courts in Tapping Official Secrets, a Reporters Committee for the Freedom of the Press publication at www.rcfp.org/tapping/index.cgi.\n\nMore data sources\n\nFor federal statistics, reports on criminal justice issues and other background material, the best starting point is the U.S. Department of Justice's Bureau of Justice Statistics Web page. (www.ojp.usdoj.gov/bjs) It links to other enforcement agency sites, in case you don't find what you need here.\n\nThe Sourcebook of Criminal Justice Statistics is published annually and available on the Justice Department page. To keep up with changes in sourcebook data before the yearly edition is published, see www.albany.edu/sourcebook. The site provides downloadable Lotus (.wk1) spreadsheets for many reports.\n\nThe Federal Justice Statistics Program, a part of the BJS, compiles comprehensive information about individuals entering and leaving the criminal justice system. It reconciles and strips identifying material from agency records, including the U.S. Marshals Service, Executive Office for U.S. Attorneys, the Administrative Office of U.S. Courts, U.S. Sentencing Commission and the Federal Bureau of Prisons. Pretrial services, appeals and probation data are included.\n\nA public version of the files is provided in downloadable files. The standard analysis files, are grouped into cohorts - individuals in the system in a given fiscal year. Each year has a cohort file for several agencies' records. The Federal Justice Statistics Program provides a linking index file for combining agency data or linking between agencies, and SAS statistical program files designed to aid data analysis.\n\nFor faster, more focused searches, try the online query option or look for summary reports. Summary tables from the Compendium of Federal Justice Statistics can be downloaded as Acrobat files or spreadsheets.\n\nWhen sorting through government reports, be careful how you choose or compare statistics. Be sure to read descriptions of definitions, sources and methods used to create or analyze the numbers. The Federal Justice Statistics Program generates many spin-off reports, but some government publications are based on periodic surveys or other statistical reporting.\n\nA growing number of courts offer online docket listings with court schedules and litigant name searches. (See a list of state access systems at www.ncsc.dni.us/NCSC/TIS/TIS99/pubacs99/PublicAccesslinks.htm)\n\nPACER (http://pacer.psc.uscourts.gov) acts as a central federal docket for U.S. district courts, bankruptcy court and appeals. Users pay 7 cents per page for online access to case, party and docket information. Dial-up services can be purchased for the few courts not available on the Web.\n\nContact Megan Christensen by e-mail at megan@nicar.org.",
+      "summary": "The article provides guidance for journalists using computer-assisted reporting to investigate criminal justice stories, highlighting key data sources like the FBI's Uniform Crime Reports and National Crime Victimization Survey. It discusses how reporters have successfully used electronic court records and databases to track suspects and police practices, while noting challenges in accessing certain criminal justice data.",
       "keywords": [
-        "crime",
-        "data analysis",
+        "journalism",
+        "criminal",
         "reporting"
       ],
       "topics": [
@@ -106,10 +106,14 @@
         "Data & Databases",
         "Investigative Methods"
       ],
-      "technologies": [],
+      "technologies": [
+        "Uniform Crime Reports",
+        "Lotus 1-2-3",
+        "SAS"
+      ],
       "provenance": {
-        "extracted_by": "pre-v2",
-        "extracted_at": "",
+        "extracted_by": "anthropic/claude-sonnet-4-6",
+        "extracted_at": "2026-12-25",
         "verified": true
       }
     },
@@ -166,7 +170,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -283,7 +287,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-07-05",
-        "verified": true
+        "verified": false
       }
     },
     {

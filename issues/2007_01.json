@@ -26,7 +26,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -58,16 +58,29 @@
       }
     },
     {
+      "id": "2007-januaryfebruary-tracking-federal-funds-indian-grants-gaming-revenue-both-on-the-rise",
       "headline": "TRACKING FEDERAL FUNDS INDIAN GRANTS, GAMING REVENUE BOTH ON THE RISE",
       "kicker": "",
       "author_name": "Ziva Branstetter",
       "author_title": "Projects editor",
-      "affiliation": "Tulsa (Okla.) World",
+      "affiliation": "IRE and NICAR",
       "full_text": "Indian gaming has grown explosively during recent years. While giving few specific examples, tribes in Oklahoma claim they are putting that money to good use for programs to benefit their members. Before gaming, tribes relied almost solely on the federal government to pay for housing, medical care, education and other needs.\n\nThis led me to wonder about the relationship between tribes' gaming revenues and the funds they receive from the federal government. As tribes make more from gaming and become more self-sufficient, is there any reduction in federal funds for housing, medical care, government and the like? The answer is no, at least during the three years of data examined.\n\nWhile revenues from Indian gaming grew 30 percent nationally during fiscal years 2002 through 2004, federal grants to tribes grew 44 percent. By 2004, federal assistance to tribal organizations totaled about $7 billion; Indian gaming revenues topped $19 billion nationally. The pattern was the same in Oklahoma.\n\nI found the answer using a database called the Federal Assistance Award Data System, or FAADS, maintained by the U.S. Census Bureau and available from the IRE and NICAR Database Library, www.ire.org/datalibrary/databases/viewdatabasephp?dbaseindex=38. Covering federal financial assistance for about 600 federal programs, FAADS includes major payments to state and local governments, nonprofit agencies (including American Indian tribes), individuals and private organizations. It covers grants, loans, cooperative agreements, subsidies and other types of assistance. Although FAADS doesn't include every dime the government pays out, it comes very close to giving the big picture I was seeking.\n\nThe data, available as far back as 1983, cover the whole nation. Each year of FAADS data comes in a separate file. Also, before 2004, NICAR split the national data into two files because of the size of the database, so I had to combine those pieces first.\n\nFAADS should be a fairly easy database for beginners. You do need to spend some time reading the documentation before you get started. The column names, such as TOAT and TOR are not intuitive.\n\nOne caution: It is a large database, and, if you work in Microsoft Access, it's best to quickly slice off your state for most of your analysis. Do that by selecting records with your state's name into a new table. To get national figures without hitting Access size limits, I placed each fiscal year's data in a separate database when analyzing the whole country. It's a clunky workaround, but it gave me what I needed without waiting 15 minutes for a query.\n\nFor my statewide analysis, I decided to examine only federal grants and not include loans, insurance or direct payments for things such as veterans' benefits. My reasoning was that I wanted to isolate how much the federal government was giving to the tribe, not to individuals who had qualified for benefits essentially on their own.\n\nThe analysis was fairly simple, but the data did require some cleaning before I could start. A field called TOR, or type of recipient, contained a code that allowed me to isolate all of the payments to tribes. I selected those records into a separate table and performed a group by query on the name of the recipient. I quickly noticed that names had been entered many different ways: \"Cherokee tribe of Oklahoma,\" \"Cherokee Nation\" and \"Cherokee tribe.\" This prevented me from totaling up assistance to each tribe and was a flaw that had to be fixed.\n\nTo clean the data, I used another workaround - a trick I have used many times before. I exported all of the tribal records into a Microsoft Excel file. (In Access, just right click on the table, choose \"export\" and save as an Excel file.) Then I used Excel's autofilter function to filter on the name field, make a change to the first record and copy that change down the column in one sweep so that the names were standardized. For example, when I filtered on the name Cherokee tribe, I changed all instances to Cherokee Nation, and so on for each name variation. I'm sure there is a better way to do this by writing elegant SQL code, but it would probably take just as long for me to figure that out. This works well for a smaller file. Luckily, my file of tribal grants during the three years contained about 7,000 records, so it was small enough for this process. (The limit for each Excel worksheet is 65,536 rows.)\n\nStandardizing the name fields took a few days, but when I was finished, I could quickly see how much each tribe received. Using the action date field in FAADS, I totaled the grant funding by each year to find out whether the total was going up or down. To find out where all that money was going, I used two fields: the name of the federal agency making the grant (fieldname: FAN) and the project description (fieldname: PROJDES).\n\nThose fields didn't tell me enough about the programs, so I used the grant's program number listed in FAADS to look up more information in the federal Catalog of Federal Domestic Assistance. The catalog is available online at www.cfda.gov. I looked up the largest ones - where most of the money was going. The catalog told me who was eligible for the grant, what restrictions governed its use and some examples of funded projects. This information would be important if you had a concern that a grant was being used improperly.\n\nOn a side note, another database available from the Database Library will tell you whether auditors had concerns about the way recipients were spending these grants. I decided not to expand my story to include that database, called the Federal Audit Clearinghouse Single Audit Database (www.ire.org/datalibrary/databases/viewdatabase.php?dbaseindex=42) because I was interested in funding patterns over time. The single audit database is a great resource if you are interested in examining whether entities receiving federal funds in your state are spending the money wisely.\n\nOnce I had all the data I needed from FAADS, I turned to the National Indian Gaming Commission, which releases national revenue and figures by region, but not by state. For state totals, I used the Indian Gaming Industry Report, which is produced by Alan Meister, an economist with Analysis Group Inc. This report has been used by various government agencies and the media as an authoritative source on the industry. Unfortunately, the report does not include revenue figures for individual tribes. A few tribes release that information, but most in Oklahoma do not.\n\nI plugged the national gaming figures and the overall grant numbers into a simple Excel spreadsheet to track the percentage increase. In a separate spreadsheet, I plugged in the name of each Oklahoma tribe, the number of in-state members and the grant funding the tribe received. This allowed me to see that, while the largest tribes received the most in grant funds, the smaller tribes actually were the big winners. The tiny Modoc tribe with 120 members in Oklahoma received more than $5 million in grant funds during the three years, or $43,000 in benefits per member.\n\nOne disappointment with the story was that very few people, especially federal lawmakers, were willing to comment about the issue. In past years, several federal lawmakers have proposed \"means testing\" to determine who qualifies for tribal funds, but as tribes have gained political clout, that idea has gone nowhere in Congress.\n\nIt's also important to note that federal funding for some needs, such as education, is required by treaties between tribes and the U.S. government. I devoted a sidebar to a Cherokee Nation school that appears to be doing a great job with the federal funds it receives. Other federal support, such as funding for language preservation, is discretionary.\n\nI would encourage those who haven't used FAADS to give it a try. It's one of those big-picture databases that will allow you to see trends in government funding you won't find in any prepackaged report.\n\nContact Ziva Branstetter at Ziva.Branstetter@tulsaworld.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "Despite explosive growth in Indian gaming revenues, federal grants to tribes have increased even faster, suggesting the government has not reduced funding to tribes as they become more self-sufficient through gaming. The analysis uses the Federal Assistance Award Data System (FAADS) database to track this relationship.",
+      "keywords": [
+        "gaming",
+        "federal",
+        "tribes"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Government & Politics",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Access",
+        "Excel",
+        "FAADS"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -239,7 +252,7 @@
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
@@ -302,15 +315,22 @@
       }
     },
     {
+      "id": "2007-januaryfebruary-preliminary-speakers-list",
       "headline": "PRELIMINARY SPEAKERS LIST",
       "kicker": "DON'T MISS A BEAT! 2007 CAR CONFERENCE March 8-11 IN CLEVELAND",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "Helena Bengtsson, The Center for Public Integrity Robert Benincasa, Gannett News Service Megan Clarke, The Atlanta Journal-Constitution Sarah Cohen, The Washington Post Chase Davis, Houston Chronicle Dave Davis, The (Cleveland) Plain Dealer Steve Doig, Arizona State University David Donald, IRE and NICAR Jaimi Dowdell, St. Louis Post-Dispatch Carolyn Edds, St. Petersburg (Fla.) Times Alletta Emeno, The Philadelphia Inquirer Matthew Ericson, The New York Times Robert Gebeloff, The (Newark, N.J.) Star-Ledger Jason Grotto, The Miami Herald Doug Haddix, The Columbus Dispatch Brian Hamman, Columbia Missourian David Herzog, Missouri School of Journalism Brant Houston, IRE and NICAR David Knox, Akron Beacon Journal Jennifer LaFleur, The Dallas Morning News Daniel Lathrop, Seattle Post-Intelligencer Andrew Lehren, The New York Times David Milliron, The Atlanta Journal-Constitution Ron Nixon, The New York Times Paul Overberg, USA Today Aron Pilhofer, The New York Times Jeff Porter, IRE and NICAR Adam Clayton Powell III, USC Annenberg School for Communication Janet Roberts, The New York Times Adam Symson, E.W. Scripps Broadcast Group Maurice Tamman, Sarasota (Fla.) Herald-Tribune Tom Torok, The New York Times Jodi Upton, USA Today Matthew Waite, St. Petersburg (Fla.) Times Mary Jo Webster, Saint Paul (Minn.) Pioneer Press James Wilkerson, The Des Moines Register Derek Willis, The Washington Post\n\nApplying social network analysis to community investigations\nApplying social science methods to CAR\nAvoiding errors in CAR\nBuilding the newsroom intranet\nCAR and natural disasters\nCAR and basic math\nEditing the CAR story: Making it sing and avoiding wrong notes\nCAR and subsidies\nCAR goes international\nCity Hall and CAR\nCAR and the American Community Survey\nCovering elderly issues with data\nEditing in CAR\nCovering transportation safety with CAR\nDoing CAR in a small newsroom\nExposing ethnic injustices\nFinding data on the Net\nFOI and CAR: Successful strategies\nGetting touchdowns with CAR in sports\nHomeland security and CAR\nHousing scams and CAR\nIntroduction to statistics\nLatest tools to collect information: RSS and more\nMaking CAR work for broadcast\nMedicine and CAR\nMilitary data for investigations\nNarrative writing in CAR investigations\nNo fear: An overview of CAR and how to get started\nOnline maps for enterprise stories\nReal estate investigations in CAR\nScraping data from government Web sites\nThe latest in CAR and politics\nThe latest in visualizing data: Maps, webcams, and social network analysis\nThe latest investigations in CAR and the environment\nThinking in CAR: Approaches, methodologies and blending it with traditional reporting\nTransportation stories with CAR\nUnderstanding crime statistics and CAR\nUsing CAR to grade your school system\nUsing federal contract data for investigations\nUsing wikis and blogs in investigations\nWorker safety and CAR\n\nPRELIMINARY PANEL LIST\n\nWatch Change link to www.ire.org/training/cleveland07 for updates.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
+      "summary": "A comprehensive list of panel topics and instructors for an IRE and NICAR training conference covering computer-assisted reporting techniques across various investigative journalism areas including politics, disaster coverage, data visualization, and industry-specific investigations.",
+      "keywords": [
+        "journalism",
+        "training",
+        "investigation"
+      ],
+      "topics": [
+        "Journalism & Newsroom"
+      ],
       "technologies": [],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
@@ -319,16 +339,25 @@
       }
     },
     {
+      "id": "2007-januaryfebruary-preliminary-panel-list",
       "headline": "PRELIMINARY PANEL LIST",
       "kicker": "",
       "author_name": "",
       "author_title": "",
       "affiliation": "",
       "full_text": "Applying social network analysis to community investigations\nApplying social science methods to CAR\nAvoiding errors in CAR\nBuilding the newsroom intranet\nCAR and natural disasters\nCAR and basic math\nEditing the CAR story: Making it sing and avoiding wrong notes\nCAR and subsidies\nCAR goes international\nCity Hall and CAR\nCAR and the American Community Survey\nCovering elderly issues with data\nEditing in CAR\nCovering transportation safety with CAR\nDoing CAR in a small newsroom\nExposing ethnic injustices\nFinding data on the Net\nFOI and CAR: Successful strategies\nGetting touchdowns with CAR in sports\nHomeland security and CAR\nHousing scams and CAR\nIntroduction to statistics\nLatest tools to collect information: RSS and more\nMaking CAR work for broadcast\nMedicine and CAR\nMilitary data for investigations\nNarrative writing in CAR investigations\nNo fear: An overview of CAR and how to get started\nOnline maps for enterprise stories\nReal estate investigations in CAR\nScraping data from government Web sites\nThe latest in CAR and politics\nThe latest in visualizing data: Maps, webcams, and social network analysis\nThe latest investigations in CAR and the environment\nThinking in CAR: Approaches, methodologies and blending it with traditional reporting\nTransportation stories with CAR\nUnderstanding crime statistics and CAR\nUsing CAR to grade your school system\nUsing federal contract data for investigations\nUsing wikis and blogs in investigations\nWorker safety and CAR\n\nPRELIMINARY PANEL LIST\n\nWatch Change link to www.ire.org/training/cleveland07 for updates.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This is a preliminary panel list for an IRE training conference in Cleveland 2007, featuring dozens of Computer-Assisted Reporting (CAR) workshops covering topics from social network analysis to data visualization, investigative techniques, and specialized reporting areas including politics, environment, sports, and homeland security.",
+      "keywords": [
+        "CAR",
+        "training",
+        "journalism"
+      ],
+      "topics": [
+        "Journalism & Newsroom"
+      ],
+      "technologies": [
+        "RSS"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -336,16 +365,29 @@
       }
     },
     {
+      "id": "2007-januaryfebruary-new-dc-crime-map-built-on-recycled-points",
       "headline": "New D.C. crime map built on recycled points",
       "kicker": "MAPPING IT OUT THE LATEST USES OF MAPPING IN NEWS REPORTING",
       "author_name": "Dan Keating",
       "author_title": "Database editor",
       "affiliation": "The Washington Post",
       "full_text": "Is there a practical lesson to be learned from The Washington Post's recent full-page robbery map? Yes, there is. The lesson is: color printouts. The bigger, the better. Engaging editors and selling stories are survival skills for reporters. When facing those challenges, never forget the effectiveness of bright, shiny objects like colored maps and charts. I took a page from the book of my renowned former colleague Ira Chinoy, now at the University of Maryland's Philip Merrill College of Journalism. Working on a series about unsolved murders in Washington, D.C., he not only put the location dots on a map, he printed the District in segments on about a dozen 11x17-inch sheets big enough to cover his editor's entire wall. The map is still taped to the wall. The series published in December 2000 was a huge hit.\n\nFor recent robbery story, I wasn't quite so ambitious. Washington announced a \"crime emergency\" in July based largely on a surge of robberies. We get a weekly crime data dump from the city police, which we push into MS SQL Server using a Perl application written by our \"newsroom tool guy\" Ed Holzinger. The data lists each serious incident as a separate record with case number, location, offense, time of day, method (which for robbery lists the weapon used), police district and short narrative.\n\nI grabbed robberies from that data to spit out some basic analysis on busiest police districts, patterns over time and weapons used. And I did a rough first pass at geocoding them using ESRI ArcView 9.1 GIS. The most important thing I did was print out several copies of the resulting dot map in color on 11x17-inch pages. I was hoping to catch the city editor's eye, but the excitement level was much more than I anticipated.\n\nCity Editor Marcia Slacum Greene pored over the map, eyeing streets up and down across the District. I felt like a homeseller watching a prospective buyer fall in love with the kitchen. I only wished I could push the price of the story up $20,000.\n\nGreene immediately said she wanted a story on the robberies. And she wanted to publish the map. Big.\n\nI worked with police reporter Allison Klein to pick out police reports we wanted to pull on paper. The biggest holes in the electronic records are in victim and offender information - largely omitted from the electronic extracts we receive. The paper reports have to be pulled separately from each police substation, so I generated lists in each district and made sure to get examples that typified patterns I'd seen in the analysis. Getting records in the District - especially during a \"crime emergency\" when every available body is on the streets - is slow. Klein used the reports to talk to some victims. She also prowled some of the most active robbery zones to talk to passersby about the risks they endure.\n\nFrom there out, there was lots of teamwork.\n\nGeocoding shortcut saves time\n\nWhile she hit the streets, I went back over the data more thoroughly. I wanted to look over a longer time frame to see if patterns had changed. For a story three years ago, colleague Sarah Cohen had gotten a richer version of the city's crime database that included the police's geocoding of every incident for several years. So, rather than just geocoding what I had, I ran the latest records against the existing-geocoded set as a pure address match. If a robbery matched a previously geocoded address, I took the latitude-longitude point established by the police. Because the robbery locations are often accurate only to the city block on which they occurred, I also rounded off addresses to the city block and matched them again against the police-geocoded addresses. That matched most of the records. We also have in hand a copy of the city's real estate assessment file, which includes latitude-longitude points for each home. Once again, I matched the robberies to the address file and picked up the map point location for any match. I did a second pass rounded to the block.\n\nSo, I did the vast majority of the geocoding in my data management application, SAS, rather than in ArcView. The nice thing about using SAS is that my work was saved in a written program, so I could tinker and rerun it without extra effort. And when I wanted to match against the real estate file the same way I had matched the older crime records, I could reuse the program. Also, the story took longer than expected, and I had to keep going back to re-run additional offenses as we got new data each week. Running the program was a lot easier than trying to recreate my work by hand.\n\nIf a burglary report didn't match the police or assessment records, I ran it through standard geocoding using ArcView. Unfortunately, the police don't give ZIP codes with crime incidents. ESRI's Streetmap geocoding service wants ZIP codes. I created a second geocoding source without them so that ESRI would match it without complaint. I tested the geocoding of all dots by laying them against a polygon map of the police beats downloaded from the city GIS website. I did a select-by-attributes query of the dots using the police beat. I could quickly see if robberies that were supposed to be in District 3 were outside the proper polygon. The results matched up nicely for 14,031 robberies geocoded in the past four years. I played with some ways of displaying them. We ended up using two colors of dots: one for robberies with guns and one for all others. The published map included only the 2,700 robberies so far in 2006.\n\nHot spots in context\n\nTo look for change over time, I made a series of hotspot maps using ESRI Spatial Analyst. I made four using two-year groupings of robberies from 1999 through 2006. To see change, I exported them as JPEG images and converted them into an animated GIF file using a wizard in Paintshop Pro. I put the animated GIFs, along with some charts and an export of the big map, on an Intranet web page I shared with Klein and Greene and others working on the story.\n\nThe result of all the chronological review was to discover - no big change. The pattern of robberies was largely unchanged over the past eight years. We ended up publishing the hotspots from 1999-2000 next to 2005-2006 to show that the pattern had held steady over time.\n\nGraphics researcher April Umminger, with help from researcher Meg Smith, pulled robbery figures from the Uniform Crime Reports going back 20 years. The figures provided a wonderful broad context to show that the current robbery rate is nowhere near the highs of the crack epidemic in the 1980s and 1990s. They also pulled recent UCR figures for other major cities for another slice of context.\n\nOur graphic also included a pie chart of the methods used for robbery and a bar chart showing the times of day. Collectively, the map shows where, when and how. The biggest missing component was the who. We were handcuffed by the lack of available data on offenders or victims. A longer project would be needed to assemble those records to the degree that they exist.\n\nAnother shortcoming was the lack of data from the many other police departments that operate within The District, such as the Capitol Police and National Park Police. We got data from the Park Police for robberies on areas they patrol - but, amazingly, every robbery was solved. We felt it was misleading to use only solved robberies from one department while showing all robberies from another department and ended up going with only the city police information for consistency.\n\nThe final steps were done by cartographers Laris Karklis and Nate Kelso. They added two layers to the map, one of the city's new surveillance cameras that they had on hand from a different map and another polygon outline they had from a previous map showing the areas in which property values had gone up the most in the current decade.\n\nMy favorite part of the map was that everyone eagerly looked for their own neighborhood, workplace, school or entertainment hangout. I love graphics in which people look for themselves - by listing records for every school or election results for every precinct or crime information by neighborhood. I agree that the \"it's all about me\" news mindset can go too far. On the other hand, I think giving readers a chance to directly connect their lives to our stories is worth it. The great response to this map was nice confirmation.\n\nContact Dan Keating at keatingd@washpost.com",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "A Washington Post reporter explains how creating a large color-printed crime map of robberies caught editors' attention and led to a major story, demonstrating the value of visual data presentation and effective communication tactics in journalism.",
+      "keywords": [
+        "visualization",
+        "reporting",
+        "crime"
+      ],
+      "topics": [
+        "Crime & Justice",
+        "Investigative Methods",
+        "Data & Databases"
+      ],
+      "technologies": [
+        "MS SQL Server",
+        "Perl",
+        "ESRI ArcView 9.1"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
@@ -353,33 +395,55 @@
       }
     },
     {
+      "id": "2007-januaryfebruary-tuning-up-your-access-tables",
       "headline": "TUNING UP YOUR ACCESS TABLES",
       "kicker": "TECH TIP",
       "author_name": "David Herzog",
       "author_title": "",
-      "affiliation": "NICAR and Missouri School of Journalism",
+      "affiliation": "IRE and NICAR",
       "full_text": "Database indexing is like practicing good hygiene. There's nothing exciting about it, but your life will be a whole lot better if you make it a consistent habit.\n\nDatabase indexes can speed up your queries when you're sifting through your data to find specific information. They also can help make joins run more efficiently. Anyone who has ever attempted to join two unindexed tables with hundreds of thousands of records in Microsoft Access knows it can take a while to get results.\n\nFirst, a little background on how indexes work. Database indexes are very much like the index of a book, which allows the reader to quickly find information.\n\nThe basics\n\nLet's say you want to read about the Battle of Baltimore in that 900-page history of the United States that's on your book shelf. You have two options: Start at the Colonial Era and go page by page through the Revolutionary War, the Constitutional Convention, the Lewis and Clark Expedition and on to the War of 1812. Or, you can just go back to the index, look up the battle and turn to that page.\n\nIt's the same deal with database managers. If you're looking for information inside a field by using a WHERE statement, Access will look through all the records sequentially to find the ones you've specified. That's time-consuming when you have hundreds of thousands of records. If you've created an index for the field, Access looks for your criteria in the index to quickly find the appropriate records.\n\nThere are no hard rules regarding indexing, but you'll want to index the fields that you frequently search with WHERE statements or sort using ORDER BY. Also, index the fields used in your table joins. Don't index too many fields in a table - stick to three or four - because too many indexes will slow down performance. Also, don't index fields that you plan to update frequently because the indexes also will have to update themselves each time.\n\nIn addition, you will want to include a primary key - or master - index on your large tables. These primary key indexes enhance performance by speeding up basic operations.\n\nFor matching\n\nHere's how to create indexes on an Access database of property assessment records that contains two tables - properties (master list of the properties) and building types, which contains building type information. You can download the data from the IRE Web site at www.nicar.org/techtips.html. We'll join these using the which is common to both tables.\n\nLet's take care of the building types table first. In Design View, you can see the table structure, including the field name, data type and any descriptive information. Click on the field to select it, and then change its index to \"Yes (No Duplicates)\" in the properties box at the bottom left. We picked this option because the field has unique values, one for each building type.\n\nThen save your changes by returning to the Datasheet View. You won't see any difference to your table because Access indexes are invisible and stored inside the guts of your mdb file. (The primary key index, which we will create later, is an exception to this rule).\n\nNow we want to build a corresponding index in the properties table and add others.\n\nOpen the properties table in Design View (same as you did with the Building_Types table) and find the Type_Code field. In this table, set its Indexed options to \"Yes (Duplicates OK)\" because the field will contain repeats of the codes.\n\nWhile you're at it, go ahead and create similar indexes for the fields that tell us about each property's ownership: Currownr and TaxOwner.\n\nPrimary key-Take 1\n\nThe last index we'll place on the Properties table is a primary key, which will speed performance. We have two options for creating a primary key, but they both require the use of a field containing unique values.\n\nThe first option places a primary key onto an existing field; the second creates a new field that contains the unique values.\n\nWe can use the first option by placing the primary key index on the PropID field, which contains a unique identifier for each property. Put your cursor on the PropID field name and then click the Key button on the toolbar. When you switch back to the table view, Access places the primary key index on the field.\n\nPrimary key-Take 2\n\nReturn to the design view of the properties table so we can create a Primary Key using the second option.\n\nFirst, you will need to remove the Primary Key from the PropID field by right clicking on the field name and then picking Primary Key from the pop-up menu.\n\nWe're going to create a new field that will contain the Primary Key. So, with your cursor anywhere on PropID, pick Insert\\Rows from the menu and Access will create new blank field.\n\nName the field IDX (short for index) and make the data type Autonumber. (This data type starts with 1 and sequentially numbers the records.) Then apply the Primary Key to the IDX field and switch to table view. Access will prompt you to save the table first, press Yes.\n\nGood work. You've created the Primary Key field!\n\nAs you can see, it's simple to create indexes. The few minutes you spend making sure your tables are properly indexed now will save you many more later.\n\nContact David Herzog by e-mail at dherzog@nicar.org.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "This article explains how database indexing works like a book index, allowing users to quickly find specific information by searching indexed fields rather than sequentially scanning all records. It provides practical guidance on best practices for creating indexes in Microsoft Access, including which fields to index and how many indexes to maintain for optimal performance.",
+      "keywords": [
+        "indexing",
+        "database",
+        "performance"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Technology",
+        "Investigative Methods"
+      ],
+      "technologies": [
+        "Access"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",
-        "verified": true
+        "verified": false
       }
     },
     {
+      "id": "2007-januaryfebruary-patents-data-highlight-local-research-trends",
       "headline": "PATENTS DATA HIGHLIGHT LOCAL RESEARCH TRENDS",
       "kicker": "",
       "author_name": "Alex Gary",
       "author_title": "Computer-Assisted Reporting Director",
       "affiliation": "Rockford (Ill.) Register Star",
       "full_text": "Roughly 25 percent of the work force in Winnebago County, Ill., works in manufacturing, and because of the heavy reliance on job shops, our area has always been the first in and last out of a recession.\n\nThe last recession in 2002 and 2003, though mild, cost the area about 15,000 blue-collar jobs. In the 1980s, Rockford, Ill., became national news because the jobless rate topped 25 percent several times. Although times are much better, there is always a feeling the other shoe is about to drop.\n\nI was eating breakfast with an economist from Northern Illinois University in DeKalb when we started talking about using economic data to measure whether the area is preparing for the next economic downturn.\n\nOne area that we discussed was patents. It's not a perfect measure of research and development because many of the best ideas are kept by companies as trade secrets. It's also a lagging indicator. It usually takes from 18 months to three years to go from application to official patent so patents won in 2003 and 2004 really indicate research and development activity in 2000 and 2001. Still, it can help uncover which companies are investing in new products and procedures.\n\nThe U.S. Patent Office has a searchable database (www.uspto.gov/patft/index.html) where you can find the full text on patents back to 1976 and images of patents all the way back to 1790. Since March 2001, the Patent Office also has listed patent applications.\n\nThe drawback was that I could find no easy way to extract the data. I couldn't create a list of patents from an area and quickly narrow it down. It's always easiest if an agency provides a raw data file that you can analyze. In this case, I was going to have to build a spreadsheet. I decided to go back just 10 years to make it more manageable. Still, slogging through cities decidedly larger than Rockford could be a nightmare; it might be worth a call to the Patent Office to see if they can be of assistance.\n\nOnce I finished Rockford, I then searched for the second largest city - Belvidere - and only cut and pasted the inventions from Belvidere inventors that did not also have Rockford inventors. I continued on through the third largest, fourth largest, etc. until I'd gone through all of our area's cities, villages and unincorporated areas.\n\nOnce I was finished with patents, I did the same for applications, which didn't take nearly as long since the data is only available from March 2001.\n\nIn the end, I had a Microsoft Excel spreadsheet of more than 1,400 patents won in the past 10 years by inventors from my area.\n\nKey findings:\n\nThe number of local patents plummeted in the period from 2002 to 2005, while the numbers increased nationwide, which is not an encouraging sign.\n\nThe number of patent applications has increased each year since 2002, which was a good sign.\n\nThe area's most patent-happy company, the aerospace company Hamilton Sundstrand, saw the number of patents won by local inventors fall after the company was bought out by Connecticut-based United Technologies Corp. It won 30 to 40 patents a year when it was an independent company.\n\nWe ran a main story focusing on the declining number of patents and what that might mean to the area. In the main piece, we talked to Hamilton Sundstrand's head of research in Rockford about whether the takeover by United Technologies was causing a brain drain. Was the corporation moving our best and brightest to other operations?\n\nUsing our spreadsheet, we determined who has been the most inventive person in our area in the past 10 years. It turned out to be a local ophthalmologist who had received 27 patents for surgical equipment and golf technology, among other things.\n\nFinally, to make the data usable for the future, we are now running a list of patents won by local inventors each month to highlight the creative people in the area. It also tips us off to when companies are delving into new areas or ramping up product development.\n\nYou can find all of the pieces above as well as a listing of Illinois' most famous inventors (Abraham Lincoln had a patent) at www.rrstar.com/patents.\n\nContact Alex Gary at agary@smtp.registerstartower.com.",
-      "summary": "",
-      "keywords": [],
-      "topics": [],
-      "technologies": [],
+      "summary": "A journalist analyzes patent data from Winnebago County, Illinois to assess economic preparedness after the 2002-2003 recession, finding that local patents declined 2002-2005 while applications increased, with Hamilton Sundstrand seeing reduced patents post-acquisition.",
+      "keywords": [
+        "patents",
+        "manufacturing",
+        "recession"
+      ],
+      "topics": [
+        "Data & Databases",
+        "Investigative Methods",
+        "Business & Economy"
+      ],
+      "technologies": [
+        "Excel"
+      ],
       "provenance": {
         "extracted_by": "anthropic/claude-sonnet-4-6",
         "extracted_at": "2026-10-02",

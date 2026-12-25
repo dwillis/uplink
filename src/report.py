@@ -18,6 +18,7 @@ import difflib
 import json
 import re
 
+from fidelity import IssueSource, missing_bylines, problems
 from pipeline_common import (
     DATA_DIR,
     ISSUES_DIR,
@@ -174,9 +175,21 @@ def analyze_issue(stem, overrides):
         if reason:
             truncated.append({"index": i, "headline": a.get("headline", ""), "reason": reason})
 
+    # Compare the wording with the source: catches abridged or paraphrased
+    # text, which looks_truncated() can't, and signed articles that the
+    # inventory never listed, which toc_diff() can't.
+    source = IssueSource(stem)
+    unfaithful = [
+        {"index": i, "headline": a.get("headline", ""), "reason": "; ".join(problems(score))}
+        for i, (a, score) in enumerate(zip(articles, source.score_all(articles))) if problems(score)
+    ]
+    uncredited = missing_bylines(source.text, [a.get("author_name", "") for a in articles])
+
     return {
         "stem": stem,
         "data": data,
+        "unfaithful": unfaithful,
+        "uncredited": uncredited,
         "num_articles": len(articles),
         "text_chars": text_chars,
         "captured_chars": captured_chars,
@@ -341,6 +354,10 @@ def render_markdown(report):
                  f"{len(report['yellow'])} yellow, {len(report['red'])} red, "
                  f"{len(report['overridden'])} overridden")
     lines.append(f"- Articles flagged as possibly truncated: {report['total_truncated']}")
+    lines.append(f"- Articles that fail the comparison with their source: "
+                 f"{sum(len(r['unfaithful']) for r in report['results'])}")
+    lines.append(f"- Names signed in the source but credited on no article: "
+                 f"{sum(len(r['uncredited']) for r in report['results'])}")
     if report["toc_checked"]:
         lines.append(f"- TOC cross-check ran on {len(report['toc_checked'])} issue(s), "
                      f"{report['total_toc_missing']} headline(s) enumerated but not extracted")
@@ -410,6 +427,22 @@ def render_markdown(report):
                 lines.append(f"- [{t['index']}] {t['headline'][:70]} — {t['reason']}")
         lines.append("\n</details>\n")
 
+    lines.append("## Articles that fail the source comparison\n")
+    lines.append("Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved by the "
+                 "OCR and nearby ads cause some false alarms. "
+                 "Repair with `src/extract_articles.py --all --repair --batch`.\n")
+    for r in report["results"]:
+        for u in r["unfaithful"]:
+            lines.append(f"- {r['stem']} [{u['index']}] {u['headline'][:70]} — {u['reason']}")
+    lines.append("")
+
+    lines.append("## Signed in the source, credited on no article\n")
+    lines.append("Either a missing article, a co-author or contact who isn't the byline, or an OCR misspelling.\n")
+    for r in report["results"]:
+        if r["uncredited"]:
+            lines.append(f"- {r['stem']}: {', '.join(r['uncredited'])}")
+    lines.append("")
+
     if report["overridden"]:
         lines.append("## Coverage overrides in effect\n")
         for r in report["overridden"]:
@@ -427,6 +460,8 @@ def to_jsonable(report):
         "total_articles": report["total_articles"],
         "total_truncated": report["total_truncated"],
         "total_toc_missing": report["total_toc_missing"],
+        "unfaithful": {r["stem"]: r["unfaithful"] for r in report["results"] if r["unfaithful"]},
+        "uncredited": {r["stem"]: r["uncredited"] for r in report["results"] if r["uncredited"]},
         "gaps": report["gaps"],
         "fill": report["fill"],
         "red": [strip(r) for r in report["red"]],
@@ -528,6 +563,7 @@ def main():
     print(f"Coverage: {len(report['green'])} green, {len(report['yellow'])} yellow, "
           f"{len(report['red'])} red, {len(report['overridden'])} overridden")
     print(f"Possibly truncated articles: {report['total_truncated']}")
+    print(f"Articles failing the source comparison: {sum(len(r['unfaithful']) for r in report['results'])}")
     print(f"Unexplained schedule gaps: {len(report['gaps'])}")
     print(f"Wrote {REPORTS_DIR / 'report.md'} and {REPORTS_DIR / 'report.json'}")
 

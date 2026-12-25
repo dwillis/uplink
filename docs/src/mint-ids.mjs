@@ -26,6 +26,16 @@ function serialize(data) {
 
 const slugCounts = new Map();
 const usedIds = new Set();
+
+// Ids already in the corpus, including ones later in the walk: a new article
+// inserted ahead of an existing one must not mint that one's id.
+const reservedIds = new Set();
+for (const file of readdirSync(issuesDir)) {
+  if (!file.endsWith('.json')) continue;
+  const raw = readFileSync(join(issuesDir, file), 'utf8');
+  if (!raw.trim()) continue;
+  for (const a of JSON.parse(raw).articles || []) if (a.id) reservedIds.add(a.id);
+}
 let minted = 0;
 let kept = 0;
 
@@ -65,7 +75,7 @@ for (const file of readdirSync(issuesDir).sort()) {
 
     let slug = seen > 0 ? `${base}-${seen + 1}` : base;
     let bump = seen + 1;
-    while (usedIds.has(slug)) {
+    while (usedIds.has(slug) || reservedIds.has(slug)) {
       // A suffixed slug can collide with a natural one (headline ending in a
       // number); not in today's corpus, but minting must stay safe.
       bump += 1;

@@ -17,7 +17,7 @@ const FIELDS = [
   ['topics', 'string[]', 'One to three entries from a controlled 12-topic taxonomy (see data/taxonomy.json in the repository).'],
   ['technologies', 'string[]', 'Software, hardware, formats, and services mentioned in the article, normalized against a controlled vocabulary (data/technologies.json) and alias map (data/technology_aliases.json). Useful for tracing tool adoption over time.'],
   ['full_text', 'string', 'Complete article text, OCR-extracted from the original scanned PDFs. Occasional OCR artifacts remain.'],
-  ['provenance', 'object', 'How the record was produced: extracted_by (extraction model or "pre-v2" for legacy records), extracted_at, and verified (whether the extraction passed anchor checks against the source text).'],
+  ['provenance', 'object', 'How the record was produced: extracted_by (extraction model or "pre-v2" for legacy records), extracted_at, and verified (whether the wording passed an automated comparison with the OCR source text; not a human check).'],
   ['similar', '{slug, score}[]', 'Per-article JSON only: top five related articles by TF-IDF cosine similarity, computed at build time.'],
 ];
 

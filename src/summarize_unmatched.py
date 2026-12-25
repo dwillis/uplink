@@ -52,6 +52,7 @@ def generate_summary(model, article):
 
 def main():
     parser = argparse.ArgumentParser(description="Generate summaries for articles missing them")
+    parser.add_argument("--issue", nargs="+", metavar="STEM", help="Only these issues, e.g. 2001_07 2002_05")
     parser.add_argument("--dry-run", action="store_true", help="Just show articles needing summaries")
     parser.add_argument("--model", default="claude-haiku-4.5", help="LLM model to use")
     args = parser.parse_args()
@@ -60,7 +61,7 @@ def main():
     to_process = []
     total = 0
     for f in sorted(ISSUES_DIR.glob("*.json")):
-        if f.stem == "cleaned_stories":
+        if f.stem == "cleaned_stories" or (args.issue and f.stem not in args.issue):
             continue
         data = json.loads(f.read_text())
         for i, article in enumerate(data.get("articles", [])):

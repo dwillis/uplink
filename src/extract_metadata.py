@@ -165,7 +165,7 @@ def enrich_article(model, schema, system_prompt, article, lookup):
 def main():
     parser = argparse.ArgumentParser(description="Enrich articles with affiliation/topics/technologies")
     parser.add_argument("--force", action="store_true", help="Re-run for every article")
-    parser.add_argument("--issue", help="Only process one issue stem, e.g. 2001_07")
+    parser.add_argument("--issue", nargs="+", metavar="STEM", help="Only these issues, e.g. 2001_07 2002_05")
     parser.add_argument("--dry-run", action="store_true", help="Preview articles needing enrichment")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"LLM model to use (default: {DEFAULT_MODEL})")
     args = parser.parse_args()
@@ -176,7 +176,7 @@ def main():
     system_prompt = build_system_prompt(taxonomy, technologies_vocab)
     schema = build_schema(taxonomy)
 
-    files = [ISSUES_DIR / f"{args.issue}.json"] if args.issue else sorted(ISSUES_DIR.glob("*.json"))
+    files = [ISSUES_DIR / f"{stem}.json" for stem in args.issue] if args.issue else sorted(ISSUES_DIR.glob("*.json"))
     files = [f for f in files if f.stem != "cleaned_stories" and f.exists()]
 
     to_process = []

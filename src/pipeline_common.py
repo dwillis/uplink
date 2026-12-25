@@ -26,7 +26,9 @@ def parse_text_pages(stem):
         return []
     raw = path.read_text(errors="replace")
     if "\n\n---\n\n" in raw and PAGE_HEADER_RE.search(raw):
-        chunks = raw.split("\n\n---\n\n")
+        # Only a rule followed by a page header separates pages; the OCR also
+        # emits bare "---" rules inside a page.
+        chunks = re.split(r"\n\n---\n\n(?=Page \d+\s*\n)", raw)
         pages = []
         for chunk in chunks:
             body = PAGE_HEADER_RE.sub("", chunk, count=1).strip()

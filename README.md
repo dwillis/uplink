@@ -1,6 +1,6 @@
 # Uplink
 
-An archive of **Uplink**, the newsletter of the National Institute for Computer-Assisted Reporting (NICAR), published from October 1990 through March 2007: 145 issues and roughly 1,838 articles, each with headline, full text, byline, affiliation, summary, keywords, topics, and technologies mentioned. Run `uv run python src/report.py` for current, exact numbers and any outstanding data-quality issues (`reports/report.md` is checked in and updated on each run).
+An archive of **Uplink**, the newsletter of the National Institute for Computer-Assisted Reporting (NICAR), published from October 1990 through March 2007: 145 issues and roughly 1,930 articles, each with headline, full text, byline, affiliation, summary, keywords, topics, and technologies mentioned. Run `uv run python src/report.py` for current, exact numbers and any outstanding data-quality issues (`reports/report.md` is checked in and updated on each run).
 
 ## Repository structure
 
@@ -63,7 +63,12 @@ All scripts use the [llm](https://llm.datasette.io/) Python library. Anthropic m
 2. **Re-extract articles per issue** (`src/extract_articles.py`): Two-stage extraction that replaces the old single-call approach, which silently truncated output on long issues:
    - **Stage A (inventory)**: one small-output call per issue enumerates every article, its byline, and first/last words -- the response is a manifest, not full text, so it can't truncate.
    - **Stage B (extract)**: one call per article reconstructs that article's complete text from its own slice of the issue, verified against the inventory's first/last-word anchors.
+   - Existing text is reused only if its wording matches the source, not just because it is long and ends cleanly. The inventory is checked against names signed in the source, so a missed article triggers a second attempt.
    - **Assemble**: merges Stage A + B output into `issues/{stem}.json`, preserving existing `summary`/`keywords` for articles matched by headline.
+
+   - **Repair** (`--repair`): re-extracts, in place, only the articles that fail the source comparison (`src/fidelity.py`), keeping ids and headlines. A new version is accepted only if it recovers more source wording without absorbing a neighbouring article. Add `--batch` to use Anthropic's Message Batches API.
+
+   - **Recover** (`src/recover_orphans.py`): finds long passages of source text that no article claims, asks the model which article each belongs to, and re-extracts articles that lost their continuation or were missed entirely.
 
 3. **Backfill missing summaries** (`src/summarize_unmatched.py`): Finds articles that lack a summary or keywords and generates them.
 
@@ -87,6 +92,12 @@ uv run python src/extract_pdf_pages.py --missing
 
 # Re-extract issues flagged red/yellow in the report (or --all, or explicit stems)
 uv run python src/extract_articles.py --from-report
+
+# Re-extract individual articles that are abridged, paraphrased or cut at a page jump
+uv run python src/extract_articles.py --all --repair --batch
+
+# Recover continuations and whole articles that no stored article claims
+uv run python src/recover_orphans.py
 
 # Backfill any missing summaries for newly recovered articles
 uv run python src/summarize_unmatched.py
@@ -127,9 +138,12 @@ Run `uv run python src/report.py` for current numbers. As of this pipeline rewor
 
 The report's truncation flags are heuristics on the stored text alone, so they can't tell a genuinely short calendar item from an extraction cut. `uv run python src/truncation_audit.py` verifies each flagged article against its issue's OCR source (`text/*.txt`), measures roughly how much source text follows the cut, and writes `reports/truncation_audit.md` (checked in): a re-extraction worklist of confirmed truncations, separated from false alarms and ambiguous cases with evidence snippets for each.
 
+`provenance.verified` means the stored wording holds up against the OCR source: at least 70% of the article's 5-word phrases occur there, it skips no large unclaimed passages, and it doesn't stop at a "continued on page" line. It is an automated estimate, not a human check; interleaved columns and ads cause some false alarms, and it can't detect errors in the OCR itself. `uv run python src/extract_articles.py --all --refresh-verified` recomputes it.
+
 ## Utility scripts
 
 - `src/normalize_technologies.py` — Keeps the `technologies` field normalized against `data/technology_aliases.json`: `--dump` writes `reports/technology_variants.csv` for curation, `--apply` rewrites `issues/*.json`, `--check` exits nonzero on drift.
+- `src/fidelity.py` — The source comparison behind `verified`, `--repair` and two sections of the report: articles that don't match their source, and names signed in the source but credited nowhere.
 - `src/truncation_audit.py` — Measures the report's possibly-truncated flags against each issue's OCR source (`text/*.txt`) and writes `reports/truncation_audit.md` (checked in): confirmed truncations as a re-extraction worklist with estimated missing text, plus false-alarm and ambiguous lists with evidence snippets. `--all` audits every article, `--issue 2006_11` prints JSON detail.
 - `docs/src/mint-ids.mjs` — Mints the permanent `id` for any article that lacks one (idempotent; existing ids are never touched): `node docs/src/mint-ids.mjs`.
 - `src/clean.py` — Flattens `issues/*.json` into a single-file format (`issues/cleaned_stories.json`, gitignored) for an external "Beat Book" pipeline: `uv run python src/clean.py issues/`.
