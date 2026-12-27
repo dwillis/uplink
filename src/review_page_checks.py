@@ -445,6 +445,97 @@ def serve(port):
         print("stopped")
 
 
+def finish():
+    latest = load_decisions()
+    if not latest:
+        print(f"no decisions yet (nothing read from {DECISIONS_PATH})")
+        return
+    held_keys = {(it["stem"], it["index"], it["find"]) for it in build_queue()[0]}
+    by_stem = defaultdict(dict)  # stem -> {find: (index, verdict)}
+    for (stem, index, find), verdict in latest.items():
+        by_stem[stem][find] = (index, verdict)
+
+    accepted, rejected, skipped = defaultdict(set), 0, 0
+    mixed, matched = [], set()
+    for stem, decisions in sorted(by_stem.items()):
+        path = CHECKS_DIR / f"{stem}.json"
+        try:
+            check = json.loads(path.read_text())
+            changed = False
+            per_index = defaultdict(set)
+            for r in check["articles"]:
+                kept = []
+                for e in r["edits"]:
+                    # Identity is (stem, article index, find): two held edits on one
+                    # article sharing an identical find string would share a verdict
+                    # and both be pruned/accepted together. review_edits can't place
+                    # duplicates anyway ("text to find does not occur exactly once"),
+                    # so a collision means the edits were already indistinguishable.
+                    key = (stem, r["index"], e["find"])
+                    verdict = latest.get(key)
+                    if key in held_keys:
+                        per_index[r["index"]].add(verdict)
+                    if verdict is not None:
+                        matched.add(key)
+                    if verdict == "reject":
+                        rejected, changed = rejected + 1, True
+                    else:
+                        kept.append(e)
+                        if verdict == "accept":
+                            accepted[stem].add(r["index"])
+                r["edits"] = kept
+            check["articles"] = [r for r in check["articles"]
+                                 if r["edits"] or r["unreadable_or_missing"]]
+            for i, verdicts in per_index.items():
+                if "accept" in verdicts and ("skip" in verdicts or None in verdicts):
+                    mixed.append((stem, i))
+            if changed:
+                backup = REVIEW_DIR / "backup" / f"{stem}.json"
+                backup.parent.mkdir(parents=True, exist_ok=True)
+                if not backup.exists():
+                    backup.write_text(path.read_text())
+                tmp = path.with_suffix(".tmp")  # same dir, so os.replace is atomic
+                tmp.write_text(json.dumps(check, indent=2) + "\n")
+                os.replace(tmp, path)
+        except Exception as e:
+            print(f"\n{stem}: couldn't process its check file ({e}); this stem was "
+                  "skipped and its decisions stay outstanding.\n"
+                  f"Earlier stems may already have been pruned "
+                  f"(backups in {REVIEW_DIR}/backup/).\n"
+                  "Decisions were NOT archived -- fix the file and re-run --finish.")
+            return
+    mixed_set = set(mixed)
+    skipped = sum(1 for v in latest.values() if v == "skip")
+
+    if accepted:
+        clean = {s: sorted(i for i in idx if (s, i) not in mixed_set)
+                 for s, idx in accepted.items()}
+        clean = {s: idx for s, idx in clean.items() if idx}
+        if clean:
+            targets = " ".join(f"{s}:{i}" for s, idx in sorted(clean.items()) for i in idx)
+            print(f"\nAccepted. Make their edits with:\n\n"
+                  f"  uv run python src/check_pages.py --apply {targets} --include-held\n")
+            print("Then check `git diff issues/` before committing.")
+    if mixed:
+        mixed_names = ", ".join(f"{s}:{i}" for s, i in mixed)
+        print(f"\nWARNING mixed verdicts on {mixed_names}: --include-held makes ALL held\n"
+              "edits of these articles, including the ones you did not accept. Apply them\n"
+              "by hand instead (edit the issue JSON or re-review).")
+    orphans = set(latest) - matched
+    if orphans:
+        print(f"\n{len(orphans)} decision(s) matched nothing in the check files")
+    undecided = len(held_keys - set(latest))
+    tally = f"{skipped} skip(s) recorded"
+    if undecided:
+        tally += f", {undecided} held edit(s) left undecided"
+    print(f"\n{rejected} rejected edit(s) pruned from the check files "
+          f"(backups in {REVIEW_DIR}/backup/), {tally}.")
+    write_summary()
+    archive = REVIEW_DIR / f"decisions-{time.strftime('%Y%m%d-%H%M%S')}.jsonl"
+    DECISIONS_PATH.rename(archive)
+    print(f"Report rebuilt (reports/page_checks.md); decisions archived to {archive.name}.")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Review held page-check edits against their scans")
     ap.add_argument("--list", action="store_true", help="Print the held-edit queue as JSON")
@@ -460,6 +551,9 @@ def main():
         return
     if args.serve:
         serve(args.port)
+        return
+    if args.finish:
+        finish()
         return
     ap.error("pass --list, --serve or --finish")
 
