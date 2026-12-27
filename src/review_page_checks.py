@@ -259,7 +259,168 @@ class ReviewHandler(BaseHTTPRequestHandler):
         pass  # keep the terminal for finish output
 
 
-PAGE = """<!doctype html><title>pending</title>placeholder"""
+PAGE = """<!doctype html>
+<meta charset="utf-8">
+<title>Uplink page-check review</title>
+<style>
+  :root { --del:#f8d7da; --ins:#d4edda; --ink:#212529; --line:#ccc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 -apple-system, sans-serif; color:var(--ink); }
+  header { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line);
+           padding:.4rem .8rem; display:flex; gap:1rem; align-items:center; }
+  header .title { font-weight:600; }
+  header .grow { flex:1; }
+  button { font:inherit; padding:.25rem .7rem; cursor:pointer; }
+  .accept { background:var(--ins); } .reject { background:var(--del); }
+  main { display:flex; height:calc(100vh - 45px); }
+  #scan { flex:1; overflow:auto; background:#555; text-align:center; }
+  #scan img { margin:10px auto; display:block; width:60%; background:#fff; }
+  #noscan { color:#eee; padding:2rem; font-size:18px; }
+  #edit { flex:1; overflow:auto; padding:.8rem 1rem; }
+  .badge { display:inline-block; padding:.1rem .5rem; border-radius:.7rem;
+           background:#fff3cd; font-size:12px; margin-left:.5rem; }
+  .note { background:#e2e3e5; padding:.5rem .7rem; border-radius:.3rem; margin:.6rem 0; }
+  pre { white-space:pre-wrap; font:13px/1.5 ui-monospace, monospace;
+        border:1px solid var(--line); border-radius:.3rem; padding:.6rem .8rem; overflow-wrap:anywhere; }
+  del { background:var(--del); text-decoration:line-through; }
+  ins { background:var(--ins); text-decoration:none; }
+  #done { font-size:20px; margin:2rem; }
+</style>
+<header>
+  <span class="title" id="headline"></span>
+  <button id="prevE">&#8592;</button><button id="nextE">&#8594;</button>
+  <span id="progress"></span>
+  <span class="grow"></span>
+  <button id="zoomOut">&#8722;</button><button id="zoomIn">+</button>
+  <button id="prevP">&#9664; page</button><span id="pageNo"></span><button id="nextP">page &#9654;</button>
+  <button id="undo">Undo (u)</button>
+</header>
+<main>
+  <div id="scan"><img id="img" alt="scan"><div id="noscan" hidden>scan not found (no PDF for this issue)</div></div>
+  <div id="edit">
+    <div>held: <span class="badge" id="held"></span> &nbsp; reason: <b id="reason"></b></div>
+    <div class="note" id="note" hidden></div>
+    <h4>stored (find)</h4><pre id="find"></pre>
+    <h4>print (replace)</h4><pre id="replace"></pre>
+    <p>
+      <button class="accept" id="accept">Accept (a)</button>
+      <button class="reject" id="reject">Reject (r)</button>
+      <button id="skip">Skip (s)</button>
+    </p>
+    <div id="done" hidden></div>
+  </div>
+</main>
+<script>
+let items = [], i = 0, total = 0, remaining = 0, zoom = 60, busy = false;
+const $ = id => document.getElementById(id);
+
+async function load(startAt) {
+  const d = await (await fetch("/api/queue")).json();
+  items = d.items; total = d.total; remaining = d.remaining; i = startAt || 0;
+  show();
+}
+function span(tag, text) {
+  if (tag === "eq") return document.createTextNode(text);
+  const el = document.createElement(tag === "del" ? "del" : "ins");
+  el.textContent = text; return el;
+}
+function show() {
+  if (i >= items.length) {
+    mainOff();
+    $("done").hidden = false;
+    $("done").textContent = remaining === 0
+      ? "All " + total + " edits decided. Run: uv run python src/review_page_checks.py --finish"
+      : (total - remaining) + " of " + total + " decided; rest skipped or undecided.";
+    return;
+  }
+  $("done").hidden = true;
+  const it = items[i], pn = parseInt(it.page) || 1;
+  $("headline").textContent = it.stem + " [" + it.index + "] " + it.headline;
+  $("held").textContent = it.held;
+  $("reason").textContent = it.reason + "  (scan " + it.page + ")";
+  const note = $("note"); note.hidden = !it.note;
+  if (it.note) note.textContent = "Not recoverable: " + it.note;
+  const f = $("find"), r = $("replace"); f.textContent = ""; r.textContent = "";
+  for (const [tag, text] of it.diff) {
+    if (tag !== "ins") f.appendChild(span(tag, text));
+    if (tag !== "del") r.appendChild(span(tag, text));
+  }
+  $("progress").textContent = (total - remaining) + " / " + total + " decided";
+  setPage(pn);
+}
+let page = 1, pageCount = 1;
+function noScan() { return items[i] && items[i].page_count === 0; }
+function setPage(n) {
+  pageCount = items[i] ? Math.max(items[i].page_count, 1) : 1;
+  if (noScan()) {  // missing PDF: nothing to render, but the edit stays verdict-able
+    page = 1;
+    $("img").style.display = "none";
+    $("pageNo").textContent = " no scan ";
+    $("noscan").hidden = false;
+    return;
+  }
+  $("noscan").hidden = true;
+  $("img").style.display = "";
+  page = Math.min(Math.max(n, 1), pageCount);
+  $("pageNo").textContent = " " + page + "/" + pageCount + " ";
+  $("img").src = "/page?stem=" + items[i].stem + "&page=" + page;
+  $("img").style.width = zoom + "%";
+}
+function setZoom(z) { zoom = Math.min(Math.max(z, 20), 300); if (items[i]) setPage(page); }
+function mainOff() { for (const id of ["find","replace","held","reason"]) $(id).textContent = ""; $("note").hidden = true; }
+async function verdict(v) {
+  if (busy || !items[i]) return;
+  busy = true;
+  try {
+    const it = items[i];
+    const resp = await fetch("/api/decision", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({stem: it.stem, index: it.index, find: it.find, verdict: v})})
+      .catch(() => { $("reason").textContent = "server unreachable"; });
+    if (!resp) return;  // fetch itself failed; reason already shown
+    if (!resp.ok) { $("reason").textContent = "decision failed: " + resp.status; return; }
+    const p = items.indexOf(it);
+    if (p >= 0) { remaining--; items.splice(p, 1); }
+    if (i >= items.length) i = items.length - 1;
+    if (i < 0) i = 0;
+    show();
+  } finally {
+    busy = false;
+  }
+}
+async function undo() {
+  if (busy) return;
+  busy = true;
+  try {
+    const ok = await fetch("/api/undo", {method: "POST"})
+      .catch(() => { $("reason").textContent = "server unreachable"; });
+    if (!ok) return;  // fetch itself failed; reason already shown
+    await load(i);
+  } finally {
+    busy = false;
+  }
+}
+$("accept").onclick = () => verdict("accept");
+$("reject").onclick = () => verdict("reject");
+$("skip").onclick = () => verdict("skip");
+$("undo").onclick = undo;
+$("prevE").onclick = () => { if (i > 0) i--; show(); };
+$("nextE").onclick = () => { if (i < items.length - 1) i++; show(); };
+$("prevP").onclick = () => { if (!items[i]) return; if (!noScan()) setPage(page - 1); };
+$("nextP").onclick = () => { if (!items[i]) return; if (!noScan()) setPage(page + 1); };
+$("zoomIn").onclick = () => setZoom(zoom + 15);
+$("zoomOut").onclick = () => setZoom(zoom - 15);
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.metaKey || e.ctrlKey) return;
+  const k = e.key.toLowerCase();
+  if (k === "a") verdict("accept");
+  else if (k === "r") verdict("reject");
+  else if (k === "s") verdict("skip");
+  else if (k === "u") undo();
+  else if (k === "arrowleft") $("prevE").click();
+  else if (k === "arrowright") $("nextE").click();
+});
+load();
+</script>"""
 
 
 def serve(port):
