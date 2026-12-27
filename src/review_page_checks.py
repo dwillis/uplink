@@ -15,22 +15,28 @@ Usage:
 """
 
 import argparse
+import difflib
 import json
 import os
 import re
 import sys
+import threading
 import time
 from collections import defaultdict
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, os.path.dirname(__file__))
 from check_pages import (  # noqa: E402
     CHECKS_DIR, DPI, PDF_DIR, RENDER_LOCK, load_issue, page_count, review_edits, write_summary)
+from extract_pdf_pages import render_page_png  # noqa: E402
 from fidelity import IssueSource  # noqa: E402
 from pipeline_common import TEXT_DIR, WORK_DIR  # noqa: E402
 
 REVIEW_DIR = WORK_DIR / "review"
 CACHE_DIR = REVIEW_DIR / "cache"
 DECISIONS_PATH = REVIEW_DIR / "decisions.jsonl"
+DECISION_LOCK = threading.Lock()
 
 
 def word_diff(old, new):
@@ -49,8 +55,11 @@ def word_diff(old, new):
     'one two  three'
     >>> "".join(t for _, t in word_diff("\n\nabc ", "abc "))
     '\n\nabc '
+    >>> "".join(t for tag, t in word_diff("one two  three", "one three") if tag in ("eq", "ins"))
+    'one three'
+    >>> word_diff("", "")
+    []
     """
-    import difflib
     old_t, new_t = re.findall(r"\S+\s*|\s+", old), re.findall(r"\S+\s*|\s+", new)
     out = []
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, old_t, new_t).get_opcodes():
@@ -77,8 +86,11 @@ def build_queue():
         try:
             check = json.loads(path.read_text())
             issue = load_issue(check["stem"])
-            if not (TEXT_DIR / f"{check['stem']}.txt").exists():
+            text_path = TEXT_DIR / f"{check['stem']}.txt"
+            if not text_path.exists():
                 raise FileNotFoundError(f"text/{check['stem']}.txt")
+            if not text_path.read_text(errors="replace").strip():
+                raise ValueError(f"text/{check['stem']}.txt is empty")
             source = IssueSource(check["stem"])
             pdf = PDF_DIR / f"{check['stem']}.pdf"
             pages_total = page_count(check["stem"]) if pdf.exists() else 0
@@ -107,6 +119,171 @@ def build_queue():
     return queue, unreviewable
 
 
+STEM_RE = re.compile(r"\d{4}_\d{2}")
+
+
+# Each verdict is one JSON line: stem/index/find + verdict + local timestamp.
+def record_decision(d):
+    REVIEW_DIR.mkdir(parents=True, exist_ok=True)
+    d = {**d, "at": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    with DECISION_LOCK:
+        with DECISIONS_PATH.open("a") as f:
+            f.write(json.dumps(d, ensure_ascii=False) + "\n")
+    return d
+
+
+def load_decisions():
+    """Latest verdict per (stem, index, find); malformed lines skipped."""
+    latest, bad = {}, 0
+    if DECISIONS_PATH.exists():
+        for line in DECISIONS_PATH.read_text().splitlines():
+            if not line.strip():
+                continue
+            try:
+                d = json.loads(line)
+                latest[d["stem"], d["index"], d["find"]] = d["verdict"]
+            except (json.JSONDecodeError, KeyError):
+                bad += 1
+    if bad:
+        print(f"warning: skipped {bad} malformed line(s) in {DECISIONS_PATH}", file=sys.stderr)
+    return latest
+
+
+def undo_last():
+    """Drop the most recent decision line (the file is append-only)."""
+    with DECISION_LOCK:
+        if not DECISIONS_PATH.exists():
+            return
+        lines = [l for l in DECISIONS_PATH.read_text().splitlines(keepends=True) if l.strip()]
+        if lines:
+            tmp = DECISIONS_PATH.with_suffix(".tmp")  # same dir, so os.replace is atomic
+            tmp.write_text("".join(lines[:-1]))
+            os.replace(tmp, DECISIONS_PATH)
+
+
+def page_png(stem, n):
+    if not STEM_RE.fullmatch(stem):
+        raise ValueError("bad stem")
+    cache = CACHE_DIR / f"{stem}_{n:02}_{DPI}.png"
+    if not cache.exists():
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        with RENDER_LOCK:  # PDFium is not thread-safe (check_pages.py has the same rule)
+            # Cited pages are 1-based; PDFium indexing is 0-based
+            # (check_pages.check_issue renders pdf[0] as "01.png").
+            render_page_png(PDF_DIR / f"{stem}.pdf", n - 1, cache, dpi=DPI)
+    return cache
+
+
+class ReviewHandler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"  # keep-alive; _send always sets Content-Length
+
+    def _send(self, body, content_type="application/json", status=200, headers=None):
+        data = body if isinstance(body, bytes) else body.encode()
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        for k, v in (headers or {}).items():
+            self.send_header(k, v)
+        self.send_header("Content-Length", str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
+
+    def do_GET(self):
+        parts = urlsplit(self.path)
+        path, q = parts.path, parse_qs(parts.query)
+        if path == "/":
+            self._send(PAGE, "text/html; charset=utf-8")
+        elif path == "/api/queue":
+            items = [it for it in self.server.queue
+                     if (it["stem"], it["index"], it["find"]) not in self.server.decided]
+            self._send(json.dumps({
+                "total": len(self.server.queue),
+                "remaining": len(items),
+                "unreviewable": self.server.unreviewable,
+                "items": items,
+            }, ensure_ascii=False))
+        elif path == "/page":
+            try:
+                stem, n = q["stem"][0], int(q["page"][0])
+                if not 1 <= n <= self.server.queue_pages.get(stem, 0):
+                    raise ValueError("unknown page")
+                cache = CACHE_DIR / f"{stem}_{n:02}_{DPI}.png"
+                try:
+                    cache = page_png(stem, n)
+                except (FileNotFoundError, ValueError):
+                    raise  # missing PDF or bad stem stays a 404
+                except Exception:
+                    cache.unlink(missing_ok=True)  # drop the partial render, if any
+                    self._send(b"render failed", "text/plain", 500)
+                    return
+                self._send(cache.read_bytes(), "image/png",
+                           headers={"Cache-Control": "max-age=3600"})
+            except (KeyError, ValueError, FileNotFoundError):
+                self._send(b"not found", "text/plain", 404)
+        else:
+            self._send(b"not found", "text/plain", 404)
+
+    def do_POST(self):
+        path = urlsplit(self.path).path
+        try:
+            length = int(self.headers.get("Content-Length") or 0)
+            body = json.loads(self.rfile.read(length)) if length else {}
+        except (json.JSONDecodeError, TypeError, ValueError):
+            self._send(b"bad request", "text/plain", 400)
+            return
+        if path == "/api/decision":
+            if any(k not in body for k in ("stem", "index", "find", "verdict")):
+                self._send(b"missing field", "text/plain", 400)
+                return
+            if not isinstance(body["index"], int) or isinstance(body["index"], bool):
+                self._send(b"index must be an int", "text/plain", 400)
+                return
+            d = {k: body[k] for k in ("stem", "index", "find", "verdict")}
+            if d["verdict"] not in ("accept", "reject", "skip"):
+                self._send(b"bad verdict", "text/plain", 400)
+                return
+            key = (d["stem"], d["index"], d["find"])
+            if key not in self.server.queue_keys:
+                self._send(b"edit not in queue", "text/plain", 404)
+                return
+            record_decision(d)
+            self.server.decided.add(key)
+            self._send(json.dumps({"ok": True}))
+        elif path == "/api/undo":
+            undo_last()
+            self.server.decided = set(load_decisions())
+            self._send(json.dumps({"ok": True}))
+        else:
+            self._send(b"not found", "text/plain", 404)
+
+    def log_message(self, fmt, *args):
+        pass  # keep the terminal for finish output
+
+
+PAGE = """<!doctype html><title>pending</title>placeholder"""
+
+
+def serve(port):
+    queue, unreviewable = build_queue()
+    server = ThreadingHTTPServer(("127.0.0.1", port), ReviewHandler)
+    server.queue, server.unreviewable = queue, unreviewable
+    server.decided = set(load_decisions())
+    server.queue_keys = {(it["stem"], it["index"], it["find"]) for it in queue}
+    server.queue_pages = {}
+    stems = sorted({it["stem"] for it in queue})
+    for stem in stems:
+        try:
+            server.queue_pages[stem] = page_count(stem)
+        except Exception as e:
+            print(f"warning: {stem}: can't count PDF pages ({e}); scans unavailable",
+                  file=sys.stderr)
+    print(f"{len(queue)} held edit(s), {len(server.decided)} already decided")
+    print(f"Review at http://127.0.0.1:{port}  (Ctrl-C to stop)")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("stopped")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Review held page-check edits against their scans")
     ap.add_argument("--list", action="store_true", help="Print the held-edit queue as JSON")
@@ -119,6 +296,9 @@ def main():
         queue, unreviewable = build_queue()
         print(json.dumps({"total": len(queue), "unreviewable": unreviewable, "items": queue},
                          indent=2, ensure_ascii=False))
+        return
+    if args.serve:
+        serve(args.port)
         return
     ap.error("pass --list, --serve or --finish")
 
