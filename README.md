@@ -71,6 +71,7 @@ All scripts use the [llm](https://llm.datasette.io/) Python library. Anthropic m
    - **Recover** (`src/recover_orphans.py`): finds long passages of source text that no article claims, asks the model which article each belongs to, and re-extracts articles that lost their continuation or were missed entirely.
 
    - **Check against the page scans** (`src/check_pages.py`): shows a vision model every page of an issue next to the stored text and saves exact find/replace corrections, each with its scan number, in `work/page_checks/` and `reports/page_checks.md`. Nothing in `issues/` changes until `--apply`, which holds back large removals and added text the OCR doesn't support. Use it for articles that `src/fidelity.py` flags, since that check can't tell lost text from bad OCR.
+   - **Review held edits** (`src/review_page_checks.py --serve`): walks the `HELD` edits from that report in a browser, each beside the scan page it cites, and records accept/reject/skip to `work/review/decisions.jsonl`. `--finish` then prints one `check_pages.py --apply ... --include-held` command for the accepted articles and drops the rejected edits from the check files.
 
 3. **Backfill missing summaries** (`src/summarize_unmatched.py`): Finds articles that lack a summary or keywords and generates them.
 
