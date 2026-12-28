@@ -1,6 +1,6 @@
 {
   "total_articles": 1922,
-  "total_truncated": 210,
+  "total_truncated": 212,
   "total_toc_missing": 8,
   "unfaithful": {
     "1991_02": [
@@ -24,14 +24,14 @@
       {
         "index": 2,
         "headline": "Plugging In The Dallas Morning News",
-        "reason": "skips source text equal to 54% of its length"
+        "reason": "skips source text equal to 53% of its length"
       }
     ],
     "1991_06": [
       {
         "index": 0,
         "headline": "The Safe and the Sorry, Working in Ohio",
-        "reason": "skips source text equal to 60% of its length"
+        "reason": "skips source text equal to 58% of its length"
       }
     ],
     "1992_04": [
@@ -113,22 +113,17 @@
       {
         "index": 17,
         "headline": "Join NICAR on the Internet",
-        "reason": "only 59% of phrases found in source"
+        "reason": "only 45% of phrases found in source"
       }
     ],
     "1995_11": [
       {
         "index": 9,
         "headline": "Beyond OSHA",
-        "reason": "only 68% of phrases found in source"
+        "reason": "only 67% of phrases found in source"
       }
     ],
     "1995_12": [
-      {
-        "index": 0,
-        "headline": "Hitching a free ride",
-        "reason": "stops at a 'continued on page' line"
-      },
       {
         "index": 2,
         "headline": "Legal griefs",
@@ -165,7 +160,7 @@
       {
         "index": 0,
         "headline": "Getting down to business",
-        "reason": "skips source text equal to 37% of its length"
+        "reason": "skips source text equal to 35% of its length"
       }
     ],
     "1996_10": [
@@ -201,7 +196,7 @@
       {
         "index": 4,
         "headline": "CAR assists sports writers",
-        "reason": "only 66% of phrases found in source"
+        "reason": "only 65% of phrases found in source"
       }
     ],
     "1997_05": [
@@ -229,21 +224,21 @@
       {
         "index": 5,
         "headline": "FoxPro to Access and back again",
-        "reason": "skips source text equal to 34% of its length"
+        "reason": "skips source text equal to 33% of its length"
       }
     ],
     "1998_06": [
       {
         "index": 9,
         "headline": "Boolean Logic Primer",
-        "reason": "only 66% of phrases found in source"
+        "reason": "only 64% of phrases found in source"
       }
     ],
     "1998_10": [
       {
         "index": 0,
         "headline": "CAR-covered planet",
-        "reason": "skips source text equal to 35% of its length"
+        "reason": "skips source text equal to 40% of its length"
       },
       {
         "index": 7,
@@ -277,19 +272,19 @@
       {
         "index": 19,
         "headline": "Bits, Bytes and Barks",
-        "reason": "only 44% of phrases found in source"
+        "reason": "only 45% of phrases found in source"
       }
     ],
     "1999_03": [
       {
         "index": 0,
         "headline": "Elderly evictions",
-        "reason": "skips source text equal to 40% of its length"
+        "reason": "skips source text equal to 42% of its length"
       },
       {
         "index": 12,
         "headline": "Bits Bytes and Barks",
-        "reason": "only 58% of phrases found in source"
+        "reason": "only 56% of phrases found in source"
       }
     ],
     "1999_05": [
@@ -303,28 +298,23 @@
       {
         "index": 1,
         "headline": "Welfare fails",
-        "reason": "skips source text equal to 43% of its length"
+        "reason": "skips source text equal to 45% of its length"
       },
       {
         "index": 2,
         "headline": "Kiddie donors",
-        "reason": "skips source text equal to 37% of its length"
+        "reason": "skips source text equal to 38% of its length"
       }
     ],
     "1999_11": [
       {
         "index": 0,
         "headline": "Behind school walls",
-        "reason": "skips source text equal to 38% of its length"
+        "reason": "skips source text equal to 39% of its length"
       },
       {
         "index": 3,
         "headline": "A few of the stories on school violence at the IRE Resource Center",
-        "reason": "stops at a 'continued on page' line"
-      },
-      {
-        "index": 7,
-        "headline": "Tipsheets available from the IRE Resource Center",
         "reason": "stops at a 'continued on page' line"
       }
     ],
@@ -339,7 +329,7 @@
       {
         "index": 15,
         "headline": "Predicting next Pope",
-        "reason": "only 42% of phrases found in source"
+        "reason": "only 43% of phrases found in source"
       }
     ],
     "2000_05": [
@@ -376,11 +366,6 @@
       }
     ],
     "2001_11": [
-      {
-        "index": 13,
-        "headline": "More tank stories",
-        "reason": "skips source text equal to 38% of its length"
-      },
       {
         "index": 14,
         "headline": "A pet project",
@@ -428,7 +413,7 @@
       {
         "index": 9,
         "headline": "Automating parsing",
-        "reason": "skips source text equal to 50% of its length"
+        "reason": "skips source text equal to 49% of its length"
       }
     ],
     "2002_05": [
@@ -459,7 +444,7 @@
       {
         "index": 9,
         "headline": "Access forms help build inspections database",
-        "reason": "skips source text equal to 49% of its length"
+        "reason": "skips source text equal to 50% of its length"
       }
     ],
     "2003_01": [
@@ -467,13 +452,6 @@
         "index": 11,
         "headline": "Free stats programs compare hospitals",
         "reason": "skips source text equal to 40% of its length"
-      }
-    ],
-    "2003_05": [
-      {
-        "index": 16,
-        "headline": "readme.txt (priests stories)",
-        "reason": "skips source text equal to 33% of its length"
       }
     ],
     "2003_07": [
@@ -499,7 +477,7 @@
       {
         "index": 6,
         "headline": "Delving into ancestry with SF4 data",
-        "reason": "skips source text equal to 37% of its length"
+        "reason": "skips source text equal to 38% of its length"
       }
     ],
     "2004_03": [
@@ -523,7 +501,7 @@
       {
         "index": 5,
         "headline": "Sex offenders",
-        "reason": "skips source text equal to 45% of its length"
+        "reason": "skips source text equal to 34% of its length"
       }
     ],
     "2004_07": [
@@ -575,7 +553,7 @@
       {
         "index": 0,
         "headline": "Immigrants' deadly rides",
-        "reason": "skips source text equal to 32% of its length"
+        "reason": "skips source text equal to 33% of its length"
       },
       {
         "index": 4,
@@ -621,12 +599,12 @@
       {
         "index": 7,
         "headline": "Finding surprises in drug arrest files",
-        "reason": "skips source text equal to 70% of its length"
+        "reason": "skips source text equal to 86% of its length"
       },
       {
         "index": 9,
         "headline": "Simplifying database full-text searches",
-        "reason": "skips source text equal to 34% of its length"
+        "reason": "skips source text equal to 37% of its length"
       }
     ],
     "2006_05": [
@@ -640,7 +618,7 @@
       {
         "index": 3,
         "headline": "Bits & Bytes",
-        "reason": "skips source text equal to 161% of its length"
+        "reason": "skips source text equal to 112% of its length"
       }
     ],
     "2006_09": [
@@ -654,7 +632,7 @@
       {
         "index": 4,
         "headline": "IRE Conference",
-        "reason": "skips source text equal to 93% of its length"
+        "reason": "skips source text equal to 149% of its length"
       },
       {
         "index": 7,
@@ -671,19 +649,19 @@
       {
         "index": 8,
         "headline": "DRILL FOR OIL DATA ON OPEC SITE",
-        "reason": "skips source text equal to 66% of its length"
+        "reason": "skips source text equal to 74% of its length"
       },
       {
         "index": 14,
         "headline": "TUNING UP YOUR ACCESS TABLES",
-        "reason": "skips source text equal to 37% of its length"
+        "reason": "skips source text equal to 36% of its length"
       }
     ],
     "2007_03": [
       {
         "index": 7,
         "headline": "IRE spring training",
-        "reason": "only 58% of phrases found in source"
+        "reason": "only 57% of phrases found in source"
       }
     ]
   },

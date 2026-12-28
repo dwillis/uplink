@@ -5,8 +5,8 @@
 - Issues: 145 (PDFs: 145, text: 145)
 - Articles: 1922
 - Coverage bands: 145 green, 0 yellow, 0 red, 0 overridden
-- Articles flagged as possibly truncated: 210
-- Articles that fail the comparison with their source: 109
+- Articles flagged as possibly truncated: 212
+- Articles that fail the comparison with their source: 105
 - Pairs of entries storing the same text: 0
 - Names signed in the source but credited on no article: 40
 - TOC cross-check ran on 145 issue(s), 8 headline(s) enumerated but not extracted
@@ -160,6 +160,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [16] Miami Herald promotes Gordon — very short
 
 **1995_04**
+- [2] What's affecting test scores? — no sentence-ending punctuation
 - [10] Join NICAR on the Internet — very short
 
 **1995_05**
@@ -192,6 +193,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [20] Join NICAR on the Internet — very short
 
 **1995_12**
+- [0] Hitching a free ride — no sentence-ending punctuation
 - [6] Check out IRS web site — very short
 
 **1996_02**
@@ -412,13 +414,9 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 **2002_11**
 - [2] SPOTLIGHT: — very short
 
-**2003_01**
-- [11] Free stats programs compare hospitals — no sentence-ending punctuation
-
 **2003_05**
 - [6] CAR fuels TV, other division winners — no sentence-ending punctuation
 - [15] readme.txt (Access forms) — very short
-- [16] readme.txt (priests stories) — no sentence-ending punctuation
 
 **2003_07**
 - [6] CAR gives contest winners boost — no sentence-ending punctuation
@@ -448,6 +446,7 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 - [10] Destination: Failing schools — no sentence-ending punctuation
 
 **2006_01**
+- [2] Analysis finds bias in jury picks — no sentence-ending punctuation
 - [8] Brazilian gathering — very short
 - [10] Tracking home foreclosures — no sentence-ending punctuation
 
@@ -459,6 +458,9 @@ Expected issues with no file and no confirmed non-publication note (add confirme
 
 **2006_07**
 - [0] A bumpy ride — no sentence-ending punctuation
+
+**2006_09**
+- [1] Databases show vets get uneven treatment — no sentence-ending punctuation
 
 **2006_11**
 - [14] IRE and NICAR Services — no sentence-ending punctuation
@@ -479,8 +481,8 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1991_02 [4] Census Bureau Media Seminar Schedule — only 33% of phrases found in source
 - 1991_03 [0] The Count of San Francisco — skips source text equal to 44% of its length
 - 1991_03 [1] Hartford's Toxic Front Page — skips source text equal to 36% of its length
-- 1991_03 [2] Plugging In The Dallas Morning News — skips source text equal to 54% of its length
-- 1991_06 [0] The Safe and the Sorry, Working in Ohio — skips source text equal to 60% of its length
+- 1991_03 [2] Plugging In The Dallas Morning News — skips source text equal to 53% of its length
+- 1991_06 [0] The Safe and the Sorry, Working in Ohio — skips source text equal to 58% of its length
 - 1992_04 [1] MO Education Department releases test scores to MICAR — skips source text equal to 35% of its length
 - 1992_07 [6] Tech Tips — only 26% of phrases found in source
 - 1993_01 [0] Read this before scanning text — skips source text equal to 42% of its length
@@ -492,49 +494,46 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1995_04 [2] What's affecting test scores? — stops at a 'continued on page' line
 - 1995_07 [2] Paying the bills — stops at a 'continued on page' line
 - 1995_10 [11] U.S. Patent and Trademark Office announcement — skips source text equal to 70% of its length
-- 1995_10 [17] Join NICAR on the Internet — only 59% of phrases found in source
-- 1995_11 [9] Beyond OSHA — only 68% of phrases found in source
-- 1995_12 [0] Hitching a free ride — stops at a 'continued on page' line
+- 1995_10 [17] Join NICAR on the Internet — only 45% of phrases found in source
+- 1995_11 [9] Beyond OSHA — only 67% of phrases found in source
 - 1995_12 [2] Legal griefs — only 69% of phrases found in source
 - 1996_01 [5] Linking money before the vote — stops at a 'continued on page' line
 - 1996_01 [7] From page four: Linking contributions — only 45% of phrases found in source
 - 1996_02 [13] The ABCs of CAR — only 56% of phrases found in source
 - 1996_04 [9] Two years at Pentium speed — skips source text equal to 34% of its length
-- 1996_08 [0] Getting down to business — skips source text equal to 37% of its length
+- 1996_08 [0] Getting down to business — skips source text equal to 35% of its length
 - 1996_10 [12] Excel tip: flipping data — stops at a 'continued on page' line
 - 1996_11 [1] Ready, aim, FOIA — skips source text equal to 39% of its length
 - 1996_11 [2] Electronic FOIA Amendments get mixed review — skips source text equal to 44% of its length
 - 1996_11 [17] IRE committees always are on the lookout for good volunteers — stops at a 'continued on page' line
 - 1996_11 [18] Get your training — stops at a 'continued on page' line
-- 1997_03 [4] CAR assists sports writers — only 66% of phrases found in source
+- 1997_03 [4] CAR assists sports writers — only 65% of phrases found in source
 - 1997_05 [0] Disaster on Deadline — skips source text equal to 36% of its length
 - 1997_07 [1] Papers help start CAR — skips source text equal to 31% of its length
 - 1997_12 [1] Goof-proofing CAR — skips source text equal to 30% of its length
-- 1998_04 [5] FoxPro to Access and back again — skips source text equal to 34% of its length
-- 1998_06 [9] Boolean Logic Primer — only 66% of phrases found in source
-- 1998_10 [0] CAR-covered planet — skips source text equal to 35% of its length
+- 1998_04 [5] FoxPro to Access and back again — skips source text equal to 33% of its length
+- 1998_06 [9] Boolean Logic Primer — only 64% of phrases found in source
+- 1998_10 [0] CAR-covered planet — skips source text equal to 40% of its length
 - 1998_10 [7] Jobs and Online CAR Projects notices — stops at a 'continued on page' line
 - 1998_11 [0] Census preparation — skips source text equal to 30% of its length
 - 1999_01 [7] UPCOMING BOOT CAMPS — only 57% of phrases found in source
 - 1999_01 [12] Using aviation safety documents (#677) — skips source text equal to 49% of its length
 - 1999_01 [14] Hidden hazards (#618) — stops at a 'continued on page' line
-- 1999_01 [19] Bits, Bytes and Barks — only 44% of phrases found in source
-- 1999_03 [0] Elderly evictions — skips source text equal to 40% of its length
-- 1999_03 [12] Bits Bytes and Barks — only 58% of phrases found in source
+- 1999_01 [19] Bits, Bytes and Barks — only 45% of phrases found in source
+- 1999_03 [0] Elderly evictions — skips source text equal to 42% of its length
+- 1999_03 [12] Bits Bytes and Barks — only 56% of phrases found in source
 - 1999_05 [0] Charting a flood — skips source text equal to 48% of its length
-- 1999_07 [1] Welfare fails — skips source text equal to 43% of its length
-- 1999_07 [2] Kiddie donors — skips source text equal to 37% of its length
-- 1999_11 [0] Behind school walls — skips source text equal to 38% of its length
+- 1999_07 [1] Welfare fails — skips source text equal to 45% of its length
+- 1999_07 [2] Kiddie donors — skips source text equal to 38% of its length
+- 1999_11 [0] Behind school walls — skips source text equal to 39% of its length
 - 1999_11 [3] A few of the stories on school violence at the IRE Resource Center — stops at a 'continued on page' line
-- 1999_11 [7] Tipsheets available from the IRE Resource Center — stops at a 'continued on page' line
 - 1999_12 [0] In pursuit of data — skips source text equal to 42% of its length
-- 2000_01 [15] Predicting next Pope — only 42% of phrases found in source
+- 2000_01 [15] Predicting next Pope — only 43% of phrases found in source
 - 2000_05 [8] Campaign Finance Resources — stops at a 'continued on page' line
 - 2000_05 [11] Mapping Resources — stops at a 'continued on page' line
 - 2000_10 [12] Web links — only 69% of phrases found in source
 - 2001_05 [12] Body parts industry — stops at a 'continued on page' line
 - 2001_07 [0] Dispelling a myth — skips source text equal to 84% of its length
-- 2001_11 [13] More tank stories — skips source text equal to 38% of its length
 - 2001_11 [14] A pet project — skips source text equal to 34% of its length
 - 2002_01 [1] Data updates: Trucks, Dams, OSHA, SBA — skips source text equal to 47% of its length
 - 2002_01 [3] Poor airport security — skips source text equal to 50% of its length; stops at a 'continued on page' line
@@ -543,22 +542,21 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 2002_01 [19] Ranking with Excel — stops at a 'continued on page' line
 - 2002_03 [1] Building it from scratch: WTC victim database — stops at a 'continued on page' line
 - 2002_03 [2] Mining workplace data — skips source text equal to 49% of its length
-- 2002_03 [9] Automating parsing — skips source text equal to 50% of its length
+- 2002_03 [9] Automating parsing — skips source text equal to 49% of its length
 - 2002_05 [1] Data updates — skips source text equal to 38% of its length
 - 2002_05 [2] Databases highlight tired truckers — stops at a 'continued on page' line
 - 2002_09 [3] Bits & Bytes New and updated from the Database Library — stops at a 'continued on page' line
 - 2002_11 [5] Aviation data (updated) — skips source text equal to 32% of its length
-- 2002_11 [9] Access forms help build inspections database — skips source text equal to 49% of its length
+- 2002_11 [9] Access forms help build inspections database — skips source text equal to 50% of its length
 - 2003_01 [11] Free stats programs compare hospitals — skips source text equal to 40% of its length
-- 2003_05 [16] readme.txt (priests stories) — skips source text equal to 33% of its length
 - 2003_07 [6] CAR gives contest winners boost — stops at a 'continued on page' line
 - 2003_09 [4] Breaking news help — skips source text equal to 55% of its length
 - 2004_01 [3] Bits & Bytes — skips source text equal to 102% of its length
-- 2004_01 [6] Delving into ancestry with SF4 data — skips source text equal to 37% of its length
+- 2004_01 [6] Delving into ancestry with SF4 data — skips source text equal to 38% of its length
 - 2004_03 [1] Survey helps explain heart attack survival — stops at a 'continued on page' line
 - 2004_03 [5] Tangled webs — stops at a 'continued on page' line
 - 2004_03 [18] Curl-ing apart Web documents — skips source text equal to 58% of its length
-- 2004_05 [5] Sex offenders — skips source text equal to 45% of its length
+- 2004_05 [5] Sex offenders — skips source text equal to 34% of its length
 - 2004_07 [9] Newspaper winners bank on CAR — stops at a 'continued on page' line
 - 2004_07 [15] PDF to text using XPDF — skips source text equal to 98% of its length
 - 2004_09 [4] Pollution beat book — skips source text equal to 234% of its length
@@ -566,7 +564,7 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 2005_01 [4] Disaster aid — skips source text equal to 52% of its length
 - 2005_01 [14] Setting up, stocking your data warehouse — stops at a 'continued on page' line
 - 2005_03 [1] Analysis shows feds' claims about charity — stops at a 'continued on page' line
-- 2005_09 [0] Immigrants' deadly rides — skips source text equal to 32% of its length
+- 2005_09 [0] Immigrants' deadly rides — skips source text equal to 33% of its length
 - 2005_09 [4] Global gathering — skips source text equal to 41% of its length
 - 2005_11 [4] Entries in [Philip Meyer Journalism Awards] — stops at a 'continued on page' line
 - 2005_11 [10] Destination: Failing schools — stops at a 'continued on page' line
@@ -574,17 +572,17 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 2006_01 [6] Farm story gets CAR started — skips source text equal to 32% of its length
 - 2006_03 [1] Data lifts lid on DeLay money — stops at a 'continued on page' line
 - 2006_03 [4] Campus crime — skips source text equal to 482% of its length
-- 2006_03 [7] Finding surprises in drug arrest files — skips source text equal to 70% of its length
-- 2006_03 [9] Simplifying database full-text searches — skips source text equal to 34% of its length
+- 2006_03 [7] Finding surprises in drug arrest files — skips source text equal to 86% of its length
+- 2006_03 [9] Simplifying database full-text searches — skips source text equal to 37% of its length
 - 2006_05 [7] Stats help deflate big crowd count — stops at a 'continued on page' line
-- 2006_07 [3] Bits & Bytes — skips source text equal to 161% of its length
+- 2006_07 [3] Bits & Bytes — skips source text equal to 112% of its length
 - 2006_09 [1] Databases show vets get uneven treatment — stops at a 'continued on page' line
-- 2006_11 [4] IRE Conference — skips source text equal to 93% of its length
+- 2006_11 [4] IRE Conference — skips source text equal to 149% of its length
 - 2006_11 [7] These sources speak when subjects won't — stops at a 'continued on page' line
 - 2007_01 [0] DATA REVEALS CITY WORKERS' BONUS PAY — skips source text equal to 49% of its length
-- 2007_01 [8] DRILL FOR OIL DATA ON OPEC SITE — skips source text equal to 66% of its length
-- 2007_01 [14] TUNING UP YOUR ACCESS TABLES — skips source text equal to 37% of its length
-- 2007_03 [7] IRE spring training — only 58% of phrases found in source
+- 2007_01 [8] DRILL FOR OIL DATA ON OPEC SITE — skips source text equal to 74% of its length
+- 2007_01 [14] TUNING UP YOUR ACCESS TABLES — skips source text equal to 36% of its length
+- 2007_03 [7] IRE spring training — only 57% of phrases found in source
 
 ## Entries storing the same text
 
