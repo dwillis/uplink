@@ -6,7 +6,7 @@
 - Articles: 1922
 - Coverage bands: 145 green, 0 yellow, 0 red, 0 overridden
 - Articles flagged as possibly truncated: 212
-- Articles that fail the comparison with their source: 105
+- Articles that fail the comparison with their source: 106
 - Pairs of entries storing the same text: 0
 - Names signed in the source but credited on no article: 40
 - TOC cross-check ran on 145 issue(s), 8 headline(s) enumerated but not extracted
@@ -488,6 +488,7 @@ Estimates from 5-word phrase matching (`src/fidelity.py`); columns interleaved b
 - 1993_01 [0] Read this before scanning text — skips source text equal to 42% of its length
 - 1993_08 [2] Programming? As easy as SQL — skips source text equal to 90% of its length
 - 1994_11 [1] Where do we go from here? — skips source text equal to 38% of its length
+- 1994_11 [4] Hooking into the Internet — only 60% of phrases found in source
 - 1994_12 [4] AP scores with big FEC project — skips source text equal to 44% of its length
 - 1995_01 [1] Restaurants on CAR menu — skips source text equal to 30% of its length
 - 1995_02 [2] Looking for haystacks in data — stops at a 'continued on page' line
