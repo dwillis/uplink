@@ -130,6 +130,10 @@ Ollama vision models are useful specifically for page-image work, not the text s
 
 Expect local vision models to underperform Claude on these dense two-column 1990s-2000s scans -- use them for spot-checks and gap-filling, not as the default OCR path.
 
+### Rejoining split words
+
+`src/join_split_words.py` repairs words stored with their line-end hyphen ("jour- nalists"), using the corpus's own vocabulary to choose between "journalists", "computer-assisted" and a real suspended hyphen ("small- to medium-sized"). Run it after adding or re-extracting issues: with no flags it previews, `--apply` rewrites `issues/`, and `--check` exits nonzero if any remain. Breaks it can't settle go in `data/split_word_overrides.json`.
+
 ### Building the site
 
 ```bash
