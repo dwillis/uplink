@@ -289,7 +289,7 @@
       "author_name": "",
       "author_title": "",
       "affiliation": "",
-      "full_text": "Boolean Logic Primer\n\nOR broadens the results AND narrows the results NOT narrows the results\n\ncontain at least one item)* contain all items) (results must contain A & B but no C's)\n\nA or B or C A and B and C (A and B) not C\nhurricane or surge or damage hurricane and surge and damage (hurricane and surge) not damage\n\n* An \"OR\" search would look for \"hurricane\" or \"surge\" or \"damage\" or any combination of the three words. In the illustration above, the results indicate every possible result except the combination of all three words.",
+      "full_text": "Boolean Logic Primer\n\nOR broadens the results (results must contain at least one item)*\n\nAND narrows the results (results must contain all items)\n\nNOT narrows the results (results must contain A & B but no C's)\n\nA or B or C A and B and C (A and B) not C\nhurricane or surge or damage hurricane and surge and damage (hurricane and surge) not damage\n\n* An \"OR\" search would look for \"hurricane\" or \"surge\" or \"damage\" or any combination of the three words. In the illustration above, the results indicate every possible result except the combination of all three words.",
       "summary": "A primer explaining how Boolean logic operators (OR, AND, NOT) work to broaden or narrow search results in databases and search engines.",
       "keywords": [
         "Boolean",
