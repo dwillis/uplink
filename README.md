@@ -10,7 +10,7 @@ text/       Extracted plain text (one file per issue)
 issues/     Structured JSON (one file per issue, containing all articles)
 src/        Processing scripts
 docs/       Static site generator
-data/       Shared reference data (topic taxonomy, technology vocabulary, schedule notes)
+data/       Shared reference data (topic taxonomy, technology vocabulary, author aliases, schedule notes)
 reports/    Generated validation report (reports/report.md, checked in)
 work/       Intermediate re-extraction artifacts (gitignored, safe to delete)
 ```
@@ -139,6 +139,12 @@ npm run build
 ```
 
 Output is written to `docs/build/`. The build prefers `topics`/`affiliation`/`technologies` from `issues/*.json` when present, falling back to keyword-based topic assignment for not-yet-enriched articles.
+
+`npm run dev` builds the site and serves it at `http://localhost:8000/uplink/`, the same path it has in production.
+
+The site has an overview with trend charts, pages for every issue, topic and author and for each technology named in three or more articles, and [Explore](https://dwillis.github.io/uplink/explore.html), which charts any word or phrase by year from the full text.
+
+Author pages come from `author_name`, split into individual people at build time; `issues/*.json` keeps the byline as printed. `data/author_aliases.json` merges name variants (`"Andrew Lehren": "Andy Lehren"`), splits bylines the parser can't (`["Name A", "Name B"]`), and drops bylines that aren't people (`""`). After adding issues, run `node docs/src/author-candidates.mjs` to list names that may need an alias.
 
 ## Data quality
 

@@ -1,10 +1,12 @@
-import { layout, escapeHtml, topicBadges, BASE_PATH } from './layout.mjs';
+import {
+  layout, escapeHtml, topicBadges, techBadges, authorLinks, articleHref, issueHref, issueLabel, BASE_PATH,
+} from './layout.mjs';
 
 function similarArticleItem(sim, articleMap) {
   const a = articleMap.get(sim.slug);
   if (!a) return '';
   return `<li class="similar-item">
-  <a href="${BASE_PATH}/article/${escapeHtml(a.slug)}.html">${escapeHtml(a.headline)}</a>
+  <a href="${articleHref(a)}">${escapeHtml(a.headline)}</a>
   <span class="similar-meta">${escapeHtml(a.month)} ${a.year}</span>
 </li>`;
 }
@@ -36,52 +38,43 @@ function formatFullText(text) {
   return paragraphs.map(p => `<p>${escapeHtml(p)}</p>`).join('\n');
 }
 
-export function renderArticleDetail(article, allArticles) {
-  const articleMap = new Map(allArticles.map(a => [a.slug, a]));
-  const idx = allArticles.findIndex(a => a.slug === article.slug);
-  const prev = idx > 0 ? allArticles[idx - 1] : null;
-  const next = idx < allArticles.length - 1 ? allArticles[idx + 1] : null;
+export function renderArticleDetail(article, site) {
+  const issue = site.issues.find(i => i.key === article.issue);
+  const idx = issue.articles.indexOf(article);
+  const [prev, next] = [issue.articles[idx - 1], issue.articles[idx + 1]];
+  const tech = techBadges(article, site);
 
-  const similarHtml = (article.similar || []).length > 0
-    ? `<aside class="similar-articles">
-  <h3>Similar Articles</h3>
-  <ul class="similar-list">
-    ${article.similar.map(s => similarArticleItem(s, articleMap)).join('\n')}
-  </ul>
-</aside>`
-    : '';
-
-  const prevNext = `<nav class="article-nav">
-  ${prev ? `<a href="${BASE_PATH}/article/${prev.slug}.html" class="article-nav__prev">← ${escapeHtml(prev.headline)}</a>` : '<span></span>'}
-  ${next ? `<a href="${BASE_PATH}/article/${next.slug}.html" class="article-nav__next">${escapeHtml(next.headline)} →</a>` : ''}
-</nav>`;
+  const similar = (article.similar || []).map(s => similarArticleItem(s, site.bySlug)).join('\n');
+  // Bylines that aren't a person's name ("The Editor") have no author page.
+  const byline = authorLinks(article, site) || escapeHtml(article.author_name);
+  const role = [article.author_title, article.affiliation].filter(Boolean).map(escapeHtml).join(', ');
 
   const content = `
 <article class="article-detail">
   <header class="article-header">
+    ${article.kicker ? `<p class="kicker">${escapeHtml(article.kicker)}</p>` : ''}
     <h1>${escapeHtml(article.headline)}</h1>
-    <div class="article-byline">
-      ${article.author_name ? `<span class="author">${escapeHtml(article.author_name)}</span>` : ''}
-      ${article.author_title ? `<span class="author-title">${escapeHtml(article.author_title)}</span>` : ''}
-      <span class="date">${escapeHtml(article.month)} ${article.year}</span>
-      <a href="${BASE_PATH}/article/${escapeHtml(article.slug)}.json" class="article-json-link">View as JSON</a>
-    </div>
-    <div class="article-topics">${topicBadges(article.topics)}</div>
+    <p class="article-byline">
+      ${byline ? `<span class="author">${byline}</span>` : ''}
+      ${role ? `<span>${role}</span>` : ''}
+      <a href="${issueHref(issue.key)}">${escapeHtml(issueLabel(issue))}</a>
+    </p>
   </header>
-
   ${article.summary ? `<div class="article-summary"><p>${escapeHtml(article.summary)}</p></div>` : ''}
-
   <div class="article-body">
     ${formatFullText(article.full_text)}
   </div>
 </article>
+<aside class="article-side">
+  <section><h2>Topics</h2>${topicBadges(article.topics)}</section>
+  ${tech ? `<section><h2>Technologies</h2>${tech}</section>` : ''}
+  ${similar ? `<section><h2>Similar articles</h2><ul class="similar-list">${similar}</ul></section>` : ''}
+  <p><a href="${BASE_PATH}/article/${escapeHtml(article.slug)}.json">This article as JSON</a></p>
+</aside>
+<nav class="pager" aria-label="In this issue">
+  ${prev ? `<a href="${articleHref(prev)}" rel="prev">← ${escapeHtml(prev.headline)}</a>` : '<span></span>'}
+  ${next ? `<a href="${articleHref(next)}" rel="next">${escapeHtml(next.headline)} →</a>` : ''}
+</nav>`;
 
-${similarHtml}
-${prevNext}`;
-
-  return layout({
-    title: article.headline,
-    content,
-    bodyClass: 'article-page',
-  });
+  return layout({ title: article.headline, content, section: 'issues/', bodyClass: 'article-page' });
 }

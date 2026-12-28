@@ -78,7 +78,7 @@ export function consolidate(repoRoot) {
     const issue = JSON.parse(raw);
     const articles = issue.articles || [];
 
-    for (const a of articles) {
+    for (const [position, a] of articles.entries()) {
       if (!a.headline || !a.full_text) continue;
 
       const year = issue.year || 0;
@@ -97,6 +97,8 @@ export function consolidate(repoRoot) {
       consolidated.push({
         id: a.id || slug,
         slug,
+        issue: file.replace(/\.json$/, ''),
+        position,
         year,
         month,
         monthNum,

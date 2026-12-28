@@ -1,34 +1,43 @@
-import { layout, escapeHtml, topicBadges, BASE_PATH } from './layout.mjs';
+import {
+  layout, escapeHtml, authorHref, rankedList, techHrefIfPage, chartNote, plural, MEASURE_TOGGLE,
+} from './layout.mjs';
+import { articlesByYear } from './article-group.mjs';
+import { chartFigure } from '../../static/js/charts.js';
+import { ERAS } from '../aggregate.mjs';
 
-function articleCard(article) {
-  const summaryPreview = article.summary
-    ? (article.summary.length > 180 ? article.summary.slice(0, 180) + '…' : article.summary)
-    : '';
-
-  return `<article class="article-card">
-  <h2 class="article-card__title">
-    <a href="${BASE_PATH}/article/${article.slug}.html">${escapeHtml(article.headline)}</a>
-  </h2>
-  <div class="article-card__meta">
-    ${article.author_name ? `<span class="author">${escapeHtml(article.author_name)}</span>` : ''}
-    <span class="date">${escapeHtml(article.month)} ${article.year}</span>
-  </div>
-  ${topicBadges(article.topics)}
-  <p class="article-card__summary">${escapeHtml(summaryPreview)}</p>
-</article>`;
-}
-
-export function renderTopicDetail(topic, topicArticles) {
-  const cards = [...topicArticles].reverse().map(a => articleCard(a)).join('\n');
+export function renderTopicDetail(topic, site) {
+  const eras = ERAS.map(({ from, to }) => {
+    const list = topic.articles.filter(a => a.year >= from && a.year <= to);
+    return `<div><h3>${from}–${to}</h3>${list.length
+      ? rankedList(site.topTech(list, 8), techHrefIfPage)
+      : '<p class="muted">No articles.</p>'}</div>`;
+  }).join('\n');
 
   const content = `
-<div class="page-header">
-  <h1>${escapeHtml(topic)} <span class="count">(${topicArticles.length})</span></h1>
-  <a href="${BASE_PATH}/topics/" class="back-link">← All topics</a>
-</div>
-<div class="article-list">
-${cards}
-</div>`;
+<header class="page-header">
+  <h1>${escapeHtml(topic.name)}</h1>
+  <p class="lede">${plural(topic.articles.length, 'article')}, with its highest share in ${topic.peak.year}.</p>
+</header>
+${MEASURE_TOGGLE}
+${chartFigure({
+    type: 'line', years: site.years, totals: site.totals, partial: site.partial,
+    series: [{ name: topic.name, counts: topic.counts }],
+  }, { title: `${topic.name} by year`, heading: 'h2' })}
+${chartNote(site)}
 
-  return layout({ title: topic, content });
+<section class="block">
+  <h2>The tools behind it</h2>
+  <p class="lede">Technologies mentioned most in these articles, by period.</p>
+  <div class="columns">
+${eras}
+  </div>
+</section>
+
+<section class="block">
+  <h2>Who wrote about it</h2>
+  <div class="ranked-wide">${rankedList(site.topAuthors(topic.articles, 12), authorHref)}</div>
+</section>
+
+${articlesByYear(topic.articles, site)}`;
+  return layout({ title: topic.name, content, section: 'topics/', scripts: ['charts-ui.js'] });
 }

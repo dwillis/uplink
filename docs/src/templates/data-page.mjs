@@ -1,4 +1,4 @@
-import { layout, BASE_PATH } from './layout.mjs';
+import { layout, plural, BASE_PATH } from './layout.mjs';
 
 const SITE_ORIGIN = 'https://dwillis.github.io';
 
@@ -9,7 +9,7 @@ const FIELDS = [
   ['year / month / monthNum', 'number / string / number', 'Issue date. monthNum is 1–12 for sorting; some issues cover two months (e.g. "July/August"), in which case monthNum reflects the first.'],
   ['headline', 'string', 'Article title as printed.'],
   ['kicker', 'string', 'Section label or eyebrow above the headline (e.g. "ENERGY"). Often empty.'],
-  ['author_name', 'string', 'Byline name. Empty for unsigned items (about a third of the corpus — many short listings ran without bylines).'],
+  ['author_name', 'string', 'Byline as printed. Joint bylines and name variants are kept here; the site’s author pages split and merge them using data/author_aliases.json. Empty for unsigned items (about a third of the corpus — many short listings ran without bylines).'],
   ['author_title', 'string', 'The author’s job title only.'],
   ['affiliation', 'string', 'The author’s publication or organization.'],
   ['summary', 'string', 'One-paragraph abstract, generated during archival processing.'],
@@ -21,7 +21,7 @@ const FIELDS = [
   ['similar', '{slug, score}[]', 'Per-article JSON only: top five related articles by TF-IDF cosine similarity, computed at build time.'],
 ];
 
-export function renderDataPage(count) {
+export function renderDataPage(site) {
   const corpusUrl = `${SITE_ORIGIN}${BASE_PATH}/data/uplink-articles.json`;
   const exampleArticleUrl = `${SITE_ORIGIN}${BASE_PATH}/article/1990-october-ghostbusting-in-east-st-louis.json`;
 
@@ -34,7 +34,7 @@ export function renderDataPage(count) {
   const content = `
 <div class="data-page">
   <h1>Data</h1>
-  <p>The full Uplink archive — ${count.toLocaleString('en-US')} articles from 145 issues,
+  <p>The full Uplink archive — ${plural(site.articles.length, 'article')} from ${plural(site.issues.length, 'issue')},
   October 1990 through March 2007 — is available as JSON. It documents how
   computer-assisted reporting was actually practiced as it evolved: the tools,
   the data sources, and the stories, issue by issue for sixteen years.</p>
@@ -68,6 +68,12 @@ ${rows}
 
   <h2>Notes for researchers</h2>
   <ul>
+    <li>The charts on this site use the same fields. Shares are the number of
+      articles carrying a topic or technology divided by all articles that year.
+      Technology pages merge spellings that differ only in capitals; the export
+      keeps them as tagged.</li>
+    <li>Some items were printed both alone and inside a larger column. Both
+      copies are kept, so counts include them twice.</li>
     <li>Use <code>id</code> as the stable key when tracking articles across
       corpus revisions.</li>
     <li><code>topics</code> and <code>technologies</code> are controlled
@@ -83,6 +89,6 @@ ${rows}
   return layout({
     title: 'Data',
     content,
-    bodyClass: 'data-page-body',
+    section: 'data.html',
   });
 }

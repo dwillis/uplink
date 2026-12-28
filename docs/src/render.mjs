@@ -1,53 +1,46 @@
 import { writeFileSync, mkdirSync } from 'fs';
-import { join } from 'path';
-import slugify from 'slugify';
-import { renderArticleList } from './templates/article-list.mjs';
-import { renderArticleDetail } from './templates/article-detail.mjs';
+import { join, dirname } from 'path';
+import { renderHome } from './templates/home.mjs';
+import { renderIssueList } from './templates/issue-list.mjs';
+import { renderIssueDetail } from './templates/issue-detail.mjs';
 import { renderTopicList } from './templates/topic-list.mjs';
 import { renderTopicDetail } from './templates/topic-detail.mjs';
-import { renderSearchPage } from './templates/search-page.mjs';
+import { renderTechList } from './templates/tech-list.mjs';
+import { renderTechDetail } from './templates/tech-detail.mjs';
+import { renderAuthorList } from './templates/author-list.mjs';
+import { renderAuthorDetail } from './templates/author-detail.mjs';
+import { renderArticleDetail } from './templates/article-detail.mjs';
+import { renderExplorePage, renderSearchRedirect } from './templates/explore-page.mjs';
 import { renderDataPage } from './templates/data-page.mjs';
 
-function write(filePath, content) {
-  mkdirSync(filePath.replace(/\/[^/]+$/, ''), { recursive: true });
-  writeFileSync(filePath, content, 'utf8');
-}
+export function render(site, buildDir) {
+  const write = (path, html) => {
+    const file = join(buildDir, path);
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, html, 'utf8');
+  };
+  const writeSet = (dir, items, pageName, renderPage) => {
+    for (const item of items) write(`${dir}/${pageName(item)}.html`, renderPage(item, site));
+    console.log(`Written: ${items.length} pages in ${dir}/`);
+  };
+  const slug = item => item.slug;
 
-export function render(articles, topicIndex, topicNames, buildDir) {
-  // index.html
-  write(join(buildDir, 'index.html'), renderArticleList(articles));
-  console.log('Written: index.html');
+  write('index.html', renderHome(site));
+  write('explore.html', renderExplorePage(site));
+  write('search.html', renderSearchRedirect());
+  write('data.html', renderDataPage(site));
 
-  // article/{slug}.html
-  const articleDir = join(buildDir, 'article');
-  mkdirSync(articleDir, { recursive: true });
-  for (const article of articles) {
-    write(join(articleDir, `${article.slug}.html`), renderArticleDetail(article, articles));
-  }
-  console.log(`Written: ${articles.length} article pages`);
+  write('issues/index.html', renderIssueList(site));
+  writeSet('issues', site.issues, i => i.key, renderIssueDetail);
 
-  // topics/index.html
-  const topicsDir = join(buildDir, 'topics');
-  mkdirSync(topicsDir, { recursive: true });
-  write(join(topicsDir, 'index.html'), renderTopicList(topicIndex, topicNames));
-  console.log('Written: topics/index.html');
+  write('topics/index.html', renderTopicList(site));
+  writeSet('topics', site.topics, slug, renderTopicDetail);
 
-  // topics/{slug}.html
-  for (const topic of topicNames) {
-    if (!topicIndex[topic] || topicIndex[topic].length === 0) continue;
-    const topicSlug = topic.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    const topicArticles = topicIndex[topic]
-      .map(slug => articles.find(a => a.slug === slug))
-      .filter(Boolean);
-    write(join(topicsDir, `${topicSlug}.html`), renderTopicDetail(topic, topicArticles));
-  }
-  console.log(`Written: ${topicNames.length} topic pages`);
+  write('technologies/index.html', renderTechList(site));
+  writeSet('technologies', site.technologies.filter(t => t.hasPage), slug, renderTechDetail);
 
-  // search.html
-  write(join(buildDir, 'search.html'), renderSearchPage());
-  console.log('Written: search.html');
+  write('authors/index.html', renderAuthorList(site));
+  writeSet('authors', site.authors, slug, renderAuthorDetail);
 
-  // data.html
-  write(join(buildDir, 'data.html'), renderDataPage(articles.length));
-  console.log('Written: data.html');
+  writeSet('article', site.articles, slug, renderArticleDetail);
 }

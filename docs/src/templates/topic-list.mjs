@@ -1,25 +1,21 @@
-import { layout, escapeHtml, BASE_PATH } from './layout.mjs';
+import { layout, topicHref, chartNote, plural, MEASURE_TOGGLE } from './layout.mjs';
+import { chartFigure } from '../../static/js/charts.js';
 
-export function renderTopicList(topicIndex, topicNames) {
-  const cards = topicNames
-    .filter(t => topicIndex[t] && topicIndex[t].length > 0)
-    .sort((a, b) => (topicIndex[b] || []).length - (topicIndex[a] || []).length)
-    .map(topic => {
-      const slug = topic.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-      const count = (topicIndex[topic] || []).length;
-      return `<a href="${BASE_PATH}/topics/${slug}.html" class="topic-card">
-  <h2>${escapeHtml(topic)}</h2>
-  <span class="topic-count">${count} article${count !== 1 ? 's' : ''}</span>
-</a>`;
-    }).join('\n');
+export function renderTopicList(site) {
+  const charts = site.topics.map(t => chartFigure({
+    type: 'line', compact: true, years: site.years, totals: site.totals, partial: site.partial,
+    series: [{ name: t.name, counts: t.counts }],
+  }, { title: t.name, href: topicHref(t.name), note: `${plural(t.articles.length, 'article')}, highest in ${t.peak.year}` })).join('\n');
 
   const content = `
-<div class="page-header">
-  <h1>Browse by Topic</h1>
+<header class="page-header">
+  <h1>Topics</h1>
+  <p class="lede">Every article has one to three topics. Each chart has its own scale, so compare shapes, not heights.</p>
+</header>
+${MEASURE_TOGGLE}
+<div class="multiples">
+${charts}
 </div>
-<div class="topic-grid">
-${cards}
-</div>`;
-
-  return layout({ title: 'Topics', content });
+${chartNote(site)}`;
+  return layout({ title: 'Topics', content, section: 'topics/', scripts: ['charts-ui.js'] });
 }
