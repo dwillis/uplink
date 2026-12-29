@@ -66,7 +66,7 @@ All scripts use the [llm](https://llm.datasette.io/) Python library. Anthropic m
    - Existing text is reused only if its wording matches the source, not just because it is long and ends cleanly. The inventory is checked against names signed in the source, so a missed article triggers a second attempt.
    - **Assemble**: merges Stage A + B output into `issues/{stem}.json`, preserving existing `summary`/`keywords` for articles matched by headline.
 
-   - **Repair** (`--repair`): re-extracts, in place, only the articles that fail the source comparison (`src/fidelity.py`), keeping ids and headlines. A new version is accepted only if it recovers more source wording without absorbing a neighbouring article. Add `--batch` to use Anthropic's Message Batches API.
+   - **Repair** (`--repair`): re-extracts, in place, only the articles that fail the source comparison (`src/fidelity.py`), keeping ids and headlines. A new version is accepted only if it recovers more source wording without absorbing a neighbouring article. Articles listed in `data/scan_corrected.json` (id and reason) are never overwritten, by this or by whole-issue re-extraction or `src/recover_orphans.py`: they were corrected from the page scans because the OCR text itself is wrong, so the comparison would favor the bad text. Add `--batch` to use Anthropic's Message Batches API.
 
    - **Recover** (`src/recover_orphans.py`): finds long passages of source text that no article claims, asks the model which article each belongs to, and re-extracts articles that lost their continuation or were missed entirely.
 

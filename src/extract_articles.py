@@ -40,10 +40,14 @@ from datetime import date
 import llm
 
 from fidelity import MIN_SUPPORT, IssueSource, merge_others, missing_bylines, problems, tokens
-from pipeline_common import ISSUES_DIR, WORK_DIR, is_continuation_fragment, parse_text_pages
+from pipeline_common import DATA_DIR, ISSUES_DIR, WORK_DIR, is_continuation_fragment, parse_text_pages
 
 INVENTORY_DIR = WORK_DIR / "inventory"
 ARTICLES_DIR = WORK_DIR / "articles"
+# Article id -> why. Corrected by hand from the page scans because the OCR
+# text is wrong, so the source comparison can't judge them. Nothing here or in
+# recover_orphans.py may replace them.
+SCAN_CORRECTED_PATH = DATA_DIR / "scan_corrected.json"
 
 DEFAULT_MODEL = "anthropic/claude-sonnet-4-6"
 
@@ -456,6 +460,11 @@ def extract_batched(prompts, model_name, system=EXTRACT_SYSTEM_PROMPT, schema=EX
     return out
 
 
+def scan_corrected():
+    """{article id: reason} for the articles no script may overwrite."""
+    return json.loads(SCAN_CORRECTED_PATH.read_text()) if SCAN_CORRECTED_PATH.exists() else {}
+
+
 def is_improvement(old, new):
     """Accept a repair only if it recovers source wording without paraphrasing
     or absorbing neighbouring articles."""
@@ -472,6 +481,7 @@ def repair(stems, model_name, workers, batch=False, dry_run=False):
     """Re-extract only the articles that fail the source check, in place."""
     from truncation_audit import audit_issue
 
+    protected = scan_corrected()
     jobs = []
     for stem in stems:
         articles = json.loads((ISSUES_DIR / f"{stem}.json").read_text())["articles"]
@@ -482,6 +492,9 @@ def repair(stems, model_name, workers, batch=False, dry_run=False):
         inv_path = INVENTORY_DIR / f"{stem}.json"
         items = json.loads(inv_path.read_text())["articles"] if inv_path.exists() else []
         for i, article in enumerate(articles):
+            if article.get("id") in protected:
+                print(f"  [PROTECTED] {stem}[{i}] {article['headline'][:55]} -- corrected from the scan")
+                continue
             others = merge_others(covers, i)
             score = source.score(article.get("full_text", ""), others)
             reasons = problems(score) + (["truncation audit"] if i in cut else [])
@@ -590,6 +603,7 @@ def assemble(stem, model_name=DEFAULT_MODEL):
         norm = re.sub(r"[^a-z0-9 ]", "", a.get("headline", "").lower()).strip()
         old_by_norm_headline.setdefault(norm, []).append(a)
 
+    protected = scan_corrected()
     new_articles = []
     for idx, item in enumerate(items):
         art_path = art_dir / f"{idx:02d}.json"
@@ -624,8 +638,15 @@ def assemble(stem, model_name=DEFAULT_MODEL):
                 score += len(fragment_words & candidate_words)
                 if score > best_score:
                     best, best_score = candidate, score
+            if best.get("id") in protected:
+                continue
             best["full_text"] = best["full_text"].rstrip() + "\n\n" + extracted.get("full_text", "").lstrip()
             best["provenance"]["verified"] = best["provenance"]["verified"] and not extracted.get("unverified", False)
+            continue
+
+        if old_article.get("id") in protected:
+            print(f"  [PROTECTED] {stem} {old_article['headline'][:55]} -- corrected from the scan")
+            new_articles.append(old_article)
             continue
 
         reused = extracted.get("reused", False)
@@ -653,6 +674,11 @@ def assemble(stem, model_name=DEFAULT_MODEL):
         if old_article.get("id"):
             merged = {"id": old_article["id"], **merged}
         new_articles.append(merged)
+
+    lost = {a.get("id") for a in old_articles} & set(protected) - {a.get("id") for a in new_articles}
+    if lost:
+        print(f"  [SKIP] {stem}: would drop protected article(s) {', '.join(sorted(lost))}; issue left unchanged")
+        return False
 
     for a, score in zip(new_articles, IssueSource(stem).score_all(new_articles)):
         a["provenance"]["verified"] = a["provenance"]["verified"] and not problems(score)

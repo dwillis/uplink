@@ -21,7 +21,7 @@ import argparse
 import json
 from datetime import date
 
-from extract_articles import DEFAULT_MODEL, extract_batched, repair_prompt, strip_heading
+from extract_articles import DEFAULT_MODEL, extract_batched, repair_prompt, scan_corrected, strip_heading
 from fidelity import MIN_SUPPORT, MIN_WORDS, IssueSource, merge_others, phrases, problems, tokens
 from pipeline_common import ISSUES_DIR
 
@@ -147,6 +147,7 @@ def main():
     answers = extract_batched([assign_prompt(issues[s][1], issues[s][0], issues[s][3]) for s in order],
                               args.model, ASSIGN_SYSTEM_PROMPT, ASSIGN_SCHEMA)
 
+    protected = scan_corrected()
     jobs = []  # (stem, article index or None, article stub, runs)
     for stem, answer in zip(order, answers):
         if isinstance(answer, Exception):
@@ -162,8 +163,12 @@ def main():
                 existing.setdefault(item["article_index"], []).append(runs[n])
             elif item["kind"] == "missing" and item.get("headline"):
                 missing.setdefault((item["headline"], item.get("byline", "")), []).append(runs[n])
-        jobs += [(stem, i, articles[i], r) for i, r in existing.items()]
-        jobs += [(stem, None, {"headline": h, "author_name": by}, r) for (h, by), r in missing.items()]
+        # Leave scan-corrected articles alone, and don't add them a second time.
+        safe = {i for i, a in enumerate(articles) if a.get("id") in protected}
+        titles = {articles[i]["headline"].lower() for i in safe}
+        jobs += [(stem, i, articles[i], r) for i, r in existing.items() if i not in safe]
+        jobs += [(stem, None, {"headline": h, "author_name": by}, r) for (h, by), r in missing.items()
+                 if h.lower() not in titles]
     print(f"Re-extracting {len(jobs)} article(s), {sum(j[1] is None for j in jobs)} of them missing", flush=True)
     if not jobs:
         return
